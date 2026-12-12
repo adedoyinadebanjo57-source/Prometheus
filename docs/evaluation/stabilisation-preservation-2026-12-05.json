@@ -1,0 +1,62 @@
+[
+  {
+    "path": "config/app.yaml",
+    "starting_sha256": "13256ff137414fbcc52a120d65c6316e6178aa12884fb93f7ce3c897ea75a299",
+    "current_sha256": "13256ff137414fbcc52a120d65c6316e6178aa12884fb93f7ce3c897ea75a299",
+    "unchanged": true
+  },
+  {
+    "path": "config/mcp-authorized-local.example.yaml",
+    "starting_sha256": "c5244c2b6b9c748f2fd9e69e70161321abe95e6c038a3f1181eb8237a00b5c1e",
+    "current_sha256": "c5244c2b6b9c748f2fd9e69e70161321abe95e6c038a3f1181eb8237a00b5c1e",
+    "unchanged": true
+  },
+  {
+    "path": "config/mcp.yaml",
+    "starting_sha256": "63c52139c0ea4c43059711165444cc318178a64955b1d2cef19ef723494a8335",
+    "current_sha256": "63c52139c0ea4c43059711165444cc318178a64955b1d2cef19ef723494a8335",
+    "unchanged": true
+  },
+  {
+    "path": "config/programs/example-program.yaml",
+    "starting_sha256": "4cb3e640c19f7d5ff64ece9b070029457f3bd32e7d076fcf2ad2a47366417fc8",
+    "current_sha256": "4cb3e640c19f7d5ff64ece9b070029457f3bd32e7d076fcf2ad2a47366417fc8",
+    "unchanged": true
+  },
+  {
+    "path": "config/programs/local-owned-target.example.yaml",
+    "starting_sha256": "70d3d7cec8d22dfaa242c67d65f8413fc579504c5fad9f9e8b0ac74873d195d3",
+    "current_sha256": "70d3d7cec8d22dfaa242c67d65f8413fc579504c5fad9f9e8b0ac74873d195d3",
+    "unchanged": true
+  },
+  {
+    "path": "evaluation/release/phase11-model-benchmark-real.json",
+    "starting_sha256": "b872d3c0e467b2b48a037674a5c9634f7cec1d4c4a0df3d8af9106f19131423a",
+    "current_sha256": "b872d3c0e467b2b48a037674a5c9634f7cec1d4c4a0df3d8af9106f19131423a",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/defaults/app.yaml",
+    "starting_sha256": "13256ff137414fbcc52a120d65c6316e6178aa12884fb93f7ce3c897ea75a299",
+    "current_sha256": "13256ff137414fbcc52a120d65c6316e6178aa12884fb93f7ce3c897ea75a299",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/defaults/mcp.yaml",
+    "starting_sha256": "63c52139c0ea4c43059711165444cc318178a64955b1d2cef19ef723494a8335",
+    "current_sha256": "63c52139c0ea4c43059711165444cc318178a64955b1d2cef19ef723494a8335",
+    "unchanged": true
+  },
+  {
+    "path": "tests/fixtures/phase11_model_benchmark.json",
+    "starting_sha256": "b62118d4bdf32dc275a4943316d5c0ecb8f6955da0d288d1f4e02589455fc6f8",
+    "current_sha256": "b62118d4bdf32dc275a4943316d5c0ecb8f6955da0d288d1f4e02589455fc6f8",
+    "unchanged": true
+  },
+  {
+    "path": "tests/fixtures/phase3_benchmark.json",
+    "starting_sha256": "6d111f8d897c75f927db1c69fbd3bf24809e7dd79f947083f9ad6c21539275ae",
+    "current_sha256": "6d111f8d897c75f927db1c69fbd3bf24809e7dd79f947083f9ad6c21539275ae",
+    "unchanged": true
+  }
+]

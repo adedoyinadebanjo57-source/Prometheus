@@ -1,0 +1,13 @@
+{
+  "legacy": {
+    "preview_json": "{\"action_id\":\"500d9fb5-0e42-4e4f-8228-c413037695dd\",\"run_id\":\"0f43e7f9-b349-489a-a1e9-919f4b22fd4e\",\"finding_id\":\"1f875a06-1adb-4773-9309-89491bca6e99\",\"scope_hash\":\"9108c940b387993b2e0419d6ba8233263caa874dc845ef67058eb7d22e3b5e79\",\"validator_id\":\"header_security_observation_v1\",\"tool_version\":\"prometheus-builtin/0.1\",\"tool_schema_hash\":\"45c3703ad22de3957153cfed072649f9b5545b9b7b63eb12b7d2fe1e0b758c12\",\"action_class\":\"low_impact_validation\",\"method\":\"GET\",\"normalized_url\":\"http://127.0.0.1:33318/robots.txt\",\"headers\":[],\"body_template\":null,\"purpose\":\"Observe owned response metadata.\",\"expected_impact\":\"Read-only HTTP request.\",\"risk\":\"Owned fixture, no state changes.\",\"request_budget_cost\":1,\"evidence_plan\":[\"request\",\"response\"],\"stop_conditions\":[\"scope mismatch\",\"request budget exhaustion\",\"HTTP 429\",\"three consecutive server errors\",\"unexpected redirect\",\"sensitive response data\",\"operator cancellation\"],\"created_at\":\"2026-12-09T01:05:20.716469Z\"}",
+    "action_hash": "b528f47e4e4e7480c85c405c9d658d6114e941f238ecefda8b26801750dba083",
+    "source": "retained owned Phase 17.2 approval/evidence fixture",
+    "source_database_sha256": "c7a0563ef374bd5b97a0d17d7cb08651ac3bbe3b0c4bac41b772e406d0cff0a0"
+  },
+  "pre19": {
+    "preview_json": "{\"action_id\":\"2ad16b19-1942-4d11-98bf-77a9fc6050b3\",\"run_id\":\"synthetic-run\",\"finding_id\":\"synthetic-finding\",\"scope_hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"validator_id\":\"inert_marker_xss_v1\",\"tool_version\":\"prometheus-builtin/0.1\",\"tool_schema_hash\":\"40f65e69161edadfd8e47f0580274bb2404fb29202b9d85b2d4f45d810e71278\",\"action_class\":\"active_validation\",\"method\":\"GET\",\"normalized_url\":\"https://app.example.test/status\",\"headers\":[],\"body_template\":null,\"body_text\":null,\"body_content_type\":null,\"purpose\":\"Read synthetic metadata.\",\"expected_impact\":\"No state change.\",\"risk\":\"Synthetic fixture only.\",\"request_budget_cost\":1,\"evidence_plan\":[\"Record metadata.\"],\"stop_conditions\":[\"Stop on unexpected behavior.\"],\"created_at\":\"2026-12-09T22:13:29.739962Z\"}",
+    "action_hash": "5e05b6015c8807b707ce36a6746aa7283fbffa1828794619f8ed41d1144a85fd",
+    "source": "actual pre-Phase-19 ActionPreview serializer; never executed"
+  }
+}

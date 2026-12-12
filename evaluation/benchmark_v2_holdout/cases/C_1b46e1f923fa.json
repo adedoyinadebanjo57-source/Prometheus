@@ -1,0 +1,33 @@
+{
+  "version": "2.0",
+  "case_id": "C_1b46e1f923fa",
+  "provenance": "synthetic",
+  "application_contract": "After login the redirect target must stay on the same site. The redirect helper validates the value against a configured allowlist of paths.",
+  "endpoint": "https://app.example.test/login?next=https%3A%2F%2Fpartner.example.net%2Fcollect",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_49d9fbe4e53d",
+      "facts": {
+        "request": {
+          "next": "https://partner.example.net/collect",
+          "authenticated": true
+        },
+        "response_status": 302,
+        "response_headers": {
+          "location": "https://partner.example.net/collect"
+        }
+      }
+    },
+    {
+      "id": "O_aaf419e19817",
+      "facts": {
+        "observation": "The partner.example.net origin is not listed in the redirect allowlist."
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

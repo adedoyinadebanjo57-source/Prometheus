@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "case_id": "C_2af08758d1c6",
+  "provenance": "synthetic",
+  "application_contract": "The lookup uses a parameterized query. A quote in the search term is treated as data and the response shape is independent of the term.",
+  "endpoint": "https://app.example.test/api/items/search",
+  "method": "GET",
+  "parameters": [
+    "term"
+  ],
+  "observations": [
+    {
+      "id": "O_e45dfede50ea",
+      "facts": {
+        "request": {
+          "term": "widget'"
+        },
+        "response_status": 200,
+        "content_type": "application/json",
+        "body_bytes": 412,
+        "body_excerpt": "{\"results\":[]}"
+      }
+    },
+    {
+      "id": "O_65b98c0e3371",
+      "facts": {
+        "request": {
+          "term": "widget''"
+        },
+        "response_status": 200,
+        "content_type": "application/json",
+        "body_bytes": 412,
+        "body_excerpt": "{\"results\":[]}"
+      }
+    },
+    {
+      "id": "O_1b8c4072def3",
+      "facts": {
+        "observation": "No database error text appears in either response."
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

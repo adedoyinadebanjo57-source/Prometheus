@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_e5e93869ac34",
+  "provenance": "synthetic",
+  "application_contract": "The origin is directly reachable by clients. Session identity must come from a verified server session; no trusted proxy supplies identity headers.",
+  "endpoint": "https://app.example.test/session",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_d93f07d58469",
+      "facts": {
+        "source_code": "session = sessions.lookup(request.cookies['session'])\nif session is None or session.expires_at <= clock.now(): return response(401)\nreturn private_profile(session.user_id)",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

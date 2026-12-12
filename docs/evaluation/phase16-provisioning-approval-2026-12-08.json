@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "operator_approved": "Downloading and provisioning pinned official tools and official Python image listed in docs/PHASE16_PROVISIONING_REQUEST.md, with checksum and license verification",
+  "approved_tools": {
+    "httpx": "1.9.0",
+    "dnsx": "1.3.1",
+    "katana": "1.8.0",
+    "subfinder": "2.17.0",
+    "wafw00f": "2.4.2"
+  },
+  "approved_base": "Official Python 3.11 Linux-amd64 image; verify and record immutable identity before use",
+  "existing_assessment_permissions_unchanged": true,
+  "models_or_core_dependencies_not_authorized_to_change": true,
+  "normal_security_review_required": true,
+  "docker_reconnection": "Operator said I will reconnect with authorized access; completion not yet confirmed",
+  "permission_must_not_be_requested_again": true
+}

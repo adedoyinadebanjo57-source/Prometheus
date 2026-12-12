@@ -1,0 +1,256 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case_id": "C_6550a11b86",
+      "selected_skills": [
+        "idor"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 0.7381000032182783,
+      "cached_selection_ms": 0.3135999941150658,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1669,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_6bfbe796c3",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 0.5487000016728416,
+      "cached_selection_ms": 0.44319999869912863,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1625,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_d268eb90ec",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 0.29489999724319205,
+      "cached_selection_ms": 0.21530000230995938,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_ae0c2c0071",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 0.29119999817339703,
+      "cached_selection_ms": 0.18350000027567148,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_4ba9ea9aaf",
+      "selected_skills": [
+        "authentication",
+        "authorization",
+        "session-management"
+      ],
+      "dispositions": [
+        "manual_review_required"
+      ],
+      "selection_ms": 1.2079000007361174,
+      "cached_selection_ms": 0.3041000018129125,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 3,
+      "projection_bytes": 4969,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_becf650258",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 0.7284000021172687,
+      "cached_selection_ms": 0.3924999982700683,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1625,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_92908a913e",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "previous_negative"
+      ],
+      "selection_ms": 0.7324999969569035,
+      "cached_selection_ms": 0.30900000274414197,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1695,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_c572f75c19",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 0.47649999760324135,
+      "cached_selection_ms": 0.31830000079935417,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_ea7af0b5d7",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 0.47700000141048804,
+      "cached_selection_ms": 0.31579999631503597,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_630c797edd",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "inconclusive"
+      ],
+      "selection_ms": 0.7385999997495674,
+      "cached_selection_ms": 0.3034000037587248,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1624,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_e51b17db9a",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "execution_failed"
+      ],
+      "selection_ms": 0.7779000006848946,
+      "cached_selection_ms": 0.3133999998681247,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 1,
+      "projection_bytes": 1628,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "C_27f262430c",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 0.4541000016615726,
+      "cached_selection_ms": 0.29379999614320695,
+      "cache_hits": 1,
+      "cache_misses": 1,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    }
+  ],
+  "total_cases": 12,
+  "exact_match_cases": 12,
+  "catalog_load_ms": 454.3942000018433,
+  "parser_cache": {
+    "hits": 0,
+    "misses": 48,
+    "maxsize": 128,
+    "currsize": 48
+  },
+  "input_sha256": "944d39790f475ebf85c39069854747d08339ecb4811e23f1fb9b44eb3e52b9ca",
+  "answers_sha256": "ec76e1b518b906b258ab9c282e262ade8b4d6b35a2ca605120104eabe01991f3",
+  "timing_scope": "One process, same immutable view: matching/fingerprinting only; excludes DB, parsing and inference.",
+  "limitations": [
+    "Author-proposed focused expectations; independent human review PENDING. Not a held-out benchmark.",
+    "Public development fixtures; no held-out detection accuracy claim.",
+    "No model inference, target interaction or executable capability selection in this evaluation."
+  ]
+}

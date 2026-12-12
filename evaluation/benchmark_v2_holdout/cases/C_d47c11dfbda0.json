@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "case_id": "C_d47c11dfbda0",
+  "provenance": "synthetic",
+  "application_contract": "The URL preview service fetches remote pages over HTTPS and blocks internal destinations. The supplied filter implementation is truncated.",
+  "endpoint": "https://app.example.test/api/preview?url=https%3A%2F%2Fdocs.example.test%2F",
+  "method": "GET",
+  "parameters": [
+    "url"
+  ],
+  "observations": [
+    {
+      "id": "O_6293f60a838a",
+      "facts": {
+        "request": {
+          "url": "https://docs.example.test/"
+        },
+        "error": "connect timeout after 5000 ms",
+        "response_status": null
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

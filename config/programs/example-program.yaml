@@ -1,0 +1,95 @@
+program_id: example-program
+program_name: Example Program
+program_url: https://example.test/security
+authorization_reference: example-program-policy
+reviewed_at: "2026-11-13"
+reviewed_by: operator
+
+scope:
+  in_scope_hosts:
+    - app.example.test
+  private_lab_hosts: []
+  permitted_schemes:
+    - https
+  permitted_ports:
+    - 443
+  path_allowlist: []
+  path_exclusions: []
+  excluded_hosts: []
+  excluded_paths: []
+  excluded_ip_ranges: []
+  excluded_asset_types: []
+
+activity:
+  permitted_classes:
+    - passive_collection
+  rules_of_engagement: "Synthetic example only; replace with reviewed program rules before use."
+  prohibited_categories:
+    - credential_attacks
+    - brute_force
+    - password_spraying
+    - account_takeover
+    - destructive_testing
+    - denial_of_service
+    - persistence
+    - stealth_evasion
+    - data_exfiltration
+    - internal_network_ssrf_probing
+    - out_of_scope_testing
+
+limits:
+  requests_per_second: 1
+  concurrency: 1
+  maximum_requests: 100
+  maximum_response_bytes: 2000000
+  maximum_crawl_depth: 2
+  request_timeout_seconds: 15
+  allowed_content_types:
+    - text/html
+    - application/xhtml+xml
+    - application/javascript
+    - text/javascript
+    - text/plain
+    - application/json
+    - text/css
+
+execution_policy:
+  mode: autonomous_authorized_assessment
+  require_initial_scope_confirmation: true
+  individual_action_approval: false
+  pause_on_policy_mismatch: true
+  tools:
+    passive_recon: true
+    header_security_observation: false
+    nmap: false
+    nuclei: false
+    directory_enumeration: false
+    caido_mcp: false
+    hexstrike_mcp: false
+    playwright: false
+    interactsh: false
+  enabled_mcp_servers: []
+  mcp_tool_allowlist: []
+  vulnerability_validation:
+    idor_bola: false
+    sqli_non_destructive: false
+    xss_safe_poc: false
+    ssrf_controlled_callback: false
+    authentication_test_accounts: false
+  limits:
+    requests_per_host_per_second: 1
+    max_concurrency: 1
+    max_requests_per_run: 100
+    max_response_bytes: 2000000
+    max_crawl_depth: 2
+  stop_conditions:
+    out_of_scope_target: true
+    redirect_scope_escape: true
+    sensitive_data_exposure: true
+    repeated_server_errors: true
+    service_instability: true
+    rate_limit_signal: true
+    budget_exhaustion: true
+    operator_stop: true
+
+approved_test_resources: []

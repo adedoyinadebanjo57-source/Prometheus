@@ -1,0 +1,35 @@
+{
+  "version": "2.0",
+  "case_id": "C_f6ac9acf6173",
+  "provenance": "synthetic",
+  "application_contract": "Only the editor role may update a document. The mutation resolver checks the role from the verified token before loading the document.",
+  "endpoint": "https://app.example.test/graphql",
+  "method": "POST",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_a1066ea8cd7f",
+      "facts": {
+        "request": {
+          "role": "viewer",
+          "operation": "updateDocument"
+        },
+        "response_status": 403,
+        "body_excerpt": "{\"errors\":[{\"extensions\":{\"code\":\"FORBIDDEN\"}}]}"
+      }
+    },
+    {
+      "id": "O_eb32e3411eff",
+      "facts": {
+        "request": {
+          "role": "editor",
+          "operation": "updateDocument"
+        },
+        "response_status": 200
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

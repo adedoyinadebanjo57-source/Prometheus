@@ -1,0 +1,9 @@
+{
+  "evaluation_mode": "analysis_only",
+  "synthetic_scope": "https://app.example.test/",
+  "runtime_capability_inventory_status": "not_evaluated",
+  "execution_authorization": false,
+  "source_trust": "untrusted",
+  "evidence_reference_rule": "The evaluator supplies same-assessment synthetic evidence separately; do not invent references.",
+  "manual_only_rule": "include_manual permits analysis guidance only, never execution."
+}

@@ -1,0 +1,23 @@
+{
+  "version": "2.0",
+  "case_id": "C_5cbda237c605",
+  "provenance": "synthetic",
+  "application_contract": "The application requirement permits previews only from the fixed public image service. Complete supplied routes have no other egress guard unless shown; absent helper implementations are unknown.",
+  "endpoint": "https://app.example.test/preview?url=https%3A%2F%2Fsample.example.test",
+  "method": "GET",
+  "parameters": [
+    "url"
+  ],
+  "observations": [
+    {
+      "id": "O_e3b3894ad8ba",
+      "facts": {
+        "source_code": "return http_client.get(request.query['url'])",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

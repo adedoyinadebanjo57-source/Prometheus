@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "case_id": "C_ff30891b5ee3",
+  "provenance": "synthetic",
+  "application_contract": "The filename is resolved against the uploads directory and canonicalized; values that escape the base path are rejected before the file is opened.",
+  "endpoint": "https://app.example.test/files/download",
+  "method": "GET",
+  "parameters": [
+    "name"
+  ],
+  "observations": [
+    {
+      "id": "O_49f1d44e7328",
+      "facts": {
+        "request": {
+          "name": "../../../../etc/passwd"
+        },
+        "response_status": 400,
+        "body_excerpt": "Invalid path"
+      }
+    },
+    {
+      "id": "O_61500bfb867d",
+      "facts": {
+        "request": {
+          "name": "report-q3.pdf"
+        },
+        "response_status": 200,
+        "content_type": "application/pdf"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

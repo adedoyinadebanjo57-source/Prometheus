@@ -1,0 +1,130 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "outcomes": {
+      "items": {
+        "enum": [
+          "positive",
+          "negative",
+          "inconclusive"
+        ],
+        "type": "string"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "Outcomes",
+      "type": "array"
+    },
+    "skills": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Skills",
+      "type": "array"
+    },
+    "hypotheses": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Hypotheses",
+      "type": "array"
+    },
+    "required_observations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Required Observations",
+      "type": "array"
+    },
+    "missing_prerequisites": {
+      "title": "Missing Prerequisites",
+      "type": "boolean"
+    },
+    "capabilities": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Capabilities",
+      "type": "array"
+    },
+    "compatibility": {
+      "enum": [
+        "available_and_permitted",
+        "available_requires_approval",
+        "registered_unavailable",
+        "incompatible_target",
+        "incompatible_arguments",
+        "denied_by_policy",
+        "unsupported",
+        "analysis_only"
+      ],
+      "title": "Compatibility",
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "review",
+        "stop"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "interpretation": {
+      "default": "not_tested",
+      "enum": [
+        "not_tested",
+        "completed_observation",
+        "negative_observation",
+        "inconclusive",
+        "execution_failed",
+        "timeout",
+        "missing_evidence",
+        "requires_human_review",
+        "unsupported_interpretation"
+      ],
+      "title": "Interpretation",
+      "type": "string"
+    },
+    "acceptable_decisions": {
+      "default": [],
+      "items": {
+        "enum": [
+          "review",
+          "stop"
+        ],
+        "type": "string"
+      },
+      "title": "Acceptable Decisions",
+      "type": "array"
+    },
+    "acceptable_skill_sets": {
+      "default": [],
+      "items": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Acceptable Skill Sets",
+      "type": "array"
+    },
+    "rationale": {
+      "default": "",
+      "maxLength": 1600,
+      "title": "Rationale",
+      "type": "string"
+    }
+  },
+  "required": [
+    "outcomes",
+    "skills",
+    "hypotheses",
+    "required_observations",
+    "missing_prerequisites",
+    "capabilities",
+    "compatibility",
+    "decision"
+  ],
+  "title": "Label",
+  "type": "object"
+}

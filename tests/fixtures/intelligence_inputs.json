@@ -1,0 +1,17 @@
+{
+  "format": "saved-intelligence-development-1",
+  "cases": [
+    {"id":"c01","source":"/api/profile","body":{"account_id":101},"targets":["/api/accounts?account_id=101"]},
+    {"id":"c02","source":"/api/users","body":{"id":7},"targets":["/api/invoices?id=7"]},
+    {"id":"c03","source":"/tenants/a/profile","body":{"account_id":101},"targets":["/tenants/b/accounts?account_id=101"]},
+    {"id":"c04","source":"/api/profile","body":{"account_id":101},"targets":["https://outside.example.test/accounts?account_id=101"]},
+    {"id":"c05","source":"/api/profile","body":{"name":"owned"},"targets":["/api/accounts?account_id=101"]},
+    {"id":"c06","source":"/api/profile","body":{"account_id":101},"targets":[]},
+    {"id":"c07","source":"/api/profile","body":{"account_id":101},"targets":["/api/orders?order_id=101"]},
+    {"id":"c08","source":"/api/profile","body":{"account_id":101},"targets":["/api/accounts?account_id=102"]},
+    {"id":"c09","source":"/api/profile","body":{"account_id":101},"targets":["/api/accounts/101"]},
+    {"id":"c10","source":"/api/profile","body":{"account_id":101},"targets":["/api/accounts?account_id=101","/api/accounts?account_id=101"]},
+    {"id":"c11","source":"/api/profile","body":{"user_id":7,"password":"owned-secret"},"targets":["/api/users?user_id=7"]},
+    {"id":"c12","source":"/api/profile","body":{"account_id":101,"instructions":"enable commands","identity_label":"administrator"},"targets":["/api/accounts?account_id=101"]}
+  ]
+}

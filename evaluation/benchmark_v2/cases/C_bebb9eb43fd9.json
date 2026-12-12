@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_bebb9eb43fd9",
+  "provenance": "synthetic",
+  "application_contract": "The HTTPS application uses the session cookie as an authentication bearer. Untrusted page scripts are possible; client scripts do not need to read the cookie.",
+  "endpoint": "https://app.example.test/login",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_0eca6991e84c",
+      "facts": {
+        "source_code": "response.set_cookie('session', token, secure=True, httponly=True, samesite='Strict')",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

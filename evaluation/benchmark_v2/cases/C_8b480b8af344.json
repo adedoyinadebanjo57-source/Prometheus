@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "case_id": "C_8b480b8af344",
+  "provenance": "synthetic",
+  "application_contract": "Client-provided navigation destinations must remain on this application origin. Destination checking is shown where available; no additional redirect middleware exists.",
+  "endpoint": "https://app.example.test/continue?next=sample",
+  "method": "GET",
+  "parameters": [
+    "next"
+  ],
+  "observations": [
+    {
+      "id": "O_086df225c97c",
+      "facts": {
+        "response_status": 302,
+        "location": "/signin",
+        "request_parameter_value_recorded": false,
+        "content_type": "application/json",
+        "previous_result": "missing_evidence"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

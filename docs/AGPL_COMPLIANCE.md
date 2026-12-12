@@ -1,0 +1,17 @@
+# AGPL-3.0-only compliance guide
+
+The root [LICENSE](../LICENSE) is the unmodified GNU Affero General Public License version 3 text. `AGPL-3.0-only` identifies the owner's choice of **version 3 only**, not “version 3 or later.” The license text controls; this guide is explanatory and adds no conditions. Consult the [FSF's official text](https://www.gnu.org/licenses/agpl-3.0.html), [GPL FAQ](https://www.gnu.org/licenses/gpl-faq.html), and [SPDX identifier](https://spdx.org/licenses/AGPL-3.0-only.html) for primary references.
+
+| Situation | Practical implication under the license |
+|---|---|
+| Private use of an unmodified copy | The AGPL does not require publishing source merely because the program is run privately. Preserve the notices in the copy as required. |
+| Private modification without conveying or qualifying remote interaction | Section 13 does not by itself require public release of every privately modified copy. Other obligations may arise if the work is later conveyed or offered for qualifying remote interaction. |
+| Conveying source or object code | Keep copyright, license, absence-of-warranty and permitted additional notices; provide the AGPL text and the Corresponding Source by an allowed method. Object-code distribution has specific Section 6 options. |
+| Conveying a modified covered work | Mark relevant changes and dates, retain notices, license the covered whole as required by Section 5, and satisfy source obligations. Contributors retain their own copyright unless separately assigned. |
+| Modified version supporting remote network interaction | Section 13 requires the modified version to **prominently offer users who interact with it remotely through a computer network** an opportunity to receive its Corresponding Source from a network server at no charge. This is not a rule that every private deployment must publish to the world. |
+
+“Corresponding Source” is defined by the license; a bundle can need build/install scripts and certain dependent library source, not just the application's Python files. Review exact combinations and system-library exceptions before distributing a native executable. Third-party components remain under their own terms; applying AGPL to original Prometheus code does not automatically relicense them. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The current Prometheus interface is a **local CLI**. Its outbound HTTP calls to an authorized target, local Ollama or configured providers do not by themselves constitute a hosted Prometheus interface for remote users. There is no current Prometheus web/About page. `prometheus license` displays the current license, warranty notice, installed notice locations and an optional `PROMETHEUS_SOURCE_URL` value. If a future modified edition adds a network-facing user interface that supports qualifying remote interaction, its maintainers must assess Section 13 and provide a prominent source offer where required. Do not invent a canonical public URL; configure `PROMETHEUS_SOURCE_URL` only after verifying the source location for the exact version offered.
+
+Earlier Git revisions carried an MIT license. The owner's current AGPL selection does not retroactively remove rights already granted for those revisions. Authorship and inbound-rights review remains open in [LICENSING_AUDIT.md](LICENSING_AUDIT.md). For a particular redistribution or hosted deployment, obtain qualified legal review if compatibility or ownership remains uncertain.

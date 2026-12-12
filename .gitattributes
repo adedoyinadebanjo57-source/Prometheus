@@ -1,0 +1,9 @@
+# Enforce LF in the repository and checkout; the primary target is Kali/Debian.
+* text=auto eol=lf
+LICENSE text eol=lf
+# Benchmark manifests hash exact bytes; never normalize frozen artifact line endings.
+evaluation/benchmark_v2/** -text
+docs/evaluation/phase18-2026-12-09/*.json -text
+docs/evaluation/phase18-2026-12-09/*.html -text
+# Retained verification artifacts preserve their original bytes, including CRLF.
+docs/evidence/2026-12-11/* -text

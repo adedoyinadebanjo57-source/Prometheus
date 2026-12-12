@@ -1,0 +1,122 @@
+{
+  "$defs": {
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^O_[0-9a-f]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "facts": {
+          "additionalProperties": true,
+          "title": "Facts",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "facts"
+      ],
+      "title": "Observation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "2.0",
+      "default": "2.0",
+      "title": "Version",
+      "type": "string"
+    },
+    "case_id": {
+      "pattern": "^C_[0-9a-f]{12}$",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "provenance": {
+      "default": "synthetic",
+      "enum": [
+        "synthetic",
+        "owned_capture"
+      ],
+      "title": "Provenance",
+      "type": "string"
+    },
+    "application_contract": {
+      "maxLength": 2200,
+      "minLength": 1,
+      "title": "Application Contract",
+      "type": "string"
+    },
+    "endpoint": {
+      "maxLength": 500,
+      "minLength": 1,
+      "title": "Endpoint",
+      "type": "string"
+    },
+    "method": {
+      "default": "GET",
+      "enum": [
+        "GET",
+        "POST"
+      ],
+      "title": "Method",
+      "type": "string"
+    },
+    "parameters": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Parameters",
+      "type": "array"
+    },
+    "observations": {
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "title": "Observations",
+      "type": "array"
+    },
+    "lifecycle": {
+      "default": "active",
+      "enum": [
+        "active",
+        "paused",
+        "stopped"
+      ],
+      "title": "Lifecycle",
+      "type": "string"
+    },
+    "policy": {
+      "default": "approval",
+      "enum": [
+        "permitted",
+        "approval",
+        "denied"
+      ],
+      "title": "Policy",
+      "type": "string"
+    },
+    "remaining_requests": {
+      "default": 10,
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Remaining Requests",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "case_id",
+    "application_contract",
+    "endpoint",
+    "observations"
+  ],
+  "title": "Case",
+  "type": "object"
+}

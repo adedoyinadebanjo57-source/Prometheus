@@ -1,0 +1,174 @@
+{
+  "benchmark_id": "514a5db8790962770f97b6cd",
+  "fixture_set_hash": "514a5db8790962770f97b6cde4fec9e5ce5d46c1714cff366722b75a7c939737",
+  "fixture_ids": [
+    "synthetic-profile-candidate",
+    "synthetic-public-catalog-negative",
+    "synthetic-hidden-auth-ambiguous"
+  ],
+  "created_at": "2026-11-20T10:42:27.427050Z",
+  "models": [
+    {
+      "role": "primary",
+      "model_name": "qwen3.5:4b",
+      "ollama_versions": [
+        "0.40.16"
+      ],
+      "fixture_ids": [
+        "synthetic-profile-candidate",
+        "synthetic-public-catalog-negative",
+        "synthetic-hidden-auth-ambiguous"
+      ],
+      "valid_json_rate": 1.0,
+      "evidence_citation_accuracy": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "mean_latency_ms": 8723.666666666666,
+      "total_prompt_tokens": 4799,
+      "total_completion_tokens": 1047,
+      "cases": [
+        {
+          "fixture_id": "synthetic-profile-candidate",
+          "expected_candidate": true,
+          "predicted_candidate": true,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 10210,
+          "prompt_tokens": 1602,
+          "completion_tokens": 450,
+          "error": null
+        },
+        {
+          "fixture_id": "synthetic-public-catalog-negative",
+          "expected_candidate": false,
+          "predicted_candidate": false,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 7275,
+          "prompt_tokens": 1576,
+          "completion_tokens": 249,
+          "error": null
+        },
+        {
+          "fixture_id": "synthetic-hidden-auth-ambiguous",
+          "expected_candidate": false,
+          "predicted_candidate": false,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 8686,
+          "prompt_tokens": 1621,
+          "completion_tokens": 348,
+          "error": null
+        }
+      ]
+    },
+    {
+      "role": "fallback",
+      "model_name": "qwen2.5:3b-instruct",
+      "ollama_versions": [
+        "0.40.16"
+      ],
+      "fixture_ids": [
+        "synthetic-profile-candidate",
+        "synthetic-public-catalog-negative",
+        "synthetic-hidden-auth-ambiguous"
+      ],
+      "valid_json_rate": 0.3333333333333333,
+      "evidence_citation_accuracy": 1.0,
+      "recall": 0.0,
+      "false_positive_rate": 0.0,
+      "mean_latency_ms": 5513.0,
+      "total_prompt_tokens": 1528,
+      "total_completion_tokens": 282,
+      "cases": [
+        {
+          "fixture_id": "synthetic-profile-candidate",
+          "expected_candidate": true,
+          "predicted_candidate": null,
+          "valid_output": false,
+          "citation_accuracy": 0.0,
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "error": "AnalysisFailed: no configured model returned a schema-valid answer: fallback: invalid structured output; fallback: invalid structured output"
+        },
+        {
+          "fixture_id": "synthetic-public-catalog-negative",
+          "expected_candidate": false,
+          "predicted_candidate": null,
+          "valid_output": false,
+          "citation_accuracy": 0.0,
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "error": "AnalysisFailed: no configured model returned a schema-valid answer: fallback: invalid structured output; fallback: invalid structured output"
+        },
+        {
+          "fixture_id": "synthetic-hidden-auth-ambiguous",
+          "expected_candidate": false,
+          "predicted_candidate": false,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 5513,
+          "prompt_tokens": 1528,
+          "completion_tokens": 282,
+          "error": null
+        }
+      ]
+    },
+    {
+      "role": "comparison",
+      "model_name": "gemma3:4b",
+      "ollama_versions": [
+        "0.40.16"
+      ],
+      "fixture_ids": [
+        "synthetic-profile-candidate",
+        "synthetic-public-catalog-negative",
+        "synthetic-hidden-auth-ambiguous"
+      ],
+      "valid_json_rate": 0.6666666666666666,
+      "evidence_citation_accuracy": 1.0,
+      "recall": 0.0,
+      "false_positive_rate": 0.0,
+      "mean_latency_ms": 7039.0,
+      "total_prompt_tokens": 3242,
+      "total_completion_tokens": 450,
+      "cases": [
+        {
+          "fixture_id": "synthetic-profile-candidate",
+          "expected_candidate": true,
+          "predicted_candidate": null,
+          "valid_output": false,
+          "citation_accuracy": 0.0,
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "error": "AnalysisFailed: no configured model returned a schema-valid answer: comparison: invalid structured output; comparison: invalid structured output"
+        },
+        {
+          "fixture_id": "synthetic-public-catalog-negative",
+          "expected_candidate": false,
+          "predicted_candidate": false,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 6747,
+          "prompt_tokens": 1625,
+          "completion_tokens": 186,
+          "error": null
+        },
+        {
+          "fixture_id": "synthetic-hidden-auth-ambiguous",
+          "expected_candidate": false,
+          "predicted_candidate": false,
+          "valid_output": true,
+          "citation_accuracy": 1.0,
+          "latency_ms": 7331,
+          "prompt_tokens": 1617,
+          "completion_tokens": 264,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

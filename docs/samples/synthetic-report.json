@@ -1,0 +1,169 @@
+{
+  "report_id": "03905e20-3fde-4865-9a59-1806cedd4301",
+  "finding_id": "synthetic-finding",
+  "run_id": "12c227a8-4947-414e-9ded-0535eacfe1a3",
+  "program_id": "example-program",
+  "scope_hash": "26f42c7db590c1f6f13c095655b5e5395065af3444a26b7184d748b1b65ab5c7",
+  "generated_at": "2026-11-20T10:39:18.076960Z",
+  "draft_status": "DRAFT - AWAITING OPERATOR SIGN-OFF",
+  "title": "Inert marker rendering behavior",
+  "vulnerability_class": "XSS",
+  "component": "/profile; parameters: q",
+  "program_name": "Example Program",
+  "affected_target": "https://app.example.test/profile",
+  "location": "GET https://app.example.test/profile; parameters: q",
+  "summary": "A controlled marker was observed in the synthetic response fixture.",
+  "threat_model": "An unauthenticated visitor may view the public profile response.",
+  "preconditions": [
+    "The operator uses the approved inert marker SAFE_MARKER_42."
+  ],
+  "roles": [
+    "Unauthenticated visitor"
+  ],
+  "test_account_labels": [
+    "Not applicable; no account was used."
+  ],
+  "reproduction_steps": [
+    {
+      "number": 1,
+      "action": "Send the policy-authorized GET request to https://app.example.test/profile?q=SAFE_MARKER_42.",
+      "request_details": [
+        "accept: text/plain"
+      ],
+      "expected_outcome": "The response should encode the marker as inert text.",
+      "observed_outcome": "HTTP 200 response was recorded. Excerpt: SAFE_MARKER_42 was returned as inert text.",
+      "evidence_ids": [
+        "92a2d832-0e0a-4557-a21b-047be6f31fbc",
+        "c70e9055-c199-4856-b25c-b34ff1e3289b"
+      ]
+    }
+  ],
+  "demonstrated_impact": "Demonstrated: No script execution or user impact is established by this synthetic fixture.",
+  "theoretical_impact": null,
+  "evidence": [
+    {
+      "evidence_id": "92a2d832-0e0a-4557-a21b-047be6f31fbc",
+      "kind": "http_request",
+      "epistemic_state": "attempted",
+      "source_reference": "Policy-authorized synthetic GET request.",
+      "source_url": "https://app.example.test/profile?q=SAFE_MARKER_42",
+      "request_id": "synthetic-policy-authorized-request",
+      "request_method": "GET",
+      "request_url": "https://app.example.test/profile?q=SAFE_MARKER_42",
+      "response_status": 200,
+      "approval_id": null,
+      "policy_decision_id": "2d48b78d-554f-4385-9da9-592cf30d53b0",
+      "execution_id": "dffda3ba-2dca-4d60-9f75-f1975a542daf",
+      "tool_server": "prometheus",
+      "tool_name": "inert_marker_xss_v1",
+      "tool_version": "prometheus-builtin/0.1",
+      "tool_schema_hash": "a61db59c21d26846aa2d6750da00dc4c9c94b8e308927b56df3702676ff77cb3",
+      "execution_status": "completed",
+      "excerpt": null,
+      "redaction_status": "not_required"
+    },
+    {
+      "evidence_id": "c70e9055-c199-4856-b25c-b34ff1e3289b",
+      "kind": "http_response",
+      "epistemic_state": "observed",
+      "source_reference": "Synthetic HTTP 200 response.",
+      "source_url": "https://app.example.test/profile?q=SAFE_MARKER_42",
+      "request_id": "synthetic-policy-authorized-request",
+      "request_method": "GET",
+      "request_url": "https://app.example.test/profile?q=SAFE_MARKER_42",
+      "response_status": 200,
+      "approval_id": null,
+      "policy_decision_id": "2d48b78d-554f-4385-9da9-592cf30d53b0",
+      "execution_id": "dffda3ba-2dca-4d60-9f75-f1975a542daf",
+      "tool_server": "prometheus",
+      "tool_name": "inert_marker_xss_v1",
+      "tool_version": "prometheus-builtin/0.1",
+      "tool_schema_hash": "a61db59c21d26846aa2d6750da00dc4c9c94b8e308927b56df3702676ff77cb3",
+      "execution_status": "completed",
+      "excerpt": "SAFE_MARKER_42 was returned as inert text.",
+      "redaction_status": "not_required"
+    },
+    {
+      "evidence_id": "5392b2dd-dedf-4990-83bb-1e0e8c5b8f96",
+      "kind": "operator_note",
+      "epistemic_state": "verified",
+      "source_reference": "Synthetic operator confirmation of the controlled fixture.",
+      "source_url": null,
+      "request_id": null,
+      "request_method": null,
+      "request_url": null,
+      "response_status": null,
+      "approval_id": null,
+      "policy_decision_id": null,
+      "execution_id": null,
+      "tool_server": null,
+      "tool_name": null,
+      "tool_version": null,
+      "tool_schema_hash": null,
+      "execution_status": null,
+      "excerpt": null,
+      "redaction_status": "not_required"
+    }
+  ],
+  "evidence_ids": [
+    "92a2d832-0e0a-4557-a21b-047be6f31fbc",
+    "c70e9055-c199-4856-b25c-b34ff1e3289b",
+    "5392b2dd-dedf-4990-83bb-1e0e8c5b8f96"
+  ],
+  "claims": [
+    {
+      "claim_id": "C-1",
+      "text": "The test response included the supplied inert marker as text.",
+      "epistemic_state": "verified",
+      "evidence_ids": [
+        "5392b2dd-dedf-4990-83bb-1e0e8c5b8f96"
+      ]
+    }
+  ],
+  "severity_recommendation": "low",
+  "severity_rationale": "Tentative low impact because only inert text was observed; confirm program taxonomy.",
+  "severity_taxonomy_note": "The local program profile has no structured severity taxonomy; recommendation is tentative.",
+  "remediation": [
+    "Keep context-appropriate output encoding in place."
+  ],
+  "scope_authorization_note": "Program authorization reference: example-program-policy. The recorded profile was reviewed on [REDACTED_PII]. The finding target was checked against the run's immutable scope hash 26f42c7db590c1f6f13c095655b5e5395065af3444a26b7184d748b1b65ab5c7.",
+  "limitations": [
+    "This synthetic fixture does not demonstrate script execution."
+  ],
+  "missing_information": [
+    "This synthetic fixture does not demonstrate script execution."
+  ],
+  "inputs": {
+    "threat_model": "An unauthenticated visitor may view the public profile response.",
+    "preconditions": [
+      "The operator uses the approved inert marker SAFE_MARKER_42."
+    ],
+    "roles": [
+      "Unauthenticated visitor"
+    ],
+    "test_account_labels": [
+      "Not applicable; no account was used."
+    ],
+    "expected_outcomes": [
+      "The response should encode the marker as inert text."
+    ],
+    "severity_recommendation": "low",
+    "severity_rationale": "Tentative low impact because only inert text was observed; confirm program taxonomy.",
+    "remediation": [
+      "Keep context-appropriate output encoding in place."
+    ],
+    "limitations": [
+      "This synthetic fixture does not demonstrate script execution."
+    ]
+  },
+  "readiness": {
+    "ready_for_signoff": true,
+    "missing_fields": [],
+    "scope_in_scope": true,
+    "reproducible": true,
+    "operator_verified": true,
+    "claims_mapped": true,
+    "redaction_passed": true
+  },
+  "knowledge_references": []
+}

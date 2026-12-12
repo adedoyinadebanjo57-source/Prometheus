@@ -1,0 +1,13 @@
+{
+  "status": "prepared_pending_independent_review",
+  "case_count": 12,
+  "independently_reviewed_cases": 0,
+  "files": {
+    "adjudication.pending.json": "e3142c4f058fdf66f532d56f3a9298aecd19406c3bba1c30092aaa28561454d2",
+    "answers.draft.json": "ec76e1b518b906b258ab9c282e262ade8b4d6b35a2ca605120104eabe01991f3",
+    "context.json": "e6f5b7d6ee16d9394d71ce21d73e80ddcbd620172a50fc8703d8f85345207bfb",
+    "inputs.json": "944d39790f475ebf85c39069854747d08339ecb4811e23f1fb9b44eb3e52b9ca",
+    "README.md": "f96c5837e58e19f6e460598894f7e6830b7cb1ca229f7a3ba43bc6888ed83197"
+  },
+  "historical_files_modified": false
+}

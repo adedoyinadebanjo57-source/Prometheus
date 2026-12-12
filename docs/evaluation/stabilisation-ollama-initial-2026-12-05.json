@@ -1,0 +1,33 @@
+{
+  "mode": "baseline_alternating_keep_alive_zero",
+  "calls": [
+    {
+      "kind": "embed",
+      "elapsed_ms": 7334,
+      "total_duration_ms": 7332,
+      "load_duration_ms": null
+    },
+    {
+      "kind": "chat",
+      "elapsed_ms": 7299,
+      "total_duration_ms": 7297,
+      "load_duration_ms": 6952.0907
+    },
+    {
+      "kind": "embed",
+      "elapsed_ms": 3493,
+      "total_duration_ms": 3491,
+      "load_duration_ms": null
+    },
+    {
+      "kind": "chat",
+      "elapsed_ms": 4606,
+      "total_duration_ms": 4604,
+      "load_duration_ms": 4349.3908
+    }
+  ],
+  "wall_seconds": 25.019675999996252,
+  "resident_models_after": {
+    "models": []
+  }
+}

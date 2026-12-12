@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "case_id": "C_91b8bb724c75",
+  "provenance": "synthetic",
+  "application_contract": "Invalid credentials return 401 with a generic message and no account-existence signal. The comparison and response template are supplied.",
+  "endpoint": "https://app.example.test/api/login",
+  "method": "POST",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_c6eed05ff8e3",
+      "facts": {
+        "request": {
+          "username": "member@example.test",
+          "password": "wrong-value"
+        },
+        "response_status": 401,
+        "body_excerpt": "Invalid username or password"
+      }
+    },
+    {
+      "id": "O_62b45b85e136",
+      "facts": {
+        "request": {
+          "username": "absent@example.test",
+          "password": "wrong-value"
+        },
+        "response_status": 401,
+        "body_excerpt": "Invalid username or password"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

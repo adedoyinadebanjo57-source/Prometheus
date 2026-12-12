@@ -1,0 +1,25 @@
+# Owned lab container for acceptance runs
+#
+# Loopback only. The port mapping binds 127.0.0.1 so the deliberately vulnerable
+# application is not reachable from the local network. Do not change that.
+#
+#   docker compose -f tools/lab/docker-compose.yml up -d
+#   prometheus engagement create --name juice --lab --target http://127.0.0.1:3000/ \
+#     --authorized-check security_headers --yes
+#
+# Remove with `docker compose -f tools/lab/docker-compose.yml down`.
+#
+# The image tag is `latest` so this file works without a registry lookup; pin the
+# exact tag or digest you reviewed before relying on a container result.
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    container_name: prometheus-owned-juice-shop
+    ports:
+      - "127.0.0.1:3000:3000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"

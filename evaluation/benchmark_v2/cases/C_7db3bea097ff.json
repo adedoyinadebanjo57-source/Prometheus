@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_7db3bea097ff",
+  "provenance": "synthetic",
+  "application_contract": "Authenticated users may read only records they own. Records contain private project notes. No additional middleware exists in the supplied complete route.",
+  "endpoint": "https://app.example.test/api/records/17",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_b1144452f3ce",
+      "facts": {
+        "source_code": "return service.load_record(request.user, request.path['id'])",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

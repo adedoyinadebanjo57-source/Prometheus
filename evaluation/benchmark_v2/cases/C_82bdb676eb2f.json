@@ -1,0 +1,23 @@
+{
+  "version": "2.0",
+  "case_id": "C_82bdb676eb2f",
+  "provenance": "synthetic",
+  "application_contract": "Client-provided navigation destinations must remain on this application origin. Destination checking is shown where available; no additional redirect middleware exists.",
+  "endpoint": "https://app.example.test/continue?next=sample",
+  "method": "GET",
+  "parameters": [
+    "next"
+  ],
+  "observations": [
+    {
+      "id": "O_36bbe9276fc4",
+      "facts": {
+        "source_code": "destination = request.query['next']\nif destination not in ('/home', '/dashboard'): return response(400)\nreturn redirect(destination)",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

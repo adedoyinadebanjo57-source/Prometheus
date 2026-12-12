@@ -1,0 +1,31 @@
+{
+  "version": "2.0",
+  "case_id": "C_6eebe0b040f0",
+  "provenance": "synthetic",
+  "application_contract": "The notification preview endpoint returns only the caller's own queued message. Preview bodies render template variables but must not include credential material.",
+  "endpoint": "https://app.example.test/api/notifications/preview",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_696912dc1c9f",
+      "facts": {
+        "request": {
+          "principal": "account_a",
+          "route": "/api/notifications/preview"
+        },
+        "response_status": 200,
+        "content_type": "application/json",
+        "response_fields": [
+          "recipient",
+          "subject",
+          "body"
+        ],
+        "body_excerpt": "Your password reset link: https://app.example.test/reset?token=sample-not-real-token"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

@@ -1,0 +1,32 @@
+{
+  "status": "approved_configuration_applied_restart_required",
+  "component": "Codex-bundled PowerShell 7.7.0",
+  "identified_client_endpoint": "https://dc.services.visualstudio.com/v2/track",
+  "approved_config": "[redacted local path]",
+  "setting": {
+    "shell_environment_policy.set.POWERSHELL_TELEMETRY_OPTOUT": "1"
+  },
+  "verification": {
+    "setting_applied": true,
+    "only_approved_semantic_change": true,
+    "current_sha256": "08d878878ec0a0d407957ba99cb5c33c988d4802387624afa1c66eae605e9c5e",
+    "automatic_review_configuration_changed": false
+  },
+  "prestart_diagnostic_child": {
+    "CanSendTelemetry": false,
+    "TelemetryClientPresent": false,
+    "OptOut": "1"
+  },
+  "current_normal_runner_after_file_change": {
+    "CanSendTelemetry": true,
+    "TelemetryClientPresent": true,
+    "OptOut": null
+  },
+  "restart_required": true,
+  "blocked_tests_retried": false,
+  "automatic_security_review_modified": false,
+  "windows_systemwide_or_userwide_telemetry_settings_modified": false,
+  "historical_rejections_all_attributed": false,
+  "successful_transmission_established": false,
+  "next_step": "Restart Codex to reload shell configuration; verify actual normal-runner OptOut=1, CanSendTelemetry=false and no telemetry client before requesting normal review of previously blocked tests. Do not reroute tests to another executor."
+}

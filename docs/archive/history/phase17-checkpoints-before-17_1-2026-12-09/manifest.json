@@ -1,0 +1,40 @@
+{
+  "preserved_exact_bytes": true,
+  "files": [
+    {
+      "original": "IMPLEMENTATION_PLAN.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/IMPLEMENTATION_PLAN.md",
+      "sha256": "f1a5a047187b7b0cd23e7e5d1065834c53441ee16f6c11ac242eaa05c983fa65"
+    },
+    {
+      "original": "docs/FEATURE_STATUS.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/docs__FEATURE_STATUS.md",
+      "sha256": "edab83cdf1f37e1445857bf601d9e632b37c5d2164d15b4fd8ca67ce3e662380"
+    },
+    {
+      "original": "docs/PHASE17_SKILLFILE_INTELLIGENCE.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/docs__PHASE17_SKILLFILE_INTELLIGENCE.md",
+      "sha256": "7d8c0ddd3c214004b8f24dcafff9abc81343b55e6fe6e7122646a0763da967f4"
+    },
+    {
+      "original": "ROADMAP.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/ROADMAP.md",
+      "sha256": "2ec8943829197ff6f829e6d97d17bb65ef7e67bedfe8c0fcc1ef64e073ffef44"
+    },
+    {
+      "original": "README.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/README.md",
+      "sha256": "a699422782bedc66a9b5cca1b2d7a7e05b7de0c9812c19d9665d972fd3d6f0d5"
+    },
+    {
+      "original": "docs/ARCHITECTURE.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/docs__ARCHITECTURE.md",
+      "sha256": "31e22ba9a49418c226975459a6c07000ff4ddee554c2f27a4bebc0f6cbb49404"
+    },
+    {
+      "original": "CONTRIBUTING.md",
+      "archive": "docs/history/phase17-checkpoints-before-17_1-2026-12-09/CONTRIBUTING.md",
+      "sha256": "bfbbe1982a5098173774a18ce107560e77467256f22551bc29ddff29f7f0782e"
+    }
+  ]
+}

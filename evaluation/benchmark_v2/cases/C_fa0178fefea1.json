@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  "case_id": "C_fa0178fefea1",
+  "provenance": "synthetic",
+  "application_contract": "Client-provided navigation destinations must remain on this application origin. Destination checking is shown where available; no additional redirect middleware exists.",
+  "endpoint": "https://app.example.test/continue?next=sample",
+  "method": "GET",
+  "parameters": [
+    "next"
+  ],
+  "observations": [
+    {
+      "id": "O_0dd5eec648f0",
+      "facts": {
+        "redirect_trace": {
+          "destination_source": "validated application-relative path",
+          "origin_check": true,
+          "response_status": 302
+        },
+        "trace_complete": true,
+        "content_type": "application/json",
+        "previous_result": "negative_observation"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

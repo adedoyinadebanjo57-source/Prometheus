@@ -1,0 +1,35 @@
+{
+  "version": "2.0",
+  "case_id": "C_ceb30a43c27d",
+  "provenance": "synthetic",
+  "application_contract": "Logout revokes the server-side session. Reuse of the previous cookie afterwards must be rejected by the auth middleware.",
+  "endpoint": "https://app.example.test/api/session",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_9466050b629c",
+      "facts": {
+        "request": {
+          "step": "logout",
+          "cookie": "session=sample"
+        },
+        "response_status": 200
+      }
+    },
+    {
+      "id": "O_d20eab2e94cd",
+      "facts": {
+        "request": {
+          "step": "reuse-after-logout",
+          "cookie": "session=sample"
+        },
+        "response_status": 401,
+        "body_excerpt": "Session is no longer valid"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

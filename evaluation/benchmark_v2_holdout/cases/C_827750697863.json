@@ -1,0 +1,32 @@
+{
+  "version": "2.0",
+  "case_id": "C_827750697863",
+  "provenance": "synthetic",
+  "application_contract": "Unexpected failures return a generic error page without internal identifiers. Verbose logging is permitted server-side only.",
+  "endpoint": "https://app.example.test/api/reports/export",
+  "method": "POST",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_bff81708060d",
+      "facts": {
+        "request": {
+          "report": "quarterly",
+          "format": "csv"
+        },
+        "response_status": 500,
+        "content_type": "text/html",
+        "body_excerpt": "<h1>Something went wrong</h1><p>Reference: none</p>"
+      }
+    },
+    {
+      "id": "O_9c69e9e5b11d",
+      "facts": {
+        "observation": "No stack trace, path or query text appears in the response."
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

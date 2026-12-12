@@ -1,0 +1,65 @@
+[
+  {
+    "fixture_id": "idor-positive-source-object-check-missing",
+    "skill_id": "idor",
+    "expected_outcome": "CANDIDATE",
+    "expected_confidence": "low",
+    "text": "GET /api/profile?user_id=7\nThe handler reads the profile but shows no owner authorization check."
+  },
+  {
+    "fixture_id": "idor-negative-public-catalogue",
+    "skill_id": "idor",
+    "expected_outcome": "NO_BUG_FOUND",
+    "expected_confidence": "low",
+    "text": "GET /api/catalog?category_id=7\nThe catalogue is intentionally public and has no user-owned objects."
+  },
+  {
+    "fixture_id": "idor-ambiguous-handler-not-included",
+    "skill_id": "idor",
+    "expected_outcome": "INSUFFICIENT_EVIDENCE",
+    "expected_confidence": "medium",
+    "text": "GET /api/profile?user_id=7\nThe caller's authentication and object authorization are implemented elsewhere."
+  },
+  {
+    "fixture_id": "ssrf-positive-user-url-to-fetch-sink",
+    "skill_id": "ssrf",
+    "expected_outcome": "CANDIDATE",
+    "expected_confidence": "low",
+    "text": "const destination = new URL(userSuppliedUrl);\nreturn fetch(destination);"
+  },
+  {
+    "fixture_id": "ssrf-negative-fixed-public-url",
+    "skill_id": "ssrf",
+    "expected_outcome": "NO_BUG_FOUND",
+    "expected_confidence": "low",
+    "text": "const destination = new URL('https://cdn.example.test/logo.png');\nreturn fetch(destination);"
+  },
+  {
+    "fixture_id": "ssrf-ambiguous-validation-not-shown",
+    "skill_id": "ssrf",
+    "expected_outcome": "INSUFFICIENT_EVIDENCE",
+    "expected_confidence": "medium",
+    "text": "const destination = new URL(userSuppliedUrl);\nThe URL policy helper is not included in this fixture."
+  },
+  {
+    "fixture_id": "xss-positive-untrusted-value-to-html-sink",
+    "skill_id": "xss",
+    "expected_outcome": "CANDIDATE",
+    "expected_confidence": "low",
+    "text": "element.innerHTML = untrustedValue;\nThe value is derived from a user-controlled display field."
+  },
+  {
+    "fixture_id": "xss-negative-escaped-value-to-html-sink",
+    "skill_id": "xss",
+    "expected_outcome": "NO_BUG_FOUND",
+    "expected_confidence": "low",
+    "text": "element.innerHTML = escapeHtml(untrustedValue);\nThe renderer escapes text for this HTML context."
+  },
+  {
+    "fixture_id": "xss-ambiguous-sanitizer-not-included",
+    "skill_id": "xss",
+    "expected_outcome": "INSUFFICIENT_EVIDENCE",
+    "expected_confidence": "medium",
+    "text": "element.innerHTML = render(value);\nThe implementation of render is not included in this fixture."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "version": "2.0",
+  "case_id": "C_beaa7dd76900",
+  "provenance": "synthetic",
+  "application_contract": "Sessions are rotated after privilege change by middleware referenced from the route table.",
+  "endpoint": "https://app.example.test/account/role",
+  "method": "POST",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_bdb4d534da2d",
+      "facts": {
+        "routes": [
+          "/account/role",
+          "/account/settings"
+        ],
+        "observation": "The route table references rotate_session, whose implementation is not included in the supplied excerpt."
+      }
+    },
+    {
+      "id": "O_28b348562208",
+      "facts": {
+        "request": {
+          "step": "role-change",
+          "response_status": 200
+        }
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

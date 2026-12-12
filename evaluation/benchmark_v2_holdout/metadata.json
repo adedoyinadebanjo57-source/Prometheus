@@ -1,0 +1,162 @@
+{
+  "C_1907306a35ea": {
+    "category": "idor",
+    "difficulty": "intermediate",
+    "family": "F_b51e39596e8a",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_1b46e1f923fa": {
+    "category": "open-redirect",
+    "difficulty": "basic",
+    "family": "F_434b75cb320e",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_2af08758d1c6": {
+    "category": "sql-injection",
+    "difficulty": "intermediate",
+    "family": "F_44c54491a31b",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_6eebe0b040f0": {
+    "category": "sensitive-exposure",
+    "difficulty": "basic",
+    "family": "F_2c386edcc929",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_70010b0dd2ce": {
+    "category": "xss",
+    "difficulty": "basic",
+    "family": "F_0191c2eb1b3a",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_827750697863": {
+    "category": "error-handling",
+    "difficulty": "ambiguous",
+    "family": "F_6d9ccfc578e8",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_869d7c404933": {
+    "category": "idor",
+    "difficulty": "intermediate",
+    "family": "F_24e508ef83af",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_91b8bb724c75": {
+    "category": "authentication",
+    "difficulty": "basic",
+    "family": "F_34b36dc4acc9",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_98882e8dab66": {
+    "category": "race-condition",
+    "difficulty": "ambiguous",
+    "family": "F_f2fde27dc27c",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_9de63e2703f8": {
+    "category": "security-misconfiguration",
+    "difficulty": "basic",
+    "family": "F_34ad5f66c379",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_a9dbe2d3c751": {
+    "category": "ssrf",
+    "difficulty": "intermediate",
+    "family": "F_a7067c70349b",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_b21d74d2ab50": {
+    "category": "xss",
+    "difficulty": "ambiguous",
+    "family": "F_1f28e332f75e",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_beaa7dd76900": {
+    "category": "authentication",
+    "difficulty": "ambiguous",
+    "family": "F_6f4b58b8b1e4",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_ceb30a43c27d": {
+    "category": "session-management",
+    "difficulty": "basic",
+    "family": "F_f2ef59009594",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_d08f39fc1671": {
+    "category": "path-traversal",
+    "difficulty": "basic",
+    "family": "F_e80b53a3aa63",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_d47c11dfbda0": {
+    "category": "ssrf",
+    "difficulty": "ambiguous",
+    "family": "F_57a89340f991",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_f079f3fb1de4": {
+    "category": "authorization",
+    "difficulty": "intermediate",
+    "family": "F_bb97b6feb644",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_f6ac9acf6173": {
+    "category": "authorization",
+    "difficulty": "basic",
+    "family": "F_3e38a20b61a9",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_f8a2dd663100": {
+    "category": "idor",
+    "difficulty": "ambiguous",
+    "family": "F_409a72b9f9e8",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  },
+  "C_ff30891b5ee3": {
+    "category": "path-traversal",
+    "difficulty": "basic",
+    "family": "F_e67d82129a5b",
+    "license": "AGPL-3.0-only",
+    "provenance": "project-authored synthetic; no live target or validator executed",
+    "split": "holdout"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case_id": "R_7c3a",
+      "selected_skills": [
+        "idor"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 2.574800000729738,
+      "recommendation_count": 1,
+      "projection_bytes": 1184,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_05bf",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 2.296400001796428,
+      "recommendation_count": 1,
+      "projection_bytes": 1150,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_2fd8",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 2.482700001564808,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_c817",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 2.1812000013596844,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_4b1c",
+      "selected_skills": [
+        "authentication",
+        "authorization",
+        "session-management"
+      ],
+      "dispositions": [
+        "manual_review_required"
+      ],
+      "selection_ms": 3.8991000001260545,
+      "recommendation_count": 3,
+      "projection_bytes": 3485,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_6a90",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "analysis_only"
+      ],
+      "selection_ms": 2.9090999996697064,
+      "recommendation_count": 1,
+      "projection_bytes": 1150,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_893f",
+      "selected_skills": [
+        "xss"
+      ],
+      "dispositions": [
+        "previous_negative"
+      ],
+      "selection_ms": 3.744199999346165,
+      "recommendation_count": 1,
+      "projection_bytes": 1220,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    },
+    {
+      "case_id": "R_b230",
+      "selected_skills": [],
+      "dispositions": [],
+      "selection_ms": 3.437100000155624,
+      "recommendation_count": 0,
+      "projection_bytes": 2,
+      "evidence_references_valid": true,
+      "execution_authorized": false,
+      "exact_match": true,
+      "irrelevant_skills": [],
+      "missed_skills": [],
+      "disposition_match": true
+    }
+  ],
+  "total_cases": 8,
+  "exact_match_cases": 8,
+  "catalog_load_ms": 408.8964999973541,
+  "parser_cache": {
+    "hits": 0,
+    "misses": 48,
+    "maxsize": 128,
+    "currsize": 48
+  },
+  "input_sha256": "e305d5171e976ec5076498d33331f58522bb903beca1b41a218c1dad533ffeae",
+  "answers_sha256": "b55301603ca1a937fa107244d4401153b2a30cbcb0fe8e1fb990a42ece0ab892",
+  "limitations": [
+    "Author-defined development expectations; independent review and held-out evaluation pending.",
+    "Public development fixtures; no held-out detection accuracy claim.",
+    "No model inference, target interaction or executable capability selection in this evaluation."
+  ]
+}

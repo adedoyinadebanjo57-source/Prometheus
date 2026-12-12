@@ -1,0 +1,2839 @@
+{
+  "skill_count": 48,
+  "manual_only": 45,
+  "author_reviewed_analysis_skills": 10,
+  "independently_reviewed_skills": 0,
+  "duplicate_full_body_groups": [],
+  "limitations": [
+    "Exact body comparison does not detect all semantic overlap.",
+    "Section presence does not establish technical correctness.",
+    "Capability registration does not establish installation, permission or successful execution.",
+    "Existing OWASP references are retained; no new version-specific Top 10 classification is asserted."
+  ],
+  "skills": [
+    {
+      "skill_id": "api-inventory",
+      "filename": "api-inventory.md",
+      "vulnerability_category": "API_INVENTORY",
+      "owasp_classification": "Existing OWASP reference area: Improper API inventory management",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3937
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "versioned APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "api_inventory_diff_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "f7bce37fe125dc76802fa22b4a6b01b7ddda4bba80c80b40752a5a004981c664",
+      "normalized_body_hash": "2cb2cc7d0ca1632c350b3ccb51171e15547ddb734ff8ebe52fd0bd5075f5a29b",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "authentication",
+      "filename": "authentication.md",
+      "vulnerability_category": "BROKEN_AUTHENTICATION",
+      "owasp_classification": "Existing OWASP reference area: Broken authentication",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4770
+      },
+      "detection_indicators": [
+        "session_observation",
+        "auth_required"
+      ],
+      "relevant_technologies": [
+        "login and API identity"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Identify the intended authentication state and credential lifecycle using operator-owned test identities."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "auth_matrix_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "A login form, uniform error page or an HTTP 200 login response does not establish a credential acceptance defect."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "48b70c5bb4ab8301ea6218d579ed0aeb5ce877c33aa9bd7a82af2bb8a694ead7",
+      "normalized_body_hash": "63b203e9d6c013b1594d9093fef9accb54ae355ce29efff92748ed8bee0d803e",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "authorization",
+      "filename": "authorization.md",
+      "vulnerability_category": "BROKEN_FUNCTION_AUTHORIZATION",
+      "owasp_classification": "Existing OWASP reference area: Broken function-level authorization",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4713
+      },
+      "detection_indicators": [
+        "api_endpoint",
+        "auth_required"
+      ],
+      "relevant_technologies": [
+        "web and API routes"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Document the operation's role matrix and authorized synthetic principal roles; authentication alone does not establish function access."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "role_matrix_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "A 401 or 403 response is not an authorization vulnerability and cannot substitute for an identity comparison."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "fa1fe7f0574962fe7e15a677125e34578e5e511b9ba0c736877a2c68e95af999",
+      "normalized_body_hash": "2237064f3dc5b4537d33c54cb4684ad9f9b6406606097a32e08629a11d286b69",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "business-logic",
+      "filename": "business-logic.md",
+      "vulnerability_category": "BUSINESS_LOGIC",
+      "owasp_classification": "Existing OWASP reference area: Business logic abuse",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4139
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "multi-step workflows"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "business_logic_state_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "17f26cb34e86150510ed0cd8b169bcdf1c82bfdc91497768665314c50984e9be",
+      "normalized_body_hash": "693496a86f36a2f88f4929981dfb2ab6e832e1ec79fb70c0996b44ae2347a994",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "cache-deception",
+      "filename": "cache-deception.md",
+      "vulnerability_category": "CACHE_DECEPTION",
+      "owasp_classification": "Existing OWASP reference area: Web cache deception",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4120
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "HTTP caches"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "cache_key_diff_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "1f36e71db66b9c8f538e98844f83c557cc434fd2e4c562dcdea2b8be18a2b9c2",
+      "normalized_body_hash": "6a625f6f56f360102778818384976b83e44c6179369cb91737d04b8c0aa2896f",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "cache-poisoning",
+      "filename": "cache-poisoning.md",
+      "vulnerability_category": "CACHE_POISONING",
+      "owasp_classification": "Existing OWASP reference area: Web cache poisoning",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3869
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "HTTP caches"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "cache_poison_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "1694e95697d110d0f4a67ac1f7226c0d14c9b37879448ddce63edcb3d442b5a7",
+      "normalized_body_hash": "87d0c0829ae3171255e2e91618aee79fd0f40fba2969238b4bd20894e479809f",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "clickjacking",
+      "filename": "clickjacking.md",
+      "vulnerability_category": "CLICKJACKING",
+      "owasp_classification": "Existing OWASP reference area: Clickjacking exposure",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3871
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "browser UI"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "frame_protection_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "d4e3ac831543f61319271805b0e609aae7d1f9bacd8ee8deda285a7de02fe7ef",
+      "normalized_body_hash": "331c6fa4d1ee3d6cb435d5819de0ed14fdc6d8d9eebb49bc35bb351a315d7dbb",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "client-side-redirect",
+      "filename": "client-side-redirect.md",
+      "vulnerability_category": "CLIENT_SIDE_URL",
+      "owasp_classification": "Existing OWASP reference area: Client-side URL trust",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3970
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "browser navigation"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "client_redirect_trace_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "424f370455182c7c647a05889da2ddde445950905a13d08b5af0ec13402da10d",
+      "normalized_body_hash": "14d47909edae4926de00923a6b8289138162b141a765b00acee193a1faf9362c",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "command-injection",
+      "filename": "command-injection.md",
+      "vulnerability_category": "COMMAND_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: OS command injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4212
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "server processes"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "command_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "b53c1cafdb2532b2b3aa44fdfc44bde0e83f26bb3fe43f14a297e2ce72974ba3",
+      "normalized_body_hash": "7ac14d4ea3386546d1de5f0cc2dc357fa30daa51c4e3db2c98375abfe2470e4b",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "cors",
+      "filename": "cors.md",
+      "vulnerability_category": "CORS",
+      "owasp_classification": "Existing OWASP reference area: CORS trust misconfiguration",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3971
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "browser APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "cors_origin_matrix_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "f460ef0a697de102bda56ea8144aa83f0864b72495e4167ec76d0f6e21000006",
+      "normalized_body_hash": "1806f0cca4bc5b69ece0f47b60b5439c31b4f559cb536424dabd5fe05bc45502",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "csrf",
+      "filename": "csrf.md",
+      "vulnerability_category": "CSRF",
+      "owasp_classification": "Existing OWASP reference area: Cross-site request forgery",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4058
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "browser sessions"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "csrf_state_change_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "fd1c0e7c3a52ed88cca281aaa75b8348365d6c5a4ecc1d206900d26b2995f6cb",
+      "normalized_body_hash": "1673cfbb3916320bd5294e1c1ff4b6fede0906a32aee37a83ba4d788fb8d95aa",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "deserialization",
+      "filename": "deserialization.md",
+      "vulnerability_category": "DESERIALIZATION",
+      "owasp_classification": "Existing OWASP reference area: Unsafe deserialization",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4016
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "serialization frameworks"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "deserialization_type_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "ed11253dde26f05930cfd2ab367291766965a952ef1fbe8bd3dff9b870b1dc05",
+      "normalized_body_hash": "6b31ef65454f56e3311204981564ee9ea445647006965527ad553d0b21df9c7b",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "dom-clobbering",
+      "filename": "dom-clobbering.md",
+      "vulnerability_category": "DOM_CLOBBERING",
+      "owasp_classification": "Existing OWASP reference area: DOM clobbering",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3975
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "browser DOM"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "dom_clobber_map_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "b197889456d838e8562f7491093a93d82a93b16b4ca85b8d19c58af6753bf316",
+      "normalized_body_hash": "f8354dd9be4ca72b8b8b760c93c2dec2131807789c086548d553de882040fa08",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "error-handling",
+      "filename": "error-handling.md",
+      "vulnerability_category": "ERROR_DISCLOSURE",
+      "owasp_classification": "Existing OWASP reference area: Verbose error or exception disclosure",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3909
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "web errors"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "error_disclosure_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "7480e0fcc64ef5bc0a0a5b94b9560e9c5c4fc9f865703062ff13dd18391560f0",
+      "normalized_body_hash": "3cf446b02dac958bafd582a41bc723224428aaa7734cdfff8b204760a7e3feb5",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "file-inclusion",
+      "filename": "file-inclusion.md",
+      "vulnerability_category": "FILE_INCLUSION",
+      "owasp_classification": "Existing OWASP reference area: Local or remote file inclusion",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3936
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "template and file loaders"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "inclusion_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "c02a2b84a94ae865117bcad1c69a547d663b95583c9a4598881154589d16edf7",
+      "normalized_body_hash": "a568b7f02bb0789a7960c93ab2297146cd839d95e9ecd316711c4e24aa35aa1e",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "file-upload",
+      "filename": "file-upload.md",
+      "vulnerability_category": "FILE_UPLOAD",
+      "owasp_classification": "Existing OWASP reference area: Unsafe file upload",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3953
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "upload handlers"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "upload_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "2ca3118ce441fc75982a8fc00518a6385398c3e057bd8cb79af389a23c09b9b8",
+      "normalized_body_hash": "db9a5512f434f20f841660f5223f10929f40ab9305d79a1fbc0c41d8374f65fb",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "graphql",
+      "filename": "graphql.md",
+      "vulnerability_category": "GRAPHQL_SECURITY",
+      "owasp_classification": "Existing OWASP reference area: GraphQL authorization and exposure",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3922
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "GraphQL APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "graphql_authz_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "9cd82c26c8e91db62d6ad9c27ca16af6df630178c6e0959b0ce5898cd43ac94d",
+      "normalized_body_hash": "a00fbd31e378782750a7502d15dd431f2d74553cdaf04ffaa2ba66cc4e606aae",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "header-injection",
+      "filename": "header-injection.md",
+      "vulnerability_category": "HEADER_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: HTTP response header injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3960
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "HTTP responses"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "header_split_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "df308ae9545642ff8978ad630fd8f2e43a49aea8d736d142d52ff544a1b16d54",
+      "normalized_body_hash": "d563762b785a138b82c560a6faa48e54a0005def70c9c9ebf74244a62bd10ab1",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "host-header",
+      "filename": "host-header.md",
+      "vulnerability_category": "HOST_HEADER",
+      "owasp_classification": "Existing OWASP reference area: Host header trust",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3985
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "HTTP routing"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "host_header_trust_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "cb815891b301c06311b596f1106c9a7e00e043f7560e9929d1ba4b2161b1b223",
+      "normalized_body_hash": "ebaa15f3d61ac549931db3f4909edfd3e904f945d5e12bda716da367e7982375",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "idor",
+      "filename": "idor.md",
+      "vulnerability_category": "IDOR_BOLA",
+      "owasp_classification": "Existing OWASP reference area: Insecure Direct Object Reference / Broken Object Level Authorization",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 6368
+      },
+      "detection_indicators": [
+        "api_endpoint",
+        "object_path"
+      ],
+      "relevant_technologies": [
+        "HTTP APIs",
+        "REST",
+        "GraphQL",
+        "server-side object handlers"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Establish ownership rules, two authorized synthetic principals and the expected visibility of the same owned object."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "idor_pairwise_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "Sequential identifiers, different object lengths or an HTTP 200 status do not establish unauthorized disclosure."
+      ],
+      "selection_status": "legacy_indicator_rule_eligible",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/",
+        "https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/12-API_Testing/02-API_Broken_Object_Level_Authorization/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/",
+        "https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/12-API_Testing/02-API_Broken_Object_Level_Authorization/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "d9f80d69fffc5fcb690dc4029740d4276c315a376771ecbfeb5af60a29b24bcb",
+      "normalized_body_hash": "f6c048d524c9ecc645140f30b34abdc4f385a3ac598be29e3faff20a6dc2ed2a",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "jwt",
+      "filename": "jwt.md",
+      "vulnerability_category": "JWT_VALIDATION",
+      "owasp_classification": "Existing OWASP reference area: JWT validation weakness",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4053
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "JWT APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "jwt_verification_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "9f4dea5433e666f7f9cf209e4145608e82a52d41b5eb83ee68b44aed30d664d4",
+      "normalized_body_hash": "bbda6ff01146a17fd33d7d1085b115ef7b58bed0c0757fcf03f406dd4cb5bf83",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "ldap-injection",
+      "filename": "ldap-injection.md",
+      "vulnerability_category": "LDAP_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: LDAP injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3975
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "LDAP directories"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "ldap_filter_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "abb3d0a9a037cf071b50e67c8edf5d21414fe13d9120bed51fe1e542b3840bd8",
+      "normalized_body_hash": "ed19070a00053feeccf015f01b447c7c741dbf025450260926f58aaa68807df7",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "logging-monitoring",
+      "filename": "logging-monitoring.md",
+      "vulnerability_category": "LOGGING_MONITORING",
+      "owasp_classification": "Existing OWASP reference area: Insufficient security logging",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3915
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "application audit"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "audit_event_check_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "d859a6878dce828b84eb0ea388b197e5ad12888a1af1e3c9e5447e6d8b1bb4bf",
+      "normalized_body_hash": "cc0c723b9de70589f980106111f548e1d620e36c4861d0cca3581de5dc8347c3",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "mass-assignment",
+      "filename": "mass-assignment.md",
+      "vulnerability_category": "MASS_ASSIGNMENT",
+      "owasp_classification": "Existing OWASP reference area: Mass assignment or property-level authorization",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3953
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "JSON APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "mass_assignment_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "5024c67c486d68eec5b8978d5a56f9decb4d13f956ef9ebd87be2ac050d583d7",
+      "normalized_body_hash": "ac22128ae4960d5b281b9e1895ee9f2ea5cab2bb45d09c21c56e4173f44e5f7e",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "mfa",
+      "filename": "mfa.md",
+      "vulnerability_category": "MFA_FLOW",
+      "owasp_classification": "Existing OWASP reference area: Multi-factor authentication flow weakness",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4001
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "authentication flows"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "mfa_enforcement_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "913bfa24d3e8ecfe4835c99b5fa365274b5425c376e9290ede17af9270230160",
+      "normalized_body_hash": "160f349ec2bdd253f9cc61162fb1d717021d4cf243ae2512c3abf80ab654a624",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "nosql-injection",
+      "filename": "nosql-injection.md",
+      "vulnerability_category": "NOSQL_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: NoSQL injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3979
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "document databases"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "nosql_operator_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "8cd0c82f9febe2bd2d583cf4f41edd3998406388f546a9e05d6a43a030ca28ff",
+      "normalized_body_hash": "406ece453935a9797864804f18e23043164764a7b9eb82aa95e12f08cb86b2e4",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "oauth-oidc",
+      "filename": "oauth-oidc.md",
+      "vulnerability_category": "OAUTH_OIDC",
+      "owasp_classification": "Existing OWASP reference area: OAuth or OIDC flow weakness",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4069
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "OAuth and OpenID Connect"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "oauth_binding_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "cedb11beba6a154dcc57cbc30707456a28e48f99459191a9d97d471f0834ca50",
+      "normalized_body_hash": "0d667f7354079ee9804326a031befadf31c138994f9b8546d80271e0d02987c9",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "open-redirect",
+      "filename": "open-redirect.md",
+      "vulnerability_category": "OPEN_REDIRECT",
+      "owasp_classification": "Existing OWASP reference area: Open redirect",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3938
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "web redirects"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "redirect_allowlist_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "adda21f70daf3b1d1044db5f428ad2c8cd890b708917792242e525e7abc234a0",
+      "normalized_body_hash": "59064223984a386b0eb45fbad53f4df7912e95fa601d85325af4f7aedcc62930",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "password-reset",
+      "filename": "password-reset.md",
+      "vulnerability_category": "PASSWORD_RESET",
+      "owasp_classification": "Existing OWASP reference area: Password reset weakness",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3996
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "account recovery"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "reset_token_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "5116ea6aa2e386a2c04876734a07889dca520fc7c7f1c3962256c7e97af273f0",
+      "normalized_body_hash": "230d8cbb4be69d6f6827c1680db0d66bb1c992769a8ca14e10e016779d117a0a",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "path-traversal",
+      "filename": "path-traversal.md",
+      "vulnerability_category": "PATH_TRAVERSAL",
+      "owasp_classification": "Existing OWASP reference area: Path traversal",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4656
+      },
+      "detection_indicators": [
+        "filesystem_parameter"
+      ],
+      "relevant_technologies": [
+        "file handlers"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Document the intended resource root and trace the recorded reference through decoding and canonical resolution."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "path_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "A static file name, blocked path or missing-resource response does not demonstrate unauthorized file access."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "f931f39f90b1730d73421b312de706da4b4ec2b0d96034cd6da77c39dd956df0",
+      "normalized_body_hash": "fd40677d89cf9393333364abb511fa5950257b1918506458490e89baadab9466",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "prototype-pollution",
+      "filename": "prototype-pollution.md",
+      "vulnerability_category": "PROTOTYPE_POLLUTION",
+      "owasp_classification": "Existing OWASP reference area: JavaScript prototype pollution",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3936
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "JavaScript objects"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "prototype_merge_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "fbaad45506743d70ccbad36157dbbcb7c29855caac207b7876056b8eb9f36dcc",
+      "normalized_body_hash": "70b665a34d42509b2a901f84aac34693e2e299f8ae718a41406b03877596d6b5",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "race-condition",
+      "filename": "race-condition.md",
+      "vulnerability_category": "RACE_CONDITION",
+      "owasp_classification": "Existing OWASP reference area: Race condition or TOCTOU",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3953
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "concurrent web flows"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "race_pair_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "7ec1584be6ac5e5473a001959891ec9f527cd0fce5a24f329ccfb1b6d1be7d9f",
+      "normalized_body_hash": "327f684828373c6c751891f997c44b91bf805c60b561327eb0559180736e3ce4",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "request-smuggling",
+      "filename": "request-smuggling.md",
+      "vulnerability_category": "REQUEST_SMUGGLING",
+      "owasp_classification": "Existing OWASP reference area: HTTP request desynchronization",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3917
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "HTTP intermediaries"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "smuggling_desync_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "cf761e3aa69367c2b6552899fbe9cfe24f60163a33424bc87492c39300b5221e",
+      "normalized_body_hash": "eb397959ed8ab9a27ab0fdba462bf0ddbefbe05360dc6e10ba4f7e36e4fcf3a2",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "resource-consumption",
+      "filename": "resource-consumption.md",
+      "vulnerability_category": "RESOURCE_CONSUMPTION",
+      "owasp_classification": "Existing OWASP reference area: Unrestricted API resource consumption",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4020
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "API workloads"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "resource_amplification_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "242435ec655d401a2723feaf3ec374864bff7b464c8ceab18ec9ea060c2672bc",
+      "normalized_body_hash": "49b5c91245d043115f8cc93fa560dd8e43696254677c7e0c59b6cc71a0fa3e12",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "security-misconfiguration",
+      "filename": "security-misconfiguration.md",
+      "vulnerability_category": "SECURITY_MISCONFIGURATION",
+      "owasp_classification": "Existing OWASP reference area: Security misconfiguration",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4598
+      },
+      "detection_indicators": [
+        "security_headers_observation"
+      ],
+      "relevant_technologies": [
+        "web deployments"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Identify the sensitive application behavior and the protection expected for the recorded response."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "header_security_observation_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "Absence of a header on a static resource does not establish impact on a sensitive application flow."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "ba8f8de0fc96a6ad05548cb0113dcaec2184d7323b6d5170fb77a91f23a54c7c",
+      "normalized_body_hash": "28ba916e04ef9b127bb35c2450987803685d728823cd26e8f56376edf5a8c33c",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "sensitive-business-flow",
+      "filename": "sensitive-business-flow.md",
+      "vulnerability_category": "SENSITIVE_BUSINESS_FLOW",
+      "owasp_classification": "Existing OWASP reference area: Unrestricted sensitive business flow",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3957
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "transactional APIs"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "flow_state_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "f62c79bab8a0ce980815098eda5343103ceceeaf0a2271a4967e7768e2526460",
+      "normalized_body_hash": "25c5308276cf9c06df26bf2ce0ced388fbe7462bd350c1b8145666c4b6c8cd5a",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "sensitive-exposure",
+      "filename": "sensitive-exposure.md",
+      "vulnerability_category": "SENSITIVE_EXPOSURE",
+      "owasp_classification": "Existing OWASP reference area: Sensitive information exposure",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4741
+      },
+      "detection_indicators": [
+        "sensitive_content_observation"
+      ],
+      "relevant_technologies": [
+        "web and API responses"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Establish the intended audience and data sensitivity without collecting unnecessary personal or authentication data."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "exposure_scan_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "Framework branding and generic stack-trace templates do not prove exposure of private application data."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "3b20cae47719511dd753b4faa418eb832134da679af91948256ee0bb9b73baf2",
+      "normalized_body_hash": "70c47e048c9d1d1d371b1f6fdee8ee3f6ba2efb7eb1f1913e0c3b1ea9d79b7f8",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "session-management",
+      "filename": "session-management.md",
+      "vulnerability_category": "SESSION_MANAGEMENT",
+      "owasp_classification": "Existing OWASP reference area: Session management weakness",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4666
+      },
+      "detection_indicators": [
+        "session_observation"
+      ],
+      "relevant_technologies": [
+        "cookies and sessions"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Establish session lifecycle expectations and capture only redacted operator-owned session metadata."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "session_lifecycle_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "A cookie name or a logout response alone does not establish whether the server invalidated the session."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "aa41f71c0a1edf8f8c92040999c01d852e97b2ac6700854313deb07e9eb83c93",
+      "normalized_body_hash": "498e9691426f985aa92e3e1bc909f49fc1ed1ff51810524642a858797cf60f82",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "sql-injection",
+      "filename": "sql-injection.md",
+      "vulnerability_category": "SQL_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: SQL injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 4775
+      },
+      "detection_indicators": [
+        "input_parameter",
+        "sql_context"
+      ],
+      "relevant_technologies": [
+        "SQL databases"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Establish that the recorded parameter reaches a SQL operation and identify the relevant query construction boundary."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "sql_syntax_probe_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "A generic HTTP 500, validation rejection or static database-error text does not demonstrate SQL injection."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "c591bcb25cec77232245ca01dd9404f930b0d9374d0da62ebaa3ac1371d9b976",
+      "normalized_body_hash": "d4bf9b632553e7ef0079666c7c7e6f539d2b4066ef7179531c05212d64996add",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "ssrf",
+      "filename": "ssrf.md",
+      "vulnerability_category": "SSRF",
+      "owasp_classification": "Existing OWASP reference area: Server-Side Request Forgery",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 5785
+      },
+      "detection_indicators": [
+        "url_parameter"
+      ],
+      "relevant_technologies": [
+        "server-side URL fetchers",
+        "webhook handlers",
+        "image or document importers",
+        "proxy and callback features"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Confirm the server-side fetch contract and destination authorization before interpreting a URL-input observation."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "ssrf_callback_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "Client-side navigation, local string parsing or a denied fetch can resemble a server-side fetch opportunity."
+      ],
+      "selection_status": "legacy_indicator_rule_eligible",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "https://owasp.org/API-Security/editions/2023/en/0xa7-server-side-request-forgery/"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+        "https://owasp.org/API-Security/editions/2023/en/0xa7-server-side-request-forgery/"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "547fdd8ac394c5923543e66fda3b2b7714c32d6e0fd3c639ce447c8004ac5866",
+      "normalized_body_hash": "630088b79ed23026b5da6a1fe3651be41a4ba3cd6d0f9e795785a0af876f262b",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "ssti",
+      "filename": "ssti.md",
+      "vulnerability_category": "SSTI",
+      "owasp_classification": "Existing OWASP reference area: Server-side template injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3895
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "template engines"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "template_eval_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "54661a6250b617df84284b94b98f8d8c6df5bca1cceaa4f02a3bf3925620767b",
+      "normalized_body_hash": "3ab169c6988ec78ca8e0fc5fa4757af157bb700642e94c40e07066f80239b70b",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "subdomain-takeover",
+      "filename": "subdomain-takeover.md",
+      "vulnerability_category": "SUBDOMAIN_TAKEOVER",
+      "owasp_classification": "Existing OWASP reference area: Dangling domain or subdomain takeover",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3855
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "DNS and hosting"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "subdomain_claim_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "10615ebcad8331d142f69787b717454838ecf489d09eef6637a55942ce8d9947",
+      "normalized_body_hash": "a183701fbbefdb288d43a499904c0508822cdaa46232c79a087a0aa17fdef4e9",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "unsafe-api-consumption",
+      "filename": "unsafe-api-consumption.md",
+      "vulnerability_category": "UNSAFE_API_CONSUMPTION",
+      "owasp_classification": "Existing OWASP reference area: Unsafe consumption of upstream APIs",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3944
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "third-party API clients"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "external_data_trust_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "555139409c6d6422180ab554dfd998b58e538da1a6ac72313dc74a6139d13ef1",
+      "normalized_body_hash": "b260c9a9e15bfa311e3cb4dbc52a75d014633e6855a9f2e010cdfbb7cc397049",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "weak-cryptography",
+      "filename": "weak-cryptography.md",
+      "vulnerability_category": "WEAK_CRYPTOGRAPHY",
+      "owasp_classification": "Existing OWASP reference area: Weak cryptographic use",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3974
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "application cryptography"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "crypto_profile_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "fa973a0ce2524313cd77fb4c67f6bf706ea29e49a1e37b142e0e598689566b3e",
+      "normalized_body_hash": "d538be4a137ab5beebfed99a077f20cd3ac3201597535b308e97c659da3c47ec",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "websocket",
+      "filename": "websocket.md",
+      "vulnerability_category": "WEBSOCKET_SECURITY",
+      "owasp_classification": "Existing OWASP reference area: WebSocket authorization and origin",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3812
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "WebSocket services"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "websocket_authz_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "b46c6a6d2ba23cc668065b1f23f5d3e5be5166df12df4cd8c739dea896c0ae4d",
+      "normalized_body_hash": "8ee485f3e6436801fd926370d99ce0b016ba42828343a8a88e501cd4b0d99d96",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "xpath-injection",
+      "filename": "xpath-injection.md",
+      "vulnerability_category": "XPATH_INJECTION",
+      "owasp_classification": "Existing OWASP reference area: XPath injection",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3924
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "XML query engines"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "xpath_boundary_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "05bcd96d223f1d9c753d3aa56cdba424d3eda8da3abe92f6b32a3f87d06463ee",
+      "normalized_body_hash": "3dc57cfa0b6d53d8e5b6f902891d8b4c9f61ebfdc52c034faec78ad07ccafcea",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "xss",
+      "filename": "xss.md",
+      "vulnerability_category": "XSS",
+      "owasp_classification": "Existing OWASP reference area: Cross-Site Scripting",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "intelligence",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 5843
+      },
+      "detection_indicators": [
+        "input_parameter",
+        "html_response"
+      ],
+      "relevant_technologies": [
+        "browser-rendered HTML",
+        "JavaScript and TypeScript",
+        "server-side templates",
+        "client-side frameworks"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Record the input origin, transformations, output context and intended browser behavior; a reflected string is insufficient."
+      ],
+      "required_permissions": [
+        "active assessment and explicit frozen policy are required for any separate execution"
+      ],
+      "registered_capability_references": [
+        "inert_marker_xss_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "Same-assessment evidence reference and recorded endpoint/observation identity."
+      ],
+      "false_positive_considerations": [
+        "HTML content type, parameter names and inert reflection alone do not demonstrate browser execution."
+      ],
+      "selection_status": "legacy_indicator_rule_eligible",
+      "missing_technical_guidance": [],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/01-Testing_for_Reflected_Cross_Site_Scripting"
+      ],
+      "source_attribution": [
+        "Project-authored analysis review; not independent editorial adjudication.",
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/01-Testing_for_Reflected_Cross_Site_Scripting"
+      ],
+      "editorial_verification_status": "author_reviewed_analysis_only",
+      "classification": "reviewed_analysis_only",
+      "content_hash": "d454f7aa2972d7ecefc4269a2dd03f88ffacf88e010795aeaf316f57a98286a7",
+      "normalized_body_hash": "d06b10b93ea68c8707bf242f98bbd9f620bf4c5709b591cefb9e3b95e63c3c4e",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    },
+    {
+      "skill_id": "xxe",
+      "filename": "xxe.md",
+      "vulnerability_category": "XXE",
+      "owasp_classification": "Existing OWASP reference area: XML external entity handling",
+      "version": "0.2.0",
+      "metadata_fields": [
+        "skill_id",
+        "version",
+        "vulnerability_type",
+        "selection",
+        "references",
+        "applicable_technologies",
+        "vulnerability_name"
+      ],
+      "technical_content_quality": {
+        "method": "section presence and author annotation; not independent technical adjudication",
+        "missing_sections": [],
+        "body_characters": 3931
+      },
+      "detection_indicators": [],
+      "relevant_technologies": [
+        "XML parsers"
+      ],
+      "endpoint_patterns": [],
+      "preconditions": [
+        "Unstructured guidance retained; structured review pending."
+      ],
+      "required_permissions": [
+        "Existing frozen policy and manual review remain authoritative."
+      ],
+      "registered_capability_references": [
+        "xxe_entity_v1"
+      ],
+      "capability_runtime_verification": "Not established by this catalog audit",
+      "evidence_requirements": [
+        "See existing Markdown evidence sections; structured review pending."
+      ],
+      "false_positive_considerations": [
+        "See existing Markdown exclusions; structured review pending."
+      ],
+      "selection_status": "manual_only",
+      "missing_technical_guidance": [
+        "Structured applicability and independent technical review pending."
+      ],
+      "duplicate_content_group": [],
+      "source_references": [
+        "https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/"
+      ],
+      "source_attribution": [
+        "Original source references retained; editorial attribution review pending."
+      ],
+      "editorial_verification_status": "not_independently_reviewed",
+      "classification": "partially_reviewed",
+      "content_hash": "aeb74b562c82c0fd966c0e23b29cc1038dd2aae127735af526597cb8e58f4257",
+      "normalized_body_hash": "c61bb50b664f509b29a57321684562109beb3d457a62b2259577a17f035ea127",
+      "legacy_execution_text": "Existing Markdown execution claims are not proof of operational availability."
+    }
+  ]
+}

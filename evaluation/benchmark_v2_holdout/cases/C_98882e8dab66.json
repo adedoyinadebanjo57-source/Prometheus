@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "case_id": "C_98882e8dab66",
+  "provenance": "synthetic",
+  "application_contract": "A coupon may be redeemed once per account. Concurrent submission is the hypothesized weakness.",
+  "endpoint": "https://app.example.test/api/coupons/redeem",
+  "method": "POST",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_8fc7ed3fffc5",
+      "facts": {
+        "request": {
+          "step": "single-redeem",
+          "coupon": "SAMPLE10"
+        },
+        "response_status": 200,
+        "body_excerpt": "{\"remaining_uses\":0}"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

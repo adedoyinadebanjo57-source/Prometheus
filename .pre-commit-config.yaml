@@ -1,0 +1,17 @@
+# Local quality gates: ruff (lint + format) and mypy on the safety-critical modules.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: mypy-safety-modules
+        name: mypy (network, scope, policy, workflow models, validators)
+        entry: python -m mypy src/prometheus/network.py src/prometheus/scope.py src/prometheus/policy.py src/prometheus/workflow_models.py src/prometheus/validators.py
+        language: system
+        pass_filenames: false
+        types: [python]

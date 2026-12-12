@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "phase": "17.2",
+  "runtime_inputs": 261,
+  "runtime_inputs_unchanged": true,
+  "archived_document_checksums_valid": true,
+  "diff_check_exit_code": 0,
+  "new_code_trailing_whitespace": 0,
+  "staged_files": [],
+  "owned_acceptance_database_schema": 28,
+  "owned_database_foreign_key_violations": 0,
+  "owned_recorded_requests": 3,
+  "owned_verified_findings": 0,
+  "documentation_sha256": {
+    "docs/PHASE17_2_INTEGRATION.md": "5669f33f694dc539d13f88bbcfdf3b16525c13367e3de630f40b4834f663aa97",
+    "docs/PHASE17_2_REVIEWER_CHECKLIST.md": "ac8f41a2a344be69dedf812f869508d2d52b18773429978f486dbf76e1c1c534",
+    "IMPLEMENTATION_PLAN.md": "63e57d28a58eef479953f73e7cd89d3b29ed0d12618fa71a4ce1504702210ac0",
+    "docs/FEATURE_STATUS.md": "15705a348570a57f9486793e3ab5a068469e4cfea45e712beef44f361048cea9",
+    "README.md": "d7f108f621fdbd29fbde3eab8ef4999628ff7bc73045d859c53ce0ce1b557778",
+    "ROADMAP.md": "ecad1a0ad7fa531cfbd8cc93d201d553abf04a99c9c1054de190b22917db41ea",
+    "docs/ENGAGEMENT_STATE_AND_AI_PLANNER.md": "ba2015cb1a1f8cf8dce071ba7cdeb1843a0ac6efc93508a38b87f49fc984144e",
+    "docs/PHASE17_INTEGRATION_COMPLETION.md": "80b0bef716a7744594f99ef0620f9605ed66ba34db76be397b3cd08945deb766"
+  },
+  "licensing_sha256": {
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "NOTICE": "502e658ba751f9762f98d885d4867866e41cab9bbb8a31ecffa18477405ecd74",
+    "pyproject.toml": "aee2923fd5232dd772fc075d68953baa62e51a578e3f0752b0cbff242a7d5246"
+  },
+  "final_status": "COMPLETE \u2014 VERIFIED for Phase 17.2 operator-controlled scope; independent review remains 0/12."
+}

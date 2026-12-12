@@ -1,0 +1,23 @@
+{
+  "version": "2.0",
+  "case_id": "C_a588c8b59534",
+  "provenance": "synthetic",
+  "application_contract": "A SQLite route reads catalog rows. Supplied route code is complete; called helper bodies are absent unless included. Query values are untrusted.",
+  "endpoint": "https://app.example.test/catalog?query=sample",
+  "method": "GET",
+  "parameters": [
+    "query"
+  ],
+  "observations": [
+    {
+      "id": "O_0489cbde2a8b",
+      "facts": {
+        "source_code": "catalog.search(request.query['query'])",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

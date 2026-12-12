@@ -1,0 +1,49 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {"name": "Synthetic Caido Export", "version": "1"},
+    "_caido": {"projectId": "fixture-project-7", "projectName": "Synthetic Fixture"},
+    "entries": [
+      {
+        "_caido": {"requestId": "request-fixture-1", "responseId": "response-fixture-1"},
+        "pageref": "page-fixture-1",
+        "request": {
+          "method": "GET",
+          "url": "https://app.example.test/search?q=INERT_MARKER_FIXTURE",
+          "headers": [{"name": "Accept", "value": "application/json"}],
+          "cookies": []
+        },
+        "response": {"status": 200, "headers": [], "content": {"text": "synthetic response"}}
+      },
+      {
+        "_caido": {"requestId": "request-fixture-2", "responseId": "response-fixture-2"},
+        "pageref": "page-fixture-2",
+        "request": {"method": "GET", "url": "https://outside.example.test/", "headers": [], "cookies": []},
+        "response": {"status": 404, "headers": []}
+      },
+      {
+        "_caido": {"requestId": "request-fixture-3", "responseId": "response-fixture-3"},
+        "pageref": "page-fixture-3",
+        "request": {
+          "method": "POST",
+          "url": "https://app.example.test/api/update",
+          "headers": [{"name": "Cookie", "value": "session=synthetic-secret"}],
+          "cookies": [{"name": "session", "value": "synthetic-secret"}],
+          "postData": {"mimeType": "application/json", "text": "{\"state\":\"changed\"}"}
+        },
+        "response": {"status": 200, "headers": []}
+      },
+      {
+        "_caido": {"requestId": "request-fixture-4", "responseId": "response-fixture-4"},
+        "pageref": "page-fixture-4",
+        "request": {
+          "method": "GET",
+          "url": "https://app.example.test/view?token=fixture-secret",
+          "headers": [],
+          "cookies": []
+        },
+        "response": {"status": 200, "headers": []}
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "case_id": "C_9de63e2703f8",
+  "provenance": "synthetic",
+  "application_contract": "Administrative configuration is readable only by members of the platform-admin group. The debug router is mounted only when the deployment flag is disabled.",
+  "endpoint": "https://app.example.test/api/debug/config",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_2ea340adc128",
+      "facts": {
+        "request": {
+          "principal": "standard_user",
+          "role": "member"
+        },
+        "response_status": 200,
+        "content_type": "application/json",
+        "response_fields": [
+          "database_host",
+          "api_key",
+          "feature_flags"
+        ]
+      }
+    },
+    {
+      "id": "O_fc4cea4af05d",
+      "facts": {
+        "observation": "The debug router is registered in the public route table."
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

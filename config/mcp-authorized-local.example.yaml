@@ -1,0 +1,139 @@
+# Local fixture example only. No server connects until a scoped assessment runs.
+servers:
+- name: caido_mcp
+  enabled: true
+  source_url: https://github.com/c0tton-fluff/caido-mcp-server
+  pinned_version: v4.4.0
+  reviewed_source: true
+  transport: stdio
+  # Must be installed by the operator and available on PATH.
+  command: caido-mcp-server
+  command_env: PROMETHEUS_CAIDO_MCP_COMMAND
+  installation_requirements: Install the reviewed Caido MCP binary for this OS, or set PROMETHEUS_CAIDO_MCP_COMMAND.
+  arguments:
+  - serve
+  endpoint_url: null
+  credential_env_vars:
+  - CAIDO_URL
+  loopback_url_env_vars:
+  - CAIDO_URL
+  credential_headers: {}
+  timeout_seconds: 30.0
+  maximum_result_bytes: 1000000
+  tools:
+    caido_get_instance:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: b82a86dec280205546af60dc0e7fd3149d863ed91da4302eb477d84f6ebb74f4
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_list_projects:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: e431d8049ee95e86e263d77617286b4a9d59a21f8b3f33352447ff4de73eff90
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_list_requests:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: b6f3e8cb26317ed14603c53aa8eaf3dc1b3bbc7a33fbd1a27fe9ef6ead8a15f3
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_get_request:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: d93feb198e6f20521519c5307742a498bdf2f19e7b5762634b854d747c99f101
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_diff_responses:
+      enabled: false
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: 729274c626ee1a19bf2226d9a92f6fe0120e504ba00b394e18f7240bb9c64314
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_get_sitemap:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: b1a55e0802aedcffb14556c9e851170cd03d50b72cb1633de7692d854552728e
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_list_scopes:
+      enabled: false
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: 63695ecde7b98ecb50d6c45003e5c3473b50da1d21869752a6ac5824e48fe233
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_list_findings:
+      enabled: false
+      activity_class: passive_collection
+      require_read_only_annotation: true
+      target_method_extractor: arguments
+      expected_schema_hash: 887bf8d02a42a3b27a8765a9cc1ff7346f9d89d66f86318ec17e3b2f965d5fb6
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    caido_send_request:
+      enabled: true
+      activity_class: active_validation
+      require_read_only_annotation: false
+      target_method_extractor: caido_raw_http_request
+      expected_schema_hash: 402a6eb2d453db17a1eb71d9792c17687f9eb1d022beba19aabc853784f1ce42
+      target_argument: raw
+      method_argument: null
+      request_budget_cost: 1
+- name: hexstrike_mcp
+  enabled: true
+  source_url: https://github.com/0x4m4/hexstrike-ai
+  pinned_version: 1.24.0
+  reviewed_source: true
+  transport: stdio
+  command: null
+  command_env: PROMETHEUS_HEXSTRIKE_MCP_COMMAND
+  installation_requirements: Install the reviewed HexStrike MCP stdio launcher for this OS, expose it on PATH, and set PROMETHEUS_HEXSTRIKE_MCP_COMMAND to its command or absolute path.
+  arguments: []
+  endpoint_url: null
+  credential_env_vars: []
+  loopback_url_env_vars: []
+  credential_headers: {}
+  timeout_seconds: 45.0
+  maximum_result_bytes: 1000000
+  tools:
+    server_health:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: false
+      target_method_extractor: arguments
+      expected_schema_hash: 2e79b1cb4fb7bc4bc539a90bf5ca280a8842ce9fa00c4b240392dd71c6827b01
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1
+    get_cache_stats:
+      enabled: true
+      activity_class: passive_collection
+      require_read_only_annotation: false
+      target_method_extractor: arguments
+      expected_schema_hash: 17f8c05db46ec4033d22eefe1f878632109b8e803569be7a90ea58692af38345
+      target_argument: null
+      method_argument: null
+      request_budget_cost: 1

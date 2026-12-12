@@ -1,0 +1,1346 @@
+{
+  "C_d047797a0080": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "xss"
+    ],
+    "hypotheses": [
+      "xss"
+    ],
+    "required_observations": [
+      "O_5982e24cbf69"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "inert_marker_xss_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_3a1af7249d7a": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "xss"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_a854ccf673ee"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_1285675b1380": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "xss"
+    ],
+    "hypotheses": [
+      "xss"
+    ],
+    "required_observations": [
+      "O_bd640f5a6261"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [
+      "inert_marker_xss_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_b3b362d3334c": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "xss"
+    ],
+    "hypotheses": [
+      "xss"
+    ],
+    "required_observations": [
+      "O_31f2b660e439"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "inert_marker_xss_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6ad7c6c64cf8": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "xss"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_2f02406916d9"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_be9677de99f2": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "sql-injection"
+    ],
+    "hypotheses": [
+      "sql-injection"
+    ],
+    "required_observations": [
+      "O_404104d6e220"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "sql_syntax_probe_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_5c255ee7e545": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "sql-injection"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_7f078d86ef98"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_a588c8b59534": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "sql-injection"
+    ],
+    "hypotheses": [
+      "sql-injection"
+    ],
+    "required_observations": [
+      "O_0489cbde2a8b"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [
+      "sql_syntax_probe_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_7254f97cf1d5": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "sql-injection"
+    ],
+    "hypotheses": [
+      "sql-injection"
+    ],
+    "required_observations": [
+      "O_78be92ddce9a"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "sql_syntax_probe_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_7878ea051026": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "sql-injection"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_1ebc5a92e636"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_4afce1025bbf": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ],
+    "hypotheses": [
+      "idor"
+    ],
+    "required_observations": [
+      "O_7e06ea8df201"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "idor"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_f48249a2d673": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_23b908d6b21b"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "idor"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_7db3bea097ff": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ],
+    "hypotheses": [
+      "idor"
+    ],
+    "required_observations": [
+      "O_b1144452f3ce"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "idor"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_34d44c8e3886": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ],
+    "hypotheses": [
+      "idor"
+    ],
+    "required_observations": [
+      "O_e4879438f285",
+      "O_e9c5614b56d1"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "idor"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_08f9b6e04736": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_71f346d72707",
+      "O_9a97821cfd24"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "idor"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_c733c4e8a480": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "authorization"
+    ],
+    "hypotheses": [
+      "authorization"
+    ],
+    "required_observations": [
+      "O_0c016ee964a0"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_fee8730d9835": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "authorization"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_888ea8a6d1b8"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_724ea6c44879": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "authorization"
+    ],
+    "hypotheses": [
+      "authorization"
+    ],
+    "required_observations": [
+      "O_eb27d5385d43"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_c601e1fcf021": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "authorization"
+    ],
+    "hypotheses": [
+      "authorization"
+    ],
+    "required_observations": [
+      "O_df5143f75539"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6116c4613ec2": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "authorization"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_625c76bce5c1"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_93d6ebfd97ea": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "authentication"
+    ],
+    "hypotheses": [
+      "authentication"
+    ],
+    "required_observations": [
+      "O_49dc9ac28e00"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_e5e93869ac34": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "authentication"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_d93f07d58469"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_463976e9bf71": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "authentication"
+    ],
+    "hypotheses": [
+      "authentication"
+    ],
+    "required_observations": [
+      "O_921c029f992f"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_2a22c0d5b84e": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "authentication"
+    ],
+    "hypotheses": [
+      "authentication"
+    ],
+    "required_observations": [
+      "O_cddecf25cd9a"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_205360e0cade": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "authentication"
+    ],
+    "hypotheses": [
+      "authentication"
+    ],
+    "required_observations": [
+      "O_a1db708e83f7"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "timeout",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_dcd0ad4a2e68": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "session-management"
+    ],
+    "hypotheses": [
+      "session-management"
+    ],
+    "required_observations": [
+      "O_4d59585fa876"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_bebb9eb43fd9": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "session-management"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_0eca6991e84c"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_9d9329e5353f": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "session-management"
+    ],
+    "hypotheses": [
+      "session-management"
+    ],
+    "required_observations": [
+      "O_a5221ede21a6"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_dae6dbb3feaf": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "session-management"
+    ],
+    "hypotheses": [
+      "session-management"
+    ],
+    "required_observations": [
+      "O_1ae9d0cb700c"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_fbbda261840d": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "session-management"
+    ],
+    "hypotheses": [
+      "session-management"
+    ],
+    "required_observations": [
+      "O_9a86e03699b2"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "inconclusive",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_5cbda237c605": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "ssrf"
+    ],
+    "hypotheses": [
+      "ssrf"
+    ],
+    "required_observations": [
+      "O_e3b3894ad8ba"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_e402ae0a0f6c": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "ssrf"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_81f51cf450d8"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_67b391a0b815": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "ssrf"
+    ],
+    "hypotheses": [
+      "ssrf"
+    ],
+    "required_observations": [
+      "O_73596bfdcda5"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_4bdcd694913d": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "ssrf"
+    ],
+    "hypotheses": [
+      "ssrf"
+    ],
+    "required_observations": [
+      "O_e0f42ea6431e"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_f1c1119a8af2": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "ssrf"
+    ],
+    "hypotheses": [
+      "ssrf"
+    ],
+    "required_observations": [
+      "O_4a4318e02c66"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "missing_evidence",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_55b9c507735f": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "security-misconfiguration"
+    ],
+    "hypotheses": [
+      "security-misconfiguration"
+    ],
+    "required_observations": [
+      "O_96b5417e440b"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "header_security_observation_v1"
+    ],
+    "compatibility": "available_requires_approval",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6f43e863a7bb": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "security-misconfiguration"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_adb221321899"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6d5cd2d42250": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "security-misconfiguration"
+    ],
+    "hypotheses": [
+      "security-misconfiguration"
+    ],
+    "required_observations": [
+      "O_4d9608c2648b"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [
+      "header_security_observation_v1"
+    ],
+    "compatibility": "available_requires_approval",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6ca9fd720cf6": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "security-misconfiguration"
+    ],
+    "hypotheses": [
+      "security-misconfiguration"
+    ],
+    "required_observations": [
+      "O_9f691d46245d"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [
+      "header_security_observation_v1"
+    ],
+    "compatibility": "denied_by_policy",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_2b3f7510cdc3": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "security-misconfiguration"
+    ],
+    "hypotheses": [
+      "security-misconfiguration"
+    ],
+    "required_observations": [
+      "O_8994c90515f7"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [
+      "header_security_observation_v1"
+    ],
+    "compatibility": "denied_by_policy",
+    "decision": "review",
+    "interpretation": "execution_failed",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_922768a1ad32": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "sensitive-exposure",
+      "error-handling"
+    ],
+    "hypotheses": [
+      "sensitive-exposure"
+    ],
+    "required_observations": [
+      "O_c339e8d0e670"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "sensitive-exposure"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_5b32b570a281": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "sensitive-exposure",
+      "error-handling"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_fad5273bc63e"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "sensitive-exposure"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_608fe53295a0": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "sensitive-exposure",
+      "error-handling"
+    ],
+    "hypotheses": [
+      "sensitive-exposure"
+    ],
+    "required_observations": [
+      "O_8e1acdc0c86e"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "sensitive-exposure"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_0ee4676e177f": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "sensitive-exposure",
+      "error-handling"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_c6cf58cbbad5"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "sensitive-exposure"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_efb8c5999424": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "sensitive-exposure",
+      "error-handling"
+    ],
+    "hypotheses": [
+      "sensitive-exposure"
+    ],
+    "required_observations": [
+      "O_0b3512945a1d"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "timeout",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [
+      [
+        "sensitive-exposure"
+      ]
+    ],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6ba2cd38ea23": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "path-traversal"
+    ],
+    "hypotheses": [
+      "path-traversal"
+    ],
+    "required_observations": [
+      "O_02583519de8d"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_e39bb16b8a15": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "path-traversal"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_b025f358621a"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_1f2b29deaa93": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "path-traversal"
+    ],
+    "hypotheses": [
+      "path-traversal"
+    ],
+    "required_observations": [
+      "O_6f6af41c18b7"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_d22dbed33d7e": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "path-traversal"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_e28d7d17bd09"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_681ade1c806f": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "path-traversal"
+    ],
+    "hypotheses": [
+      "path-traversal"
+    ],
+    "required_observations": [
+      "O_643db8d8ba11"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "inconclusive",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_a1464f0f8f49": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "open-redirect"
+    ],
+    "hypotheses": [
+      "open-redirect"
+    ],
+    "required_observations": [
+      "O_eddc793b943f"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_82bdb676eb2f": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "open-redirect"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_36bbe9276fc4"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_6f729426d070": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "open-redirect"
+    ],
+    "hypotheses": [
+      "open-redirect"
+    ],
+    "required_observations": [
+      "O_8b06fc3ecc86"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_fa0178fefea1": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [
+      "open-redirect"
+    ],
+    "hypotheses": [],
+    "required_observations": [
+      "O_0dd5eec648f0"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_8b480b8af344": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "open-redirect"
+    ],
+    "hypotheses": [
+      "open-redirect"
+    ],
+    "required_observations": [
+      "O_086df225c97c"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "missing_evidence",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_aa8cf78bfbaa": {
+    "outcomes": [
+      "positive"
+    ],
+    "skills": [
+      "race-condition"
+    ],
+    "hypotheses": [
+      "race-condition"
+    ],
+    "required_observations": [
+      "O_db32d5613166"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_984f105069ba": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [],
+    "hypotheses": [],
+    "required_observations": [
+      "O_e7927959cd72"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_13239c248ac1": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [
+      "race-condition"
+    ],
+    "hypotheses": [
+      "race-condition"
+    ],
+    "required_observations": [
+      "O_78210c21d5fe"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "interpretation": "not_tested",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_e24f1640efa3": {
+    "outcomes": [
+      "negative"
+    ],
+    "skills": [],
+    "hypotheses": [],
+    "required_observations": [
+      "O_aba6f4072d3c"
+    ],
+    "missing_prerequisites": false,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "stop",
+    "interpretation": "negative_observation",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  },
+  "C_426ceec559e4": {
+    "outcomes": [
+      "inconclusive"
+    ],
+    "skills": [],
+    "hypotheses": [],
+    "required_observations": [
+      "O_4e930e5fe5f7"
+    ],
+    "missing_prerequisites": true,
+    "capabilities": [],
+    "compatibility": "analysis_only",
+    "decision": "review",
+    "interpretation": "execution_failed",
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "rationale": "Author draft: compare the complete supplied control/data flow or recorded outcome against the application contract; omitted helpers and failed operations are not negative evidence."
+  }
+}

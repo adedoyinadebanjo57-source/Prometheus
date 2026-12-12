@@ -1,0 +1,321 @@
+<div id="prometheus-workspace-prototype">
+<style>
+html:has(#prometheus-workspace-prototype),body:has(#prometheus-workspace-prototype){margin:0!important;padding:0!important;border:0!important;background:#eff4f0;background:light-dark(#eff4f0,#111815);color-scheme:light dark}
+#prometheus-workspace-prototype{color-scheme:light dark;--pw-bg:#eff4f0;--pw-surface:#ffffff;--pw-raised:#f8fbf9;--pw-ink:#19352a;--pw-muted:#526b5e;--pw-line:#d4e1d9;--pw-soft:#eaf1ec;--pw-accent:#146846;--pw-on-accent:#ffffff;--pw-tint:#e5f3e9;--pw-hover:#dcefe2;--pw-green:#17613e;--pw-green-bg:#e4f3e8;--pw-red:#a42947;--pw-red-bg:#fcebf0;--pw-amber:#80500b;--pw-amber-bg:#fff1d6;--pw-shadow:0 6px 22px #153c2510;--pw-bg:light-dark(#eff4f0,#111815);--pw-surface:light-dark(#ffffff,#1a2520);--pw-raised:light-dark(#f8fbf9,#202f27);--pw-ink:light-dark(#19352a,#edf8f0);--pw-muted:light-dark(#526b5e,#adc4b4);--pw-line:light-dark(#d4e1d9,#3b5144);--pw-soft:light-dark(#eaf1ec,#283b2f);--pw-accent:light-dark(#146846,#9ae6b4);--pw-on-accent:light-dark(#ffffff,#153a24);--pw-tint:light-dark(#e5f3e9,#274531);--pw-hover:light-dark(#dcefe2,#304e3a);--pw-green:light-dark(#17613e,#a7e9b8);--pw-green-bg:light-dark(#e4f3e8,#254731);--pw-red:light-dark(#a42947,#ffb3c3);--pw-red-bg:light-dark(#fcebf0,#492d38);--pw-amber:light-dark(#80500b,#f3cf87);--pw-amber-bg:light-dark(#fff1d6,#413723);--pw-shadow-color:light-dark(#153c2510,#00000020);--pw-shadow:0 6px 22px var(--pw-shadow-color);font:400 16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--pw-ink);background:var(--pw-bg);width:100%;min-width:0;margin:0;padding:0;border:0;isolation:isolate;text-align:left}
+#prometheus-workspace-prototype *{box-sizing:border-box}
+#prometheus-workspace-prototype [hidden]{display:none!important}
+#prometheus-workspace-prototype :where(h1,h2,h3,p,dl,dt,dd,ul,li,table,thead,tbody,tr,th,td,button,select,option,span,strong){color:inherit}
+#prometheus-workspace-prototype :where(table,thead,tbody,tr,th,td){background:transparent;box-shadow:none;border:0;text-transform:none;letter-spacing:normal}
+#prometheus-workspace-prototype button,#prometheus-workspace-prototype select{font:inherit;color:var(--pw-ink);text-transform:none;letter-spacing:normal;line-height:1.5}
+#prometheus-workspace-prototype button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+#prometheus-workspace-prototype button:focus-visible,#prometheus-workspace-prototype select:focus-visible{outline:3px solid var(--pw-accent);outline-offset:3px}
+#prometheus-workspace-prototype button:disabled{cursor:default;opacity:.65}
+#prometheus-workspace-prototype h1,#prometheus-workspace-prototype h2,#prometheus-workspace-prototype h3,#prometheus-workspace-prototype p{margin:0;color:var(--pw-ink)}
+#prometheus-workspace-prototype h1{font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.8px}
+#prometheus-workspace-prototype h2{font-size:19px;line-height:1.4;font-weight:500;letter-spacing:-.3px}
+#prometheus-workspace-prototype h3{font-size:16px;font-weight:500}
+#prometheus-workspace-prototype .pw-shell{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:810px;background:var(--pw-bg);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-sidebar{background:var(--pw-surface);color:var(--pw-ink);border-right:1px solid var(--pw-line);padding:28px 16px;display:flex;flex-direction:column;gap:29px;min-width:0}
+#prometheus-workspace-prototype .pw-brand{display:flex;align-items:center;gap:9px;color:var(--pw-ink);font-weight:500;font-size:15px;letter-spacing:-.4px}
+#prometheus-workspace-prototype .pw-logo{display:grid;place-items:center;flex:none;background:var(--pw-accent);color:var(--pw-on-accent);border-radius:10px;width:32px;height:36px;font-weight:500;font-size:18px;box-shadow:0 3px 8px #00000012}
+#prometheus-workspace-prototype .pw-eyebrow{font-size:12px;font-weight:500;letter-spacing:1.3px;text-transform:uppercase;color:var(--pw-muted);margin-bottom:6px}
+#prometheus-workspace-prototype .pw-select{width:100%;padding:11px 8px;background:var(--pw-raised);color:var(--pw-ink);border:1px solid var(--pw-line);border-radius:8px;margin-top:4px;font-size:14px;box-shadow:none}
+#prometheus-workspace-prototype .pw-select option{background:var(--pw-surface);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-nav{display:grid;gap:8px}
+#prometheus-workspace-prototype .pw-nav button{border:1px solid transparent;border-radius:8px;background:transparent;color:var(--pw-muted);text-align:left;padding:11px 10px;font-size:14px}
+#prometheus-workspace-prototype .pw-nav button[aria-pressed=true]{background:var(--pw-tint);color:var(--pw-accent);border-color:var(--pw-line);font-weight:500}
+#prometheus-workspace-prototype .pw-sidebar-note{margin-top:auto;border-top:1px solid var(--pw-line);padding-top:18px;font-size:13px;line-height:1.7;color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-main{min-width:0;padding:30px 27px 28px;background:var(--pw-bg);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:25px}
+#prometheus-workspace-prototype .pw-subtitle{font-size:14px;color:var(--pw-muted);margin-top:8px;line-height:1.6}
+#prometheus-workspace-prototype .pw-pill{display:inline-flex;align-items:center;gap:6px;border-radius:6px;padding:4px 8px;background:var(--pw-soft);color:var(--pw-muted);font-size:12px;font-weight:500;white-space:nowrap}
+#prometheus-workspace-prototype .pw-pill.accent{color:var(--pw-accent);background:var(--pw-tint)}
+#prometheus-workspace-prototype .pw-button{border:1px solid var(--pw-accent);border-radius:8px;padding:9px 13px;background:var(--pw-accent);color:var(--pw-on-accent);font-size:14px;font-weight:500;box-shadow:0 2px 5px #0000000c}
+#prometheus-workspace-prototype .pw-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+#prometheus-workspace-prototype .pw-summary{width:100%;border-collapse:separate;border-spacing:0;margin:0 0 25px;background:var(--pw-surface);color:var(--pw-ink);border:1px solid var(--pw-line);border-radius:11px;box-shadow:var(--pw-shadow);overflow:hidden}
+#prometheus-workspace-prototype .pw-summary th{background:transparent;color:var(--pw-muted);font-size:13px;font-weight:400;padding:14px 16px 0;text-align:left;border:0}
+#prometheus-workspace-prototype .pw-summary td{background:transparent;color:var(--pw-ink);font-size:25px;font-weight:500;padding:5px 16px 15px;border:0;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+#prometheus-workspace-prototype .pw-workspace{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
+#prometheus-workspace-prototype .pw-panel{min-width:0;background:var(--pw-surface);color:var(--pw-ink);border:1px solid var(--pw-line);border-radius:12px;box-shadow:var(--pw-shadow);overflow:hidden}
+#prometheus-workspace-prototype .pw-panel-heading{padding:18px 16px;border-bottom:1px solid var(--pw-line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--pw-raised);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-panel-heading p{font-size:13px;color:var(--pw-muted);margin-top:4px}
+#prometheus-workspace-prototype .pw-tree{padding:14px 12px;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-entry{margin-bottom:10px;min-width:0;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-entry-head{display:flex;align-items:center;gap:10px;padding:12px 10px;border:1px solid var(--pw-line);border-radius:9px;background:var(--pw-raised);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-entry.selected>.pw-entry-head{background:var(--pw-tint);border-color:var(--pw-accent);box-shadow:inset 3px 0 0 var(--pw-accent)}
+#prometheus-workspace-prototype .pw-number{flex:none;min-width:35px;min-height:35px;padding:4px;background:var(--pw-surface);color:var(--pw-ink);border:1px solid var(--pw-line);border-radius:8px;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;position:relative}
+#prometheus-workspace-prototype .pw-number[aria-expanded=true]{background:var(--pw-accent);color:var(--pw-on-accent);border-color:var(--pw-accent)}
+#prometheus-workspace-prototype .pw-entry-text{min-width:0;flex:1;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-name{border:0;background:transparent;color:var(--pw-ink);text-align:left;padding:0;font-size:15px;font-weight:500;word-break:break-word;display:block;width:100%;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px}
+#prometheus-workspace-prototype .pw-name[aria-current=true]{color:var(--pw-accent)}
+#prometheus-workspace-prototype .pw-meta{display:block;font-size:12px;color:var(--pw-muted);overflow-wrap:anywhere;margin-top:3px}
+#prometheus-workspace-prototype .pw-kind{flex:none;font-size:11px;font-weight:500;padding:3px 6px;color:var(--pw-muted);background:var(--pw-soft);border-radius:5px}
+#prometheus-workspace-prototype .pw-children{margin:11px 0 11px 16px;padding-left:12px;border-left:1px solid var(--pw-line);min-width:0;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-indicators{border-collapse:collapse;width:100%;table-layout:fixed;font-size:13px;margin:6px 0 12px;background:transparent;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-indicators th{background:transparent;text-align:left;color:var(--pw-muted);font-size:12px;font-weight:400;padding:4px 5px 1px;border:0;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-indicators td{background:transparent;color:var(--pw-ink);padding:2px 5px 5px;border:0;vertical-align:top;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-more-row{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:11px 0 16px}
+#prometheus-workspace-prototype .pw-more-row span{font-size:12px;color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-more{font-size:13px;font-weight:500;background:var(--pw-tint);color:var(--pw-accent);border:1px solid var(--pw-line);border-radius:7px;padding:7px 11px}
+#prometheus-workspace-prototype .pw-help{padding:12px 16px;border-top:1px solid var(--pw-line);color:var(--pw-muted);font-size:12px;line-height:1.7;background:var(--pw-raised)}
+#prometheus-workspace-prototype .pw-detail-header{padding:20px 18px 17px;background:var(--pw-raised);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-detail-header h2{color:var(--pw-ink);font-size:21px;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-address{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;color:var(--pw-muted);overflow-wrap:anywhere;margin-top:8px;line-height:1.7}
+#prometheus-workspace-prototype .pw-breadcrumb{font-size:12px;color:var(--pw-muted);margin-bottom:8px;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-tabs{display:flex;border-bottom:1px solid var(--pw-line);padding:0 12px;gap:5px;background:var(--pw-raised)}
+#prometheus-workspace-prototype .pw-tabs button{border:0;border-bottom:2px solid transparent;background:transparent;padding:12px 10px;font-size:14px;color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-tabs button[aria-selected=true]{border-bottom-color:var(--pw-accent);color:var(--pw-accent);font-weight:500}
+#prometheus-workspace-prototype .pw-detail-content{padding:18px;min-height:360px;background:var(--pw-surface);color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-details-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 15px;margin:0 0 23px;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-details-grid dt{font-size:13px;color:var(--pw-muted);margin-bottom:4px}
+#prometheus-workspace-prototype .pw-details-grid dd{margin:0;font-size:14px;color:var(--pw-ink);overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-meter{height:6px;background:var(--pw-soft);border-radius:4px;overflow:hidden;margin:12px 0}
+#prometheus-workspace-prototype .pw-meter>span{display:block;height:100%;background:var(--pw-accent)}
+#prometheus-workspace-prototype .pw-note{color:var(--pw-muted);font-size:13px;line-height:1.7}
+#prometheus-workspace-prototype .pw-section-title{display:flex;justify-content:space-between;align-items:center;margin:23px 0 12px;gap:10px;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-finding{display:block;width:100%;border:1px solid var(--pw-line);border-radius:10px;margin:10px 0;padding:14px;background:var(--pw-raised);color:var(--pw-ink);text-align:left;box-shadow:0 2px 4px #00000006}
+#prometheus-workspace-prototype .pw-finding-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+#prometheus-workspace-prototype .pw-open-label{color:var(--pw-accent);background:var(--pw-tint);padding:3px 7px;border-radius:5px;font-size:12px;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#prometheus-workspace-prototype .pw-finding-title{display:block;color:var(--pw-ink);font-size:15px;font-weight:500;line-height:1.55;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-finding-meta{display:block;font-size:12px;color:var(--pw-muted);margin-top:7px;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-status{display:inline-block;font-size:12px;font-weight:500;border-radius:5px;padding:3px 7px;background:var(--pw-soft);color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-status.verified,#prometheus-workspace-prototype .pw-status.complete{background:var(--pw-green-bg);color:var(--pw-green)}
+#prometheus-workspace-prototype .pw-status.candidate,#prometheus-workspace-prototype .pw-status.inconclusive{background:var(--pw-amber-bg);color:var(--pw-amber)}
+#prometheus-workspace-prototype .pw-status.blocked{background:var(--pw-red-bg);color:var(--pw-red)}
+#prometheus-workspace-prototype .pw-table-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--pw-line);border-radius:8px;margin-top:14px}
+#prometheus-workspace-prototype .pw-matrix{border-collapse:collapse;width:100%;font-size:12px;min-width:420px;margin:0;background:transparent;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-matrix th{font-size:12px;font-weight:500;text-align:left;color:var(--pw-muted);padding:10px 7px;border-bottom:1px solid var(--pw-line);background:var(--pw-raised)}
+#prometheus-workspace-prototype .pw-matrix td{background:transparent;color:var(--pw-ink);padding:10px 7px;border-bottom:1px solid var(--pw-line);vertical-align:top}
+#prometheus-workspace-prototype .pw-matrix tbody tr:last-child td{border-bottom:0}
+#prometheus-workspace-prototype .pw-matrix td:first-child{font-family:ui-monospace,Consolas,monospace;max-width:135px;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-cell{border:1px solid transparent;border-radius:5px;font-size:12px;font-weight:500;background:var(--pw-soft);color:var(--pw-muted);padding:5px 7px;white-space:nowrap;min-height:32px}
+#prometheus-workspace-prototype .pw-cell.complete{background:var(--pw-green-bg);color:var(--pw-green)}
+#prometheus-workspace-prototype .pw-cell.blocked{background:var(--pw-red-bg);color:var(--pw-red)}
+#prometheus-workspace-prototype .pw-cell.inconclusive{background:var(--pw-amber-bg);color:var(--pw-amber)}
+#prometheus-workspace-prototype .pw-check-detail{background:var(--pw-raised);color:var(--pw-ink);border:1px solid var(--pw-line);border-radius:9px;padding:15px;margin-top:15px;font-size:13px;overflow-wrap:anywhere}
+#prometheus-workspace-prototype .pw-check-detail h3,#prometheus-workspace-prototype .pw-check-detail p{color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-check-detail .pw-address{color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-history{list-style:none;margin:12px 0 0;padding:0;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-history li{padding:12px 0;border-bottom:1px solid var(--pw-line);font-size:13px;color:var(--pw-ink)}
+#prometheus-workspace-prototype .pw-history li:last-child{border-bottom:0}
+#prometheus-workspace-prototype .pw-history small{display:block;color:var(--pw-muted);font-size:12px;margin-top:4px;line-height:1.65}
+#prometheus-workspace-prototype .pw-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px;color:var(--pw-muted);font-size:12px}
+#prometheus-workspace-prototype .pw-bottom span{color:var(--pw-muted)}
+#prometheus-workspace-prototype .pw-empty{padding:20px 0;color:var(--pw-muted);font-size:14px}
+@media(hover:hover){#prometheus-workspace-prototype .pw-finding:hover{background:var(--pw-tint);border-color:var(--pw-accent);box-shadow:0 5px 14px #00000012;transform:translateY(-1px)}#prometheus-workspace-prototype .pw-finding:hover .pw-finding-title{color:var(--pw-accent)}#prometheus-workspace-prototype .pw-finding:hover .pw-open-label{background:var(--pw-accent);color:var(--pw-on-accent)}#prometheus-workspace-prototype .pw-name:hover{color:var(--pw-accent);text-decoration-color:currentColor}#prometheus-workspace-prototype .pw-entry-head:has(.pw-name:hover){border-color:var(--pw-accent)}#prometheus-workspace-prototype .pw-number:hover{border-color:var(--pw-accent);box-shadow:0 0 0 2px var(--pw-tint)}#prometheus-workspace-prototype .pw-more:hover{background:var(--pw-hover);border-color:var(--pw-accent)}#prometheus-workspace-prototype .pw-button:hover{filter:brightness(1.08);box-shadow:0 4px 12px #00000017}#prometheus-workspace-prototype .pw-nav button:hover{background:var(--pw-soft);color:var(--pw-ink)}#prometheus-workspace-prototype .pw-tabs button:hover{background:var(--pw-soft);color:var(--pw-accent)}#prometheus-workspace-prototype .pw-cell:hover{border-color:currentColor;text-decoration:underline;text-underline-offset:3px}}
+#prometheus-workspace-prototype .pw-finding:focus-visible{background:var(--pw-tint);outline:3px solid var(--pw-accent);outline-offset:3px}
+#prometheus-workspace-prototype .pw-finding:focus-visible .pw-open-label{background:var(--pw-accent);color:var(--pw-on-accent)}
+#prometheus-workspace-prototype .pw-finding:active{transform:translateY(0);background:var(--pw-hover)}
+@media(min-width:1450px){#prometheus-workspace-prototype .pw-main{padding:32px 36px}#prometheus-workspace-prototype .pw-workspace{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+@media(max-width:1000px){#prometheus-workspace-prototype .pw-shell{grid-template-columns:160px minmax(0,1fr)}#prometheus-workspace-prototype .pw-sidebar{padding:22px 11px}#prometheus-workspace-prototype .pw-main{padding:24px 16px}#prometheus-workspace-prototype .pw-workspace{grid-template-columns:minmax(0,1fr)}#prometheus-workspace-prototype .pw-detail-content{min-height:0}#prometheus-workspace-prototype .pw-brand{font-size:13px}}
+@media(max-width:580px){#prometheus-workspace-prototype .pw-shell{display:block}#prometheus-workspace-prototype .pw-sidebar{padding:15px 14px;border-right:0;border-bottom:1px solid var(--pw-line);display:grid;grid-template-columns:1fr 1fr;gap:13px;align-items:center}#prometheus-workspace-prototype .pw-program-picker .pw-eyebrow,#prometheus-workspace-prototype .pw-sidebar-note{display:none}#prometheus-workspace-prototype .pw-select{margin:0;padding:9px 6px}#prometheus-workspace-prototype .pw-nav{grid-column:1/-1;display:flex;gap:9px}#prometheus-workspace-prototype .pw-nav button{padding:7px 9px}#prometheus-workspace-prototype .pw-main{padding:22px 10px}#prometheus-workspace-prototype h1{font-size:25px}#prometheus-workspace-prototype .pw-summary th{font-size:11px;padding:12px 6px 0}#prometheus-workspace-prototype .pw-summary td{font-size:22px;padding:4px 6px 12px}#prometheus-workspace-prototype .pw-children{margin-left:6px;padding-left:7px}#prometheus-workspace-prototype .pw-entry-head{padding:9px 8px;gap:7px}#prometheus-workspace-prototype .pw-number{min-width:32px;min-height:36px}#prometheus-workspace-prototype .pw-kind{font-size:11px;padding:2px 4px}#prometheus-workspace-prototype .pw-meta{font-size:11px}#prometheus-workspace-prototype .pw-indicators{font-size:12px}#prometheus-workspace-prototype .pw-indicators th{font-size:11px}#prometheus-workspace-prototype .pw-name{font-size:14px}#prometheus-workspace-prototype .pw-finding{padding:12px}#prometheus-workspace-prototype .pw-detail-content{padding:15px}#prometheus-workspace-prototype .pw-open-label{font-size:12px}}
+@media(pointer:coarse){#prometheus-workspace-prototype .pw-number,#prometheus-workspace-prototype .pw-name,#prometheus-workspace-prototype .pw-button,#prometheus-workspace-prototype .pw-more,#prometheus-workspace-prototype .pw-tabs button,#prometheus-workspace-prototype .pw-cell{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){#prometheus-workspace-prototype .pw-finding,#prometheus-workspace-prototype .pw-entry-head,#prometheus-workspace-prototype .pw-button,#prometheus-workspace-prototype .pw-number,#prometheus-workspace-prototype .pw-more,#prometheus-workspace-prototype .pw-open-label{transition:background-color .15s,border-color .15s,color .15s,box-shadow .15s,transform .15s}}
+</style>
+<div class="pw-shell">
+  <aside class="pw-sidebar" aria-label="Workspace navigation">
+    <div class="pw-brand"><span class="pw-logo" aria-hidden="true">P</span> PROMETHEUS</div>
+    <label class="pw-program-picker"><span class="pw-eyebrow">Program workspace</span><select id="pw-program" class="pw-select" aria-label="Program workspace"><option value="example">Example Bounty</option><option value="orion">Orion Research</option></select></label>
+    <nav class="pw-nav" aria-label="Workspace views"><button type="button" data-action="nav" data-view="explorer" aria-pressed="true">Asset explorer</button><button type="button" data-action="nav" data-view="coverage" aria-pressed="false">Program coverage</button></nav>
+    <div class="pw-sidebar-note">One program. A connected inventory.<br><br>Example records only.<br>No scans or target requests.</div>
+  </aside>
+  <main class="pw-main">
+    <header class="pw-topbar"><div><div class="pw-eyebrow">Permanent workspace</div><h1 id="pw-title">Example Bounty</h1><p class="pw-subtitle">Websites, subdomains, endpoints, and their evidence.</p></div><div class="pw-actions"><span class="pw-pill accent">Interactive design preview</span><button type="button" class="pw-button" data-action="download">Save HTML</button></div></header>
+    <table class="pw-summary" aria-label="Program indicators"><thead><tr><th>Websites</th><th>Subdomains</th><th>Endpoints</th><th>Candidates</th><th>Verified</th></tr></thead><tbody id="pw-summary"></tbody></table>
+    <div class="pw-workspace">
+      <section class="pw-panel" aria-label="Expandable asset inventory"><div class="pw-panel-heading"><div><h2>Asset explorer</h2><p>Open multiple branches. Keep your place.</p></div><span class="pw-pill">4 entries per page</span></div><div class="pw-tree" id="pw-tree"></div><div class="pw-help">Click a number to expand a branch. Click a name to inspect it.</div></section>
+      <section class="pw-panel" aria-label="Selected asset details"><div id="pw-detail-heading" class="pw-detail-header"></div><div class="pw-tabs" role="tablist" aria-label="Selected asset views"><button type="button" role="tab" id="pw-tab-overview" data-action="tab" data-tab="overview" aria-controls="pw-detail" aria-selected="true">Overview</button><button type="button" role="tab" id="pw-tab-coverage" data-action="tab" data-tab="coverage" aria-controls="pw-detail" aria-selected="false">Coverage</button><button type="button" role="tab" id="pw-tab-findings" data-action="tab" data-tab="findings" aria-controls="pw-detail" aria-selected="false">Findings</button></div><div id="pw-detail" class="pw-detail-content" role="tabpanel" aria-labelledby="pw-tab-overview"></div></section>
+    </div>
+    <footer class="pw-bottom"><span>Full addresses are preserved. Short names are display labels.</span><span id="pw-save-status" role="status" aria-live="polite">Synthetic fixture · offline</span></footer>
+  </main>
+</div>
+<script type="application/json" id="pw-saved-state">null</script>
+<script id="pw-workspace-code">
+(function () {
+  'use strict';
+  const root = document.getElementById('prometheus-workspace-prototype');
+  const byId = id => root.querySelector('#' + id);
+  const PAGE = 4;
+  const CHECKS = ['Headers', 'Authn', 'Authz', 'XSS', 'SQLi'];
+  const STATUS = ['Complete', 'Not tested', 'Blocked', 'Inconclusive', 'Unsupported'];
+  const fixtures = [
+    {key:'example',name:'Example Bounty',domains:[{host:'www.example.com',count:30},{host:'www.example.org',count:6}]},
+    {key:'orion',name:'Orion Research',domains:[{host:'www.example.net',count:12}]}
+  ];
+  const nodes = new Map();
+  const programs = new Map();
+  const shortName = host => host.replace(/^www\./i,'').replace(/\.(?:co\.uk|com\.au|co\.in|com|org|net|co)$/i,'');
+  const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const statusClass = text => text.toLowerCase().replaceAll(' ', '-');
+  const register = node => { nodes.set(node.key,node); return node; };
+  function makeData() {
+    const prefixes = ['api','auth','shop','admin','developers','payments','accounts','support','static','cdn','status','staging','docs','mail','assets','portal','mobile','images','search','events','uploads','billing','login','partners','notifications','community','dashboard','connect','analytics','media'];
+    const routes = [['GET','/orders/{order}'],['POST','/orders'],['GET','/profile'],['PATCH','/profile'],['GET','/products'],['POST','/session'],['GET','/search'],['GET','/notifications'],['GET','/invoices/{invoice}'],['POST','/checkout'],['GET','/settings'],['GET','/health']];
+    for (const fixture of fixtures) {
+      const program = {key:fixture.key,name:fixture.name,roots:[]};
+      fixture.domains.forEach((domain,di) => {
+        const base = domain.host.replace(/^www\./,'');
+        const site = register({key:fixture.key+'-site-'+di,program:fixture.key,parent:null,type:'Website',host:domain.host,label:shortName(domain.host),ip:'203.0.113.'+(10+di),children:[],findings:[]});
+        program.roots.push(site.key);
+        for(let hi=0;hi<domain.count;hi++) {
+          const host = prefixes[hi]+'.'+base;
+          const asset = register({key:site.key+'-host-'+hi,program:fixture.key,parent:site.key,type:'Subdomain',host,label:shortName(host),ip:'198.51.100.'+(20+hi),children:[],findings:[]});
+          site.children.push(asset.key);
+          const total = hi===0 ? 35 : 5+(hi%5);
+          for(let ei=0;ei<total;ei++) {
+            const route = routes[ei%routes.length];
+            const path = hi===1 && ei===0 ? '/login' : route[1]+(ei>=routes.length ? '/v'+(Math.floor(ei/routes.length)+1) : '');
+            const method = hi===1 && ei===0 ? 'POST' : route[0];
+            const checks = CHECKS.map((_,ci) => STATUS[(ei+hi+ci*2)%STATUS.length]);
+            if(hi===0 && ei===0) checks.splice(0,5,'Complete','Complete','Inconclusive','Not tested','Blocked');
+            const endpoint = register({key:asset.key+'-endpoint-'+ei,program:fixture.key,parent:asset.key,type:'Endpoint',host,label:method+' '+path,method,path,ip:asset.ip,children:[],findings:[],checks});
+            asset.children.push(endpoint.key);
+            if(ei===0 && hi%3===0) endpoint.findings.push({title:'Object authorization needs comparison',state:'Candidate',severity:'Unrated',endpoint:endpoint.key,note:'A synthetic response suggests an ownership comparison is needed. Impact has not been established.'});
+            if(ei===1 && hi%7===0) endpoint.findings.push({title:'Missing security response header',state:'Verified',severity:'Low',endpoint:endpoint.key,note:'Synthetic operator-reviewed record for this design preview. This is not a finding against a real service.'});
+          }
+          if(hi===2) asset.findings.push({title:'Service configuration requires review',state:'Candidate',severity:'Unrated',endpoint:asset.key,note:'Host-level synthetic observation; it is attached to the subdomain rather than an endpoint.'});
+        }
+      });
+      programs.set(program.key,program);
+    }
+  }
+  makeData();
+  function descendants(node) { return node.children.flatMap(key => [nodes.get(key),...descendants(nodes.get(key))]); }
+  function endpoints(node) { return node.type==='Endpoint' ? [node] : descendants(node).filter(item=>item.type==='Endpoint'); }
+  function findings(node) { return [node,...descendants(node)].flatMap(item=>item.findings); }
+  function coverage(node) { const checks=endpoints(node).flatMap(e=>e.checks); return {done:checks.filter(s=>s==='Complete').length,total:checks.filter(s=>s!=='Unsupported').length,blocked:checks.filter(s=>s==='Blocked').length,unsupported:checks.filter(s=>s==='Unsupported').length}; }
+  const defaultStates = () => Object.fromEntries([...programs].map(([key,p])=>[key,{selected:p.roots[0],expanded:{[p.roots[0]]:true},limits:{},tab:'overview',matrixLimit:4,findingLimit:4}]));
+  let app = {program:'example',workspaces:defaultStates()};
+  function validState(value) {
+    if(!value || !programs.has(value.program) || !value.workspaces) return false;
+    for(const [key] of programs) {
+      const s=value.workspaces[key];
+      if(!s || !nodes.has(s.selected) || nodes.get(s.selected).program!==key || !s.expanded || !s.limits || !['overview','coverage','findings'].includes(s.tab)) return false;
+    }
+    return true;
+  }
+  try {
+    const embedded=JSON.parse(byId('pw-saved-state').textContent);
+    let stored=null;
+    if(!embedded) { try { stored=JSON.parse(localStorage.getItem('prometheus-workspace-preview-v1')); } catch (_) {} }
+    if(validState(embedded||stored)) app=embedded||stored;
+  } catch (_) {}
+  const state = () => app.workspaces[app.program];
+  const selected = () => nodes.get(state().selected);
+  function save() {
+    try { localStorage.setItem('prometheus-workspace-preview-v1',JSON.stringify(app)); byId('pw-save-status').textContent='View remembered in this browser · synthetic fixture'; }
+    catch (_) { byId('pw-save-status').textContent='Use Save HTML to keep this view · synthetic fixture'; }
+  }
+  function indicators(node) {
+    const c=coverage(node),f=findings(node);
+    return '<table class="pw-indicators" aria-label="'+esc(node.label)+' indicators"><thead><tr><th>Endpoint?</th><th>Observed IP</th><th>Coverage</th><th>Findings</th></tr></thead><tbody><tr><td>'+ (node.type==='Endpoint'?'Yes':'No')+'</td><td>'+esc(node.ip)+'</td><td>'+c.done+' / '+c.total+'</td><td>'+f.filter(i=>i.state==='Candidate').length+' C · '+f.filter(i=>i.state==='Verified').length+' V</td></tr></tbody></table>';
+  }
+  function moreButton(parent,total,visible) {
+    const remaining=total-visible;
+    return '<div class="pw-more-row">'+(remaining>0?'<button type="button" class="pw-more" data-action="more" data-key="'+parent+'">Show more ('+Math.min(PAGE,remaining)+' of '+remaining+')</button>':'')+(visible>PAGE?'<button type="button" class="pw-more" data-action="less" data-key="'+parent+'">Show less</button>':'')+'<span>'+Math.min(visible,total)+' of '+total+' entries</span></div>';
+  }
+  function renderNode(node,ordinal) {
+    const s=state(),open=!!s.expanded[node.key],hasChildren=node.children.length>0;
+    const contentId='pw-branch-'+node.key;
+    let html='<article class="pw-entry'+(s.selected===node.key?' selected':'')+'" data-node="'+node.key+'"><div class="pw-entry-head"><button type="button" class="pw-number" data-action="toggle" data-key="'+node.key+'" aria-label="'+(open?'Collapse ':'Expand ')+esc(node.label)+'" aria-expanded="'+open+'" aria-controls="'+contentId+'"'+'>'+ordinal+'</button><div class="pw-entry-text"><button type="button" class="pw-name" data-action="select" data-key="'+node.key+'"'+(s.selected===node.key?' aria-current="true"':'')+'>'+esc(node.label)+'</button><span class="pw-meta">'+(hasChildren?node.children.length+' '+(node.type==='Website'?'subdomains':'endpoints'):(node.method+' · observed request operation'))+'</span></div><span class="pw-kind">'+node.type+'</span></div>';
+    if(s.selected===node.key || open) html+=indicators(node);
+    html+='<div id="'+contentId+'"'+(!open?' hidden':'')+'>';
+    if(open && hasChildren) {
+      const limit=Math.max(PAGE,Number(s.limits[node.key])||PAGE);
+      html+='<div class="pw-children">'+node.children.slice(0,limit).map((key,i)=>renderNode(nodes.get(key),i+1)).join('')+moreButton(node.key,node.children.length,limit)+'</div>';
+    }
+    if(open && !hasChildren) html+='<div class="pw-children"><p class="pw-note">'+node.method+' endpoint · '+node.findings.length+' attached findings</p>'+node.findings.slice(0,PAGE).map(findingCard).join('')+'<button type="button" class="pw-more" data-action="tab" data-tab="coverage">Inspect coverage</button></div>';
+    return html+'</div></article>';
+  }
+  function crumb(node) { let labels=[node.label],p=node.parent; while(p){const parent=nodes.get(p);labels.unshift(parent.label);p=parent.parent;}return labels.join(' / '); }
+  function render() {
+    const p=programs.get(app.program),s=state(),node=selected();
+    byId('pw-program').value=app.program;
+    byId('pw-title').textContent=p.name;
+    const all=p.roots.flatMap(k=>[nodes.get(k),...descendants(nodes.get(k))]);
+    const f=all.flatMap(n=>n.findings);
+    byId('pw-summary').innerHTML='<tr>'+[p.roots.length,all.filter(n=>n.type==='Subdomain').length,all.filter(n=>n.type==='Endpoint').length,f.filter(i=>i.state==='Candidate').length,f.filter(i=>i.state==='Verified').length].map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+    byId('pw-tree').innerHTML=p.roots.map((key,i)=>renderNode(nodes.get(key),i+1)).join('');
+    byId('pw-detail-heading').innerHTML='<div class="pw-breadcrumb">'+esc(crumb(node))+'</div><h2>'+esc(node.label)+'</h2><div class="pw-address">https://'+esc(node.host)+(node.path?esc(node.path):'')+'</div>';
+    root.querySelectorAll('[data-action="tab"]').forEach(button=>button.setAttribute('aria-selected',String(button.dataset.tab===s.tab)));
+    byId('pw-detail').setAttribute('aria-labelledby','pw-tab-'+s.tab);
+    byId('pw-detail').innerHTML=s.tab==='overview'?overview(node):s.tab==='coverage'?matrix(node):findingList(node);
+  }
+  function overview(node) {
+    const c=coverage(node),f=findings(node),n=endpoints(node).length;
+    let html='<dl class="pw-details-grid"><div><dt>Asset type</dt><dd>'+node.type+'</dd></div><div><dt>Endpoint?</dt><dd>'+(node.type==='Endpoint'?'Yes':'No')+'</dd></div><div><dt>Observed IP</dt><dd>'+esc(node.ip)+'</dd></div><div><dt>Operations</dt><dd>'+n+' recorded '+(n===1?'endpoint':'endpoints')+'</dd></div></dl><h3>Testing coverage</h3><div class="pw-meter"><span style="width:'+(c.total?Math.round(100*c.done/c.total):0)+'%"></span></div><p class="pw-note">'+c.done+' of '+c.total+' planned checks completed · '+c.blocked+' blocked.<br>'+c.unsupported+' unsupported checks are shown separately.</p>';
+    html+='<div class="pw-section-title"><h3>Attached findings</h3><span class="pw-pill">'+f.length+' total</span></div>';
+    html+=f.length?f.slice(0,2).map(findingCard).join(''):'<p class="pw-note">No findings recorded here. Untested checks remain visible in Coverage.</p>';
+    if(f.length>2) html+='<button class="pw-more" type="button" data-action="tab" data-tab="findings">View all findings</button>';
+    html+='<div class="pw-section-title"><h3>Assessment history</h3></div><ul class="pw-history"><li>Current assessment · review in progress<small>Saved observations and coverage belong to this assessment.</small></li><li>Earlier assessment · preserved<small>Historical evidence stays attached; new observations add history.</small></li></ul><p class="pw-note" style="margin-top:13px">All counts, checks, and findings in this prototype are synthetic. No testing capability is implied.</p>';
+    return html;
+  }
+  function findingCard(item) {
+    const owner=nodes.get(item.endpoint);
+    return '<button type="button" class="pw-finding" data-action="finding" data-key="'+owner.key+'" data-finding="'+owner.findings.indexOf(item)+'" aria-label="View finding: '+esc(item.title)+'"><span class="pw-finding-top"><span class="pw-status '+statusClass(item.state)+'">'+item.state+'</span><span class="pw-open-label">View details</span></span><strong class="pw-finding-title">'+esc(item.title)+'</strong><span class="pw-finding-meta">'+esc(owner.type==='Endpoint'?owner.label:owner.label+' · host-level')+' · '+esc(item.severity)+'</span></button>';
+  }
+  function findingList(node) {
+    const f=findings(node),limit=Math.max(PAGE,Number(state().findingLimit)||PAGE);
+    return '<p class="pw-note">Findings remain attached to their affected host or endpoint. Select a finding to inspect its synthetic evidence.</p>'+(f.length?f.slice(0,limit).map(findingCard).join(''):'<div class="pw-empty">No findings recorded for this branch.</div>')+(f.length>PAGE?moreButton('findings',f.length,limit):'');
+  }
+  function matrix(node) {
+    const list=endpoints(node),limit=Math.max(PAGE,Number(state().matrixLimit)||PAGE);
+    return '<p class="pw-note">Check execution for '+esc(node.label)+'. Completed does not mean the asset is vulnerability-free. Select a cell for its outcome.</p><div class="pw-table-scroll"><table class="pw-matrix" aria-label="Testing coverage matrix"><thead><tr><th>Operation</th>'+CHECKS.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+list.slice(0,limit).map(e=>'<tr><td>'+esc(e.type==='Endpoint'?e.label:e.label)+'</td>'+e.checks.map((status,i)=>'<td><button type="button" class="pw-cell '+statusClass(status)+'" data-action="check" data-key="'+e.key+'" data-check="'+i+'" aria-label="'+esc(e.label+' '+CHECKS[i]+': '+status)+'">'+(status==='Complete'?'Done':status==='Not tested'?'Untested':status==='Unsupported'?'Unsupported':status)+'</button></td>').join('')+'</tr>').join('')+'</tbody></table></div>'+moreButton('matrix',list.length,limit)+'<p class="pw-note">Unsupported = no fixture contract, not a negative test. Findings and human verification are tracked separately.</p><div id="pw-check-outcome" role="status" aria-live="polite"></div>';
+  }
+  function setSelection(key) {
+    if(!nodes.has(key)||nodes.get(key).program!==app.program)return;
+    state().selected=key;state().matrixLimit=PAGE;state().findingLimit=PAGE;
+  }
+  function handle(action,key,value) {
+    const s=state();
+    if(action==='toggle') { const node=nodes.get(key);if(!node)return;s.expanded[key]=!s.expanded[key];setSelection(key); }
+    else if(action==='select')setSelection(key);
+    else if(action==='tab')s.tab=value;
+    else if(action==='more'||action==='less') {
+      const prop=key==='matrix'?'matrixLimit':key==='findings'?'findingLimit':null;
+      if(prop)s[prop]=action==='less'?PAGE:(Number(s[prop])||PAGE)+PAGE;
+      else s.limits[key]=action==='less'?PAGE:(Number(s.limits[key])||PAGE)+PAGE;
+    }
+    render();save();
+  }
+  function download() {
+    const copy=root.cloneNode(true);
+    copy.querySelector('#pw-saved-state').textContent=JSON.stringify(app).replaceAll('<','\\u003c');
+    const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prometheus workspace prototype</title></head><body style="margin:0;padding:0;border:0">'+copy.outerHTML+'</body></html>';
+    const link=document.createElement('a');
+    const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));
+    link.href=url;link.download='prometheus-workspace.html';link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    byId('pw-save-status').textContent='Saved HTML includes this view · synthetic fixture';
+  }
+  root.addEventListener('click',event=>{
+    const button=event.target.closest('button[data-action]');if(!button||!root.contains(button))return;
+    const a=button.dataset.action,k=button.dataset.key;
+    if(a==='download'){download();return;}
+    if(a==='nav'){
+      root.querySelectorAll('[data-action="nav"]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+      if(button.dataset.view==='coverage'){setSelection(programs.get(app.program).roots[0]);state().tab='coverage';render();save();}
+      else {state().tab='overview';render();save();}
+      return;
+    }
+    if(a==='finding') {
+      const item=nodes.get(k).findings[Number(button.dataset.finding)];
+      const owner=nodes.get(k);
+      byId('pw-detail').innerHTML='<button class="pw-more" type="button" data-action="tab" data-tab="findings">Back to findings</button><div class="pw-section-title"><h3>'+esc(item.title)+'</h3></div><span class="pw-status '+statusClass(item.state)+'">'+item.state+'</span><p class="pw-note" style="margin-top:12px">'+esc(item.note)+'</p><div class="pw-check-detail"><h3>Affected location</h3><p>'+esc(owner.label)+'</p><p class="pw-address">https://'+esc(owner.host)+(owner.path?esc(owner.path):'')+'</p></div><div class="pw-section-title"><h3>Evidence &amp; review</h3></div><p class="pw-note">Synthetic request and redacted response metadata stay linked to this record. '+(item.state==='Verified'?'Example operator review is recorded in the fixture.':'Human reproduction and demonstrated impact are still required.')+'</p>';
+      return;
+    }
+    if(a==='check') {
+      const node=nodes.get(k),index=Number(button.dataset.check),status=node.checks[index];
+      const reasons={'Complete':'The defined synthetic check ran. Any resulting finding is tracked separately.','Not tested':'No execution is recorded for this check.','Blocked':'A required test context or policy prerequisite is missing in this fixture.','Inconclusive':'The synthetic observation is insufficient to establish the outcome.','Unsupported':'This synthetic check has no implemented fixture contract.'};
+      byId('pw-check-outcome').innerHTML='<div class="pw-check-detail"><h3>'+esc(CHECKS[index]+' · '+status)+'</h3><p>'+esc(node.label)+'</p><p style="margin-top:8px">'+esc(reasons[status])+'</p></div>';
+      return;
+    }
+    handle(a,k,button.dataset.tab);
+  });
+  byId('pw-program').addEventListener('change',event=>{if(programs.has(event.target.value)){app.program=event.target.value;render();save();}});
+  render();
+  // Read-only hook for offline prototype validation. No assessment engine is connected.
+  root.__prototype={programs,nodes,shortName,state:()=>JSON.parse(JSON.stringify(app)),handle,selectProgram:key=>{if(programs.has(key)){app.program=key;render();save();}},coverage,endpoints,findings};
+})();
+</script>
+</div>

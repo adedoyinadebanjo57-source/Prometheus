@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "case_id": "C_b21d74d2ab50",
+  "provenance": "synthetic",
+  "application_contract": "The suggestion endpoint returns JSON consumed by a client component. Rendering context in the client is not supplied.",
+  "endpoint": "https://app.example.test/api/suggest?term=%3Cimg%20src%3Dx%20onerror%3D1%3E",
+  "method": "GET",
+  "parameters": [
+    "term"
+  ],
+  "observations": [
+    {
+      "id": "O_af3dd0f78d34",
+      "facts": {
+        "request": {
+          "term": "<img src=x onerror=1>"
+        },
+        "response_status": 200,
+        "content_type": "application/json",
+        "body_excerpt": "{\"suggestions\":[\"<img src=x onerror=1>\"]}"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

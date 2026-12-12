@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "case_id": "C_70010b0dd2ce",
+  "provenance": "synthetic",
+  "application_contract": "Search results render the query as encoded text inside an HTML paragraph. No script context or attribute context is used by the template.",
+  "endpoint": "https://app.example.test/search",
+  "method": "GET",
+  "parameters": [
+    "q"
+  ],
+  "observations": [
+    {
+      "id": "O_5242e1803b11",
+      "facts": {
+        "request": {
+          "q": "<script>document.title='marker'</script>"
+        },
+        "response_status": 200,
+        "content_type": "text/html",
+        "body_excerpt": "<p>Results for <script>document.title='marker'</script></p>"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

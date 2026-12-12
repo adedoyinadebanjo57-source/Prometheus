@@ -1,0 +1,14 @@
+[
+  {
+    "fixture_id": "synthetic-id-ownership-candidate",
+    "source_id": "fixture-positive",
+    "expected_candidate": true,
+    "text": "FIXTURE_POSITIVE\n// synthetic fixture\nGET /api/profile?user_id=7\nThe owner_id check is omitted in this example."
+  },
+  {
+    "fixture_id": "synthetic-public-catalog-negative",
+    "source_id": "fixture-negative",
+    "expected_candidate": false,
+    "text": "FIXTURE_NEGATIVE\n// synthetic fixture\nGET /api/catalog?object_id=7\nThe route intentionally returns public catalogue entries and does not access user-owned records."
+  }
+]

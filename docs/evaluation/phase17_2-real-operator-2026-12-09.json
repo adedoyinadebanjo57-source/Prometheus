@@ -1,0 +1,215 @@
+{
+  "phase": "17.2",
+  "date": "2026-12-09",
+  "scope": "operator-controlled owned-loopback integration",
+  "normal_runner_exit_code": 0,
+  "actual_acceptance": {
+    "status": "passed",
+    "scope": "owned loopback, operator-controlled response-header observation",
+    "fixture_directory": "tmp/phase17_2-2026-12-09/owned-review-p8oyaxjh",
+    "stages": [
+      {
+        "stage": "start",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 1.6020034000030137
+      },
+      {
+        "stage": "operator_skill_review",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 1.1882954999964568
+      },
+      {
+        "stage": "operator_plan",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 102.93813510000473
+      },
+      {
+        "stage": "operator_link",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 0.9310198000021046
+      },
+      {
+        "stage": "operator_reconcile",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 0.9726661999957287
+      },
+      {
+        "stage": "operator_replan",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 100.88083780000306
+      },
+      {
+        "stage": "operator_reconcile_restart",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 0.9097531000006711
+      },
+      {
+        "stage": "operator_summary",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 0.9585478000008152
+      },
+      {
+        "stage": "operator_state",
+        "exit_code": 0,
+        "timeout_seconds": 220.0,
+        "seconds": 0.8607001999989734
+      },
+      {
+        "stage": "operator_stopped_link",
+        "exit_code": 2,
+        "timeout_seconds": 220.0,
+        "seconds": 0.820263800000248
+      }
+    ],
+    "execution_authorized": false,
+    "passive_capture": {
+      "run_id": "0f43e7f9-b349-489a-a1e9-919f4b22fd4e",
+      "status": "completed",
+      "requested_urls": 2,
+      "fetched_urls": 2,
+      "skipped_urls": 0,
+      "artifacts_saved": 2,
+      "endpoints_saved": 0,
+      "duplicate_bodies": 0,
+      "cache_hits": 0,
+      "stop_reason": null
+    },
+    "real_model": true,
+    "model_reviews": [
+      {
+        "status": "reviewed",
+        "cycle_id": "2c06cc4e-e76a-4397-bb89-02f302c504cc",
+        "model": "qwen3.5:4b",
+        "proposal": {
+          "decision": "review",
+          "hypothesis_ids": [
+            "d786296cdf32629d0ffa192658e409d363f3cfd4f28433f8aa8e884119fff148"
+          ],
+          "expected_information_gain": "Confirm if the missing prerequisite regarding sensitive application behavior can be resolved through operator review.",
+          "review_reason": "Manual-only guidance requires explicit operator approval to proceed.",
+          "uncertainty": "Execution is blocked due to missing prerequisites and manual-only status."
+        },
+        "response_hash": "91b7b4dafd52e6102578bc2ec8b3bbd6513bfee42a6505d39d0cef7c404281e7",
+        "elapsed_ms": 100905,
+        "prompt_tokens": 2171,
+        "completion_tokens": 119,
+        "context_bytes": 4638,
+        "lifecycle_metrics": {
+          "chat_calls": 1,
+          "embedding_calls": 0,
+          "model_switches": 0,
+          "unload_calls": 1,
+          "cleanup_failures": 0,
+          "load_duration_ms": 56848,
+          "elapsed_ms": 100905
+        },
+        "execution_authorized": false
+      },
+      {
+        "status": "reviewed",
+        "cycle_id": "6acf9457-2d01-4f09-9c46-0ec1cb89328d",
+        "model": "qwen3.5:4b",
+        "proposal": {
+          "decision": "stop",
+          "hypothesis_ids": [],
+          "expected_information_gain": "None; all recommendations suppressed.",
+          "review_reason": "No useful uncompleted review remains; existing hypothesis requires exact operator approval and is marked repeat_suppressed.",
+          "uncertainty": "High; missing prerequisites prevent activation without explicit human intervention."
+        },
+        "response_hash": "941a6c800cd0bea59e1e181f034911be9d02d47e57135849112c93277cc8fdc4",
+        "elapsed_ms": 99521,
+        "prompt_tokens": 2429,
+        "completion_tokens": 61,
+        "context_bytes": 5028,
+        "lifecycle_metrics": {
+          "chat_calls": 1,
+          "embedding_calls": 0,
+          "model_switches": 0,
+          "unload_calls": 1,
+          "cleanup_failures": 0,
+          "load_duration_ms": 54976,
+          "elapsed_ms": 99521
+        },
+        "execution_authorized": false
+      }
+    ],
+    "hypothesis_id": "d786296cdf32629d0ffa192658e409d363f3cfd4f28433f8aa8e884119fff148",
+    "selected_skill": "security-misconfiguration",
+    "skill_hash": "ba8f8de0fc96a6ad05548cb0113dcaec2184d7323b6d5170fb77a91f23a54c7c",
+    "request_count": 3,
+    "operator_initiated_tool_calls": 1,
+    "autonomous_tool_calls": 0,
+    "validator_seconds": 0.05996379999851342,
+    "capability": "header_security_observation_v1",
+    "action_id": "500d9fb5-0e42-4e4f-8228-c413037695dd",
+    "request_id": "6033d7a0-c554-4429-9d85-2ae336545f4b",
+    "evidence_ids": [
+      "b2c65c9f-c57d-4b9a-b4f6-5d80af82dcf6",
+      "d320ce5e-6b81-4239-893f-7e5f30e6822f"
+    ],
+    "response_hash": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+    "reconciliation": {
+      "new_reconciliations": 1,
+      "pending_actions": 0,
+      "outcomes": [
+        {
+          "hypothesis_id": "d786296cdf32629d0ffa192658e409d363f3cfd4f28433f8aa8e884119fff148",
+          "action_id": "500d9fb5-0e42-4e4f-8228-c413037695dd",
+          "investigation_status": "completed_observation",
+          "evidence_ids": [
+            "b2c65c9f-c57d-4b9a-b4f6-5d80af82dcf6",
+            "d320ce5e-6b81-4239-893f-7e5f30e6822f"
+          ]
+        }
+      ],
+      "inventory_state_hash": "2e81b648f97e6c409b1d45f8ee53bf7c1262e3ff6d4aca40f8f8914d4294a14a",
+      "state_refreshed": true,
+      "execution_authorized": false
+    },
+    "duplicate_reconciliation_new_records": 0,
+    "duplicate_action_prevented": true,
+    "restart_persistence": true,
+    "findings_verified": 0,
+    "limitations": [
+      "Operator-controlled metadata observation; no autonomous vulnerability validation.",
+      "Deterministic compatibility does not authorize execution. Independent review remains 0/12.",
+      "Populated BGE retrieval is a retained Phase 17.1 result; this branch tests Qwen planning only."
+    ],
+    "elapsed_seconds": 214.04542129999754
+  },
+  "local_service": {
+    "version": "0.40.21",
+    "owned_service_configuration_confirmed": true,
+    "process_local_no_cloud_requested": true,
+    "process_local_no_prune_requested": true,
+    "new_models_download_requested": false,
+    "persistent_settings_changed": false,
+    "existing_service_stopped": false,
+    "configured_models_available": {
+      "qwen3.5:4b": true,
+      "bge-m3:latest": true
+    },
+    "final_loaded_models": [],
+    "acceptance_status": "passed",
+    "termination_requested_after_verification": true,
+    "owned_process_exit_code": 1
+  },
+  "service_exit_note": "Windows-owned server was intentionally terminated only after successful verification and empty residency; outer verification runner exited 0.",
+  "network_evidence_limit": "Local-only startup configuration was verified. This is not a packet-level proof concerning all host processes.",
+  "runtime_manifest_sha256": "133373fa01640878eb29a9cfc879f7ebe6b5b6dc5edfe60039fdea9bd53fd976",
+  "raw_acceptance": "tmp/phase17_2-2026-12-09/operator-real-model-05.json",
+  "raw_lifecycle": "tmp/phase17_2-2026-12-09/operator-ollama-05-lifecycle.json",
+  "independent_review": {
+    "completed": 0,
+    "total": 12,
+    "status": "pending"
+  }
+}

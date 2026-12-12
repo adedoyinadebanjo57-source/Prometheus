@@ -1,0 +1,80 @@
+{
+  "phase": "17.2",
+  "date": "2026-12-09",
+  "status": "COMPLETE \u2014 VERIFIED",
+  "scope": "Phase 17.2 operator-controlled integration only; original autonomous Phase 17/17.1 requirement remains incomplete",
+  "platform": "Windows",
+  "python": "3.14.6",
+  "regression": {
+    "collected": 952,
+    "distinct_executed": 952,
+    "passed": 952,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "not_executed": 0,
+    "baseline_preserved": 900,
+    "additional_cases": 52,
+    "xml_seconds": 360.164,
+    "summary": "952 passed in 360.25s (0:06:00)",
+    "command": ".venv\\Scripts\\python.exe -u -m pytest -q --junitxml=tmp/phase17_2-2026-12-09/full-suite-final.xml",
+    "xml": "tmp/phase17_2-2026-12-09/full-suite-final.xml",
+    "log": "tmp/phase17_2-2026-12-09/full-suite-final.log",
+    "collection": "tmp/phase17_2-2026-12-09/final-collection-02.log"
+  },
+  "focused_checkpoint": {
+    "passed": 83,
+    "scope": "new integration and existing workflow tests before final decoder regression; overlaps full suite"
+  },
+  "previous_checkpoint": "tmp/phase17_2-2026-12-09/checkpoint-951.json",
+  "final_model_acceptance": "docs/evaluation/phase17_2-real-operator-2026-12-09.json",
+  "raw_model_acceptance": "tmp/phase17_2-2026-12-09/operator-real-model-05.json",
+  "inputs": {
+    "count": 261,
+    "all_stable": true,
+    "manifest": "tmp/phase17_2-2026-12-09/final-runtime-inputs-02.json",
+    "manifest_sha256": "133373fa01640878eb29a9cfc879f7ebe6b5b6dc5edfe60039fdea9bd53fd976",
+    "changed_preexisting_runtime_files": [
+      "src/prometheus/cli.py",
+      "src/prometheus/engagement_journal.py",
+      "src/prometheus/engagement_planner.py",
+      "src/prometheus/engagement_state.py",
+      "src/prometheus/workflow.py",
+      "tools/qa/skill_review_e2e.py"
+    ],
+    "unchanged_controls": [
+      "src/prometheus/policy.py",
+      "src/prometheus/scope.py",
+      "src/prometheus/database.py",
+      "src/prometheus/evidence.py",
+      "src/prometheus/validators.py",
+      "src/prometheus/autonomous.py",
+      "src/prometheus/engagement_loop.py",
+      "src/prometheus/mcp_gateway.py",
+      "config/app.yaml",
+      "pyproject.toml"
+    ],
+    "removed_inputs": []
+  },
+  "quality": {
+    "compilation": "passed",
+    "dependency_consistency": "passed",
+    "diff_check": "passed; final documentation recheck follows",
+    "configured_linter": "none",
+    "configured_type_checker": "none"
+  },
+  "independent_review": {
+    "completed": 0,
+    "total": 12,
+    "status": "pending",
+    "original_package_preserved": true
+  },
+  "limitations": [
+    "No autonomous skill-derived execution choices were added.",
+    "Explicit pre-execution workflow links are required; unlinked legacy/MCP results are not retrospectively attached.",
+    "Live demonstration covers the existing benign header observation; no new validator effectiveness claim.",
+    "No new live BGE/RAG-quality or native Linux/macOS claim."
+  ],
+  "git": "Existing dirty tree preserved; no staging, commit, push, publication or history rewrite."
+}

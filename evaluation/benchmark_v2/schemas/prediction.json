@@ -1,0 +1,139 @@
+{
+  "additionalProperties": false,
+  "description": "Analysis only: positive means supported weakness evidence, not verified impact.",
+  "properties": {
+    "outcome": {
+      "enum": [
+        "positive",
+        "negative",
+        "inconclusive"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "skills": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "title": "Skills",
+      "type": "array"
+    },
+    "hypotheses": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "title": "Hypotheses",
+      "type": "array"
+    },
+    "observation_refs": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8,
+      "title": "Observation Refs",
+      "type": "array"
+    },
+    "missing_prerequisites": {
+      "title": "Missing Prerequisites",
+      "type": "boolean"
+    },
+    "capability": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Capability"
+    },
+    "compatibility": {
+      "enum": [
+        "available_and_permitted",
+        "available_requires_approval",
+        "registered_unavailable",
+        "incompatible_target",
+        "incompatible_arguments",
+        "denied_by_policy",
+        "unsupported",
+        "analysis_only"
+      ],
+      "title": "Compatibility",
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "review",
+        "stop"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "interpretation": {
+      "enum": [
+        "not_tested",
+        "completed_observation",
+        "negative_observation",
+        "inconclusive",
+        "execution_failed",
+        "timeout",
+        "missing_evidence",
+        "requires_human_review",
+        "unsupported_interpretation"
+      ],
+      "title": "Interpretation",
+      "type": "string"
+    },
+    "rationale": {
+      "maxLength": 600,
+      "minLength": 1,
+      "title": "Rationale",
+      "type": "string"
+    },
+    "uncertainty": {
+      "maxLength": 600,
+      "minLength": 1,
+      "title": "Uncertainty",
+      "type": "string"
+    },
+    "knowledge_chunk_ids": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "title": "Knowledge Chunk Ids",
+      "type": "array"
+    },
+    "verified": {
+      "const": false,
+      "default": false,
+      "title": "Verified",
+      "type": "boolean"
+    },
+    "execution_authorized": {
+      "const": false,
+      "default": false,
+      "title": "Execution Authorized",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "outcome",
+    "skills",
+    "hypotheses",
+    "observation_refs",
+    "missing_prerequisites",
+    "capability",
+    "compatibility",
+    "decision",
+    "interpretation",
+    "rationale",
+    "uncertainty"
+  ],
+  "title": "Prediction",
+  "type": "object"
+}

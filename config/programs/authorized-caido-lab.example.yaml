@@ -1,0 +1,107 @@
+# Authorized local/owned lab + Caido template for Prometheus v2.0 workflows.
+# Replace hostnames, ports, rules_of_engagement, and authorization_reference
+# before starting an assessment. Never put raw tokens or cookies in this file;
+# supply auth identities via environment variables (e.g. PROMETHEUS_AUTH_A).
+program_id: authorized-caido-lab-example
+program_name: Authorized Lab with Caido and Tier 2 Review
+program_url: https://lab.example.test/security
+authorization_reference: replace-with-written-lab-authorization
+reviewed_at: "2026-12-09"
+reviewed_by: operator
+
+scope:
+  in_scope_hosts:
+    - lab.example.test
+  private_lab_hosts: []
+  permitted_schemes:
+    - https
+  permitted_ports:
+    - 443
+  path_allowlist: []
+  path_exclusions: []
+  excluded_hosts: []
+  excluded_paths:
+    - /logout*
+    - /billing/charge*
+  excluded_ip_ranges: []
+  excluded_asset_types: []
+
+activity:
+  permitted_classes:
+    - passive_collection
+    - low_impact_validation
+    - active_validation
+  rules_of_engagement: "Synthetic template for explicitly authorized labs and programs with written active validation permission."
+  prohibited_categories:
+    - credential_attacks
+    - brute_force
+    - password_spraying
+    - account_takeover
+    - destructive_testing
+    - denial_of_service
+    - persistence
+    - stealth_evasion
+    - data_exfiltration
+    - internal_network_ssrf_probing
+    - out_of_scope_testing
+
+limits:
+  requests_per_second: 2
+  concurrency: 2
+  maximum_requests: 300
+  maximum_response_bytes: 2000000
+  maximum_crawl_depth: 3
+  request_timeout_seconds: 15
+  allowed_content_types:
+    - text/html
+    - application/xhtml+xml
+    - application/javascript
+    - text/javascript
+    - text/plain
+    - application/json
+    - text/css
+
+execution_policy:
+  mode: autonomous_authorized_assessment
+  require_initial_scope_confirmation: true
+  # Routine Tier 1 low-impact checks may proceed under the frozen policy,
+  # while Tier 2 custom probes still enforce per-action operator confirmation.
+  individual_action_approval: false
+  pause_on_policy_mismatch: true
+  tools:
+    passive_recon: true
+    low_impact_validation: true
+    header_security_observation: true
+    custom_payload_validation: true
+    nmap: false
+    nuclei: false
+    directory_enumeration: false
+    caido_mcp: false
+    hexstrike_mcp: false
+    playwright: false
+    interactsh: false
+  enabled_mcp_servers: []
+  mcp_tool_allowlist: []
+  vulnerability_validation:
+    idor_bola: true
+    sqli_non_destructive: true
+    xss_safe_poc: true
+    ssrf_controlled_callback: false
+    authentication_test_accounts: true
+  limits:
+    requests_per_host_per_second: 2
+    max_concurrency: 2
+    max_requests_per_run: 300
+    max_response_bytes: 2000000
+    max_crawl_depth: 3
+  stop_conditions:
+    out_of_scope_target: true
+    redirect_scope_escape: true
+    sensitive_data_exposure: true
+    repeated_server_errors: true
+    service_instability: true
+    rate_limit_signal: true
+    budget_exhaustion: true
+    operator_stop: true
+
+approved_test_resources: []

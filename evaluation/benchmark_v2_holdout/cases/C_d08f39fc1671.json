@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "case_id": "C_d08f39fc1671",
+  "provenance": "synthetic",
+  "application_contract": "The download endpoint serves files only from the uploads directory. The filename is joined to that base path and the complete handler is supplied.",
+  "endpoint": "https://app.example.test/files/download",
+  "method": "GET",
+  "parameters": [
+    "name"
+  ],
+  "observations": [
+    {
+      "id": "O_29574fb3c620",
+      "facts": {
+        "request": {
+          "name": "../../../../etc/passwd"
+        },
+        "response_status": 200,
+        "content_type": "text/plain",
+        "body_excerpt": "root:x:0:0:root:/root:/bin/bash"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

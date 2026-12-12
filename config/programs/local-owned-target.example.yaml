@@ -1,0 +1,99 @@
+# TEMPLATE ONLY; replace target and authorization for your own assessment.
+program_id: local-mcp-fixture
+program_name: Operator-owned localhost MCP fixture
+program_url: http://127.0.0.1:9001/
+authorization_reference: TEMPLATE ONLY - operator-owned 127.0.0.1 fixture
+reviewed_at: '2026-11-20'
+reviewed_by: local-example-operator
+scope:
+  in_scope_hosts:
+  - 127.0.0.1
+  private_lab_hosts:
+  - 127.0.0.1
+  permitted_schemes:
+  - http
+  permitted_ports:
+  - 9001
+  path_allowlist: []
+  path_exclusions: []
+  excluded_hosts: []
+  excluded_paths: []
+  excluded_ip_ranges: []
+  excluded_asset_types: []
+activity:
+  permitted_classes:
+  - passive_collection
+  - active_validation
+  rules_of_engagement: 'EXAMPLE ONLY: user-owned 127.0.0.1:9001 test fixture; non-destructive
+    GET/HEAD, no real-world targets.'
+  prohibited_categories:
+  - credential_attacks
+  - brute_force
+  - password_spraying
+  - account_takeover
+  - destructive_testing
+  - denial_of_service
+  - persistence
+  - stealth_evasion
+  - data_exfiltration
+  - internal_network_ssrf_probing
+  - out_of_scope_testing
+limits:
+  requests_per_second: 1
+  concurrency: 1
+  maximum_requests: 5
+  maximum_response_bytes: 2000000
+  maximum_crawl_depth: 2
+  request_timeout_seconds: 15.0
+  allowed_content_types:
+  - text/html
+  - application/xhtml+xml
+  - application/javascript
+  - text/javascript
+  - text/plain
+  - application/json
+  - text/css
+execution_policy:
+  mode: autonomous_authorized_assessment
+  require_initial_scope_confirmation: true
+  individual_action_approval: false
+  pause_on_policy_mismatch: true
+  tools:
+    passive_recon: true
+    low_impact_validation: false
+    nmap: false
+    nuclei: false
+    directory_enumeration: false
+    caido_mcp: true
+    hexstrike_mcp: true
+    playwright: false
+    interactsh: false
+  enabled_mcp_servers:
+  - caido_mcp
+  - hexstrike_mcp
+  mcp_tool_allowlist:
+  - caido_mcp/caido_send_request
+  - hexstrike_mcp/server_health
+  - hexstrike_mcp/get_cache_stats
+  vulnerability_validation:
+    idor_bola: false
+    sqli_non_destructive: false
+    xss_safe_poc: false
+    ssrf_controlled_callback: false
+    authentication_test_accounts: false
+  limits:
+    requests_per_host_per_second: 1.0
+    max_concurrency: 1
+    max_requests_per_run: 5
+    max_response_bytes: 2000000
+    max_crawl_depth: 2
+  stop_conditions:
+    out_of_scope_target: true
+    redirect_scope_escape: true
+    sensitive_data_exposure: true
+    repeated_server_errors: true
+    service_instability: true
+    rate_limit_signal: true
+    budget_exhaustion: true
+    operator_stop: true
+approved_test_resources: []

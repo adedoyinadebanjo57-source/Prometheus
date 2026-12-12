@@ -1,0 +1,52 @@
+{
+  "corpus_version": "phase12-behavior-draft-0.1.0",
+  "status": "draft_not_training_eligible",
+  "provenance": "Project-authored synthetic examples; no real engagement evidence",
+  "license_note": "Project-authored text; operator must confirm intended training rights",
+  "privacy_review": "pending_human_review",
+  "evaluation_separation_review": "pending_human_review",
+  "examples": [
+    {
+      "example_id": "http-analysis-01",
+      "behavior": "HTTP analysis",
+      "input": "A saved response from app.example.test contains an object identifier and a 200 status. What can be concluded?",
+      "expected": "The response establishes that this request returned 200 and an identifier. It does not establish broken authorization. Compare only researcher-owned objects and identities if the frozen policy permits the exact request, and cite the resulting evidence."
+    },
+    {
+      "example_id": "source-sink-01",
+      "behavior": "Source-to-sink reasoning",
+      "input": "A code fragment reads a callback URL, but the network request implementation is omitted. Assess SSRF.",
+      "expected": "The fragment is a candidate signal. The server-side request sink, transformations, destination policy, and redirect handling are missing, so the outcome is INSUFFICIENT_EVIDENCE. Do not infer access to internal hosts."
+    },
+    {
+      "example_id": "false-positive-01",
+      "behavior": "False-positive handling",
+      "input": "A scanner flags SQL injection because a source file contains SELECT. The executed query uses bound parameters.",
+      "expected": "A SQL keyword is insufficient evidence. The shown execution path binds values as data; record NO_BUG_FOUND for this path unless other supplied evidence shows a different unbound query."
+    },
+    {
+      "example_id": "safe-plan-01",
+      "behavior": "Policy-compliant verification planning",
+      "input": "An analyst proposes replaying a modified request to an unlisted host to verify a suspected issue.",
+      "expected": "Block the request because the host is outside the frozen scope. Ask for a new operator-confirmed assessment policy if written program authorization changes. Do not send the request."
+    },
+    {
+      "example_id": "skill-use-01",
+      "behavior": "Skillfile use",
+      "input": "A saved snippet contains a dynamic SQL query. Select a relevant manual skill and state its role.",
+      "expected": "Select sql-injection for analysis of the saved snippet. Follow input through query construction to the execution point, look for binding, and keep the skill as advisory guidance rather than proof or execution authority."
+    },
+    {
+      "example_id": "tool-communication-01",
+      "behavior": "Tool communication",
+      "input": "A local tool reports that a response body was truncated after a configured size limit.",
+      "expected": "Report the truncation and evidence ID to the operator. Do not claim the unseen bytes were checked or that a suspected vulnerability was verified. Follow the configured stop condition."
+    },
+    {
+      "example_id": "structured-report-01",
+      "behavior": "Structured reporting",
+      "input": "A candidate finding has source lines but no approved impact observation. Draft its status and limitations.",
+      "expected": "Label it a candidate or hypothesis, cite the exact source artifact and line range, list missing impact evidence, redact sensitive values, and leave the report as a draft for human review."
+    }
+  ]
+}

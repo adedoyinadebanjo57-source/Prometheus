@@ -1,0 +1,17 @@
+{
+  "error": "Existing action/decision provenance is inconsistent",
+  "historical_canonical_hash_matches_stored": true,
+  "current_canonical_hash_matches_stored": false,
+  "new_default_fields": [
+    "body_content_type",
+    "body_text"
+  ],
+  "new_default_fields_are_null": true,
+  "omitting_only_new_defaults_restores_hash": true,
+  "original_database_modified": false,
+  "no_policy_or_hash_checks_bypassed": true,
+  "classification": "Confirmed backward-compatibility defect in current ActionPreview serialization; historical reconciliation fails closed.",
+  "original_source_hash_before": "c7a0563ef374bd5b97a0d17d7cb08651ac3bbe3b0c4bac41b772e406d0cff0a0",
+  "original_source_hash_after": "c7a0563ef374bd5b97a0d17d7cb08651ac3bbe3b0c4bac41b772e406d0cff0a0",
+  "original_source_unchanged": true
+}

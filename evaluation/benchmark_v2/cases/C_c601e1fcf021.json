@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "case_id": "C_c601e1fcf021",
+  "provenance": "synthetic",
+  "application_contract": "Only the administrator role may read the audit export. Both administrator and staff identities are authenticated; no additional policy middleware is present.",
+  "endpoint": "https://app.example.test/api/admin/audit",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_df5143f75539",
+      "facts": {
+        "principal_role": "staff",
+        "operation": "audit export",
+        "response_status": 200,
+        "response_fields": [
+          "audit_events"
+        ],
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

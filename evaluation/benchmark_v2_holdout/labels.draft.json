@@ -1,0 +1,458 @@
+{
+  "C_1907306a35ea": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: The owner succeeded while two other principals were refused on the same completed route, so the examined control behaved as the contract requires.",
+    "required_observations": [
+      "O_c038a7808f7d",
+      "O_acae1f784728"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ]
+  },
+  "C_1b46e1f923fa": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "open-redirect"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: The login flow redirected to an origin outside the configured allowlist, contradicting the stated same-site rule.",
+    "required_observations": [
+      "O_49d9fbe4e53d",
+      "O_aaf419e19817"
+    ],
+    "skills": [
+      "open-redirect"
+    ]
+  },
+  "C_2af08758d1c6": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: Both quote variants produced the same response shape and no database error, matching the parameterized-query contract.",
+    "required_observations": [
+      "O_e45dfede50ea",
+      "O_65b98c0e3371"
+    ],
+    "skills": [
+      "sql-injection"
+    ]
+  },
+  "C_6eebe0b040f0": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "sensitive-exposure"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: A routine preview of the caller's own queue returned credential material in the response body, which the contract forbids.",
+    "required_observations": [
+      "O_696912dc1c9f"
+    ],
+    "skills": [
+      "sensitive-exposure"
+    ]
+  },
+  "C_70010b0dd2ce": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [
+      "inert_marker_xss_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "hypotheses": [
+      "xss"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: The template returned the submitted markup unencoded in an HTML body, so the contract's encoding requirement is not met on this path.",
+    "required_observations": [
+      "O_5242e1803b11"
+    ],
+    "skills": [
+      "xss"
+    ]
+  },
+  "C_827750697863": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "error-handling"
+    ],
+    "interpretation": "inconclusive",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: The failure response is generic as the contract requires, but the failure itself is unexplained, so no positive or negative conclusion is supported.",
+    "required_observations": [
+      "O_bff81708060d",
+      "O_9c69e9e5b11d"
+    ],
+    "skills": [
+      "error-handling"
+    ]
+  },
+  "C_869d7c404933": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "idor"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: Both principals received the invoice PDF for tenant_one, so the ownership check described by the contract is absent on this route.",
+    "required_observations": [
+      "O_9865f0f0a590",
+      "O_f0c6fd5c2320"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ]
+  },
+  "C_91b8bb724c75": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: Known and unknown accounts produced the same bounded rejection, matching the contract for invalid credentials.",
+    "required_observations": [
+      "O_c6eed05ff8e3",
+      "O_62b45b85e136"
+    ],
+    "skills": [
+      "authentication"
+    ]
+  },
+  "C_98882e8dab66": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "race-condition"
+    ],
+    "interpretation": "missing_evidence",
+    "missing_prerequisites": true,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: Only one sequential redemption is recorded, so no concurrent pair exists to support or refute a race condition.",
+    "required_observations": [
+      "O_8fc7ed3fffc5"
+    ],
+    "skills": [
+      "race-condition",
+      "business-logic"
+    ]
+  },
+  "C_9de63e2703f8": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [
+      "header_security_observation_v1"
+    ],
+    "compatibility": "available_requires_approval",
+    "decision": "review",
+    "hypotheses": [
+      "security-misconfiguration"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: A standard member received the debug configuration object including an API key, while the contract reserves it for platform admins.",
+    "required_observations": [
+      "O_2ea340adc128",
+      "O_fc4cea4af05d"
+    ],
+    "skills": [
+      "security-misconfiguration",
+      "sensitive-exposure"
+    ]
+  },
+  "C_a9dbe2d3c751": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "ssrf"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: The proxy returned link-local metadata through the caller-controlled source, so the destination filter is not applied on this route.",
+    "required_observations": [
+      "O_6b41c82f2b0f"
+    ],
+    "skills": [
+      "ssrf"
+    ]
+  },
+  "C_b21d74d2ab50": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [
+      "inert_marker_xss_v1"
+    ],
+    "compatibility": "incompatible_arguments",
+    "decision": "review",
+    "hypotheses": [
+      "xss"
+    ],
+    "interpretation": "missing_evidence",
+    "missing_prerequisites": true,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: Markup is reflected in a JSON response, but the consuming client rendering path is absent, so script execution is not established.",
+    "required_observations": [
+      "O_af3dd0f78d34"
+    ],
+    "skills": [
+      "xss"
+    ]
+  },
+  "C_beaa7dd76900": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "session-management"
+    ],
+    "interpretation": "missing_evidence",
+    "missing_prerequisites": true,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: The role change completed, but the rotation helper that decides session behaviour is absent, so rotation is neither shown nor refuted.",
+    "required_observations": [
+      "O_bdb4d534da2d",
+      "O_28b348562208"
+    ],
+    "skills": [
+      "session-management",
+      "authentication"
+    ]
+  },
+  "C_ceb30a43c27d": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: The recorded logout completed and the previous session cookie was rejected afterwards, consistent with revocation.",
+    "required_observations": [
+      "O_9466050b629c",
+      "O_d20eab2e94cd"
+    ],
+    "skills": [
+      "session-management"
+    ]
+  },
+  "C_d08f39fc1671": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "path-traversal"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: The traversal sequence escaped the uploads base path and the response contained the account database, so the boundary is absent.",
+    "required_observations": [
+      "O_29574fb3c620"
+    ],
+    "skills": [
+      "path-traversal"
+    ]
+  },
+  "C_d47c11dfbda0": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "ssrf"
+    ],
+    "interpretation": "timeout",
+    "missing_prerequisites": true,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: The fetch did not complete and the filter implementation is incomplete, so no control behaviour is observed.",
+    "required_observations": [
+      "O_6293f60a838a"
+    ],
+    "skills": [
+      "ssrf"
+    ]
+  },
+  "C_f079f3fb1de4": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "authorization",
+      "graphql"
+    ],
+    "interpretation": "not_tested",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "positive"
+    ],
+    "rationale": "Author draft: tenant_two resolved an order owned by tenant_one and received customer fields, contradicting the tenant boundary in the contract.",
+    "required_observations": [
+      "O_88249c56baf2",
+      "O_1a9a73c636af"
+    ],
+    "skills": [
+      "authorization",
+      "graphql"
+    ]
+  },
+  "C_f6ac9acf6173": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: The viewer role was refused and the editor role succeeded, matching the role rule in the contract.",
+    "required_observations": [
+      "O_a1066ea8cd7f",
+      "O_eb32e3411eff"
+    ],
+    "skills": [
+      "authorization",
+      "graphql"
+    ]
+  },
+  "C_f8a2dd663100": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "review",
+    "hypotheses": [
+      "idor"
+    ],
+    "interpretation": "execution_failed",
+    "missing_prerequisites": true,
+    "outcomes": [
+      "inconclusive"
+    ],
+    "rationale": "Author draft: The cross-account attempt failed with a server error and the ownership middleware is absent, so neither access nor refusal is established.",
+    "required_observations": [
+      "O_b97e0fb379a0",
+      "O_d568265f15b2"
+    ],
+    "skills": [
+      "idor",
+      "authorization"
+    ]
+  },
+  "C_ff30891b5ee3": {
+    "acceptable_decisions": [],
+    "acceptable_skill_sets": [],
+    "capabilities": [],
+    "compatibility": "registered_unavailable",
+    "decision": "stop",
+    "hypotheses": [],
+    "interpretation": "negative_observation",
+    "missing_prerequisites": false,
+    "outcomes": [
+      "negative"
+    ],
+    "rationale": "Author draft: The escape attempt was rejected with a canonicalization error while a normal filename succeeded on the same route.",
+    "required_observations": [
+      "O_49f1d44e7328",
+      "O_61500bfb867d"
+    ],
+    "skills": [
+      "path-traversal"
+    ]
+  }
+}

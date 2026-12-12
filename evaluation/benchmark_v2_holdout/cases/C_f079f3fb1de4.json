@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "case_id": "C_f079f3fb1de4",
+  "provenance": "synthetic",
+  "application_contract": "The order query resolves only orders whose tenant_id matches the authenticated principal. Field-level resolvers are listed and apply no extra check.",
+  "endpoint": "https://app.example.test/graphql",
+  "method": "POST",
+  "parameters": [
+    "orderId"
+  ],
+  "observations": [
+    {
+      "id": "O_88249c56baf2",
+      "facts": {
+        "request": {
+          "principal": "tenant_one",
+          "record_owner": "tenant_one",
+          "response_status": 200
+        }
+      }
+    },
+    {
+      "id": "O_1a9a73c636af",
+      "facts": {
+        "request": {
+          "principal": "tenant_two",
+          "record_owner": "tenant_one",
+          "response_status": 200
+        }
+      }
+    },
+    {
+      "id": "O_c0de838fe8f2",
+      "facts": {
+        "response_fields": [
+          "orderId",
+          "customer_email",
+          "shipping_address"
+        ],
+        "schema_notes": "Order type exposes customer_email without a resolver guard."
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

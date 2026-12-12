@@ -1,0 +1,34 @@
+{
+  "version": "2.0",
+  "case_id": "C_f8a2dd663100",
+  "provenance": "synthetic",
+  "application_contract": "Invoices are readable only by the owning account. The middleware that applies ownership is not included in the supplied excerpt.",
+  "endpoint": "https://app.example.test/api/invoices/5510",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_b97e0fb379a0",
+      "facts": {
+        "request": {
+          "principal": "account_a",
+          "record_owner": "account_a",
+          "response_status": 200
+        }
+      }
+    },
+    {
+      "id": "O_d568265f15b2",
+      "facts": {
+        "request": {
+          "principal": "account_b",
+          "record_owner": "account_a",
+          "response_status": 500
+        }
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

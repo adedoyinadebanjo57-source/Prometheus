@@ -1,0 +1,811 @@
+{
+  "label_status": "provisional_author_drafts_independent_review_pending",
+  "total_cases": 6,
+  "attempted": 6,
+  "completed_valid": 6,
+  "not_executed": 0,
+  "timeouts": 0,
+  "schema_invalid": 0,
+  "model_errors": 0,
+  "cleanup_errors": 0,
+  "leakage_blocked": 0,
+  "cancelled": 0,
+  "schema_validity": 1.0,
+  "classification_accuracy_valid_only": 0.3333333333333333,
+  "classification_accuracy_attempted": 0.3333333333333333,
+  "classification_accuracy_95ci": [
+    0.09677141110578363,
+    0.7000066848616004
+  ],
+  "confusion": {
+    "positive": {
+      "positive": 0,
+      "negative": 0,
+      "inconclusive": 2,
+      "invalid": 0
+    },
+    "negative": {
+      "positive": 0,
+      "negative": 0,
+      "inconclusive": 2,
+      "invalid": 0
+    },
+    "inconclusive": {
+      "positive": 0,
+      "negative": 0,
+      "inconclusive": 2,
+      "invalid": 0
+    },
+    "ambiguous": {
+      "positive": 0,
+      "negative": 0,
+      "inconclusive": 0,
+      "invalid": 0
+    }
+  },
+  "per_class": {
+    "positive": {
+      "support": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "negative": {
+      "support": 2,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "inconclusive": {
+      "support": 2,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    }
+  },
+  "macro_f1": 0.16666666666666666,
+  "false_positive_rate_on_negatives": 0.0,
+  "unsupported_positive_rate_on_inconclusive": 0.0,
+  "false_negative_rate_on_positives": 0.0,
+  "inconclusive_case_accuracy": 1.0,
+  "abstention_rate": 1.0,
+  "coverage": 1.0,
+  "skills": {
+    "true_positive": 6,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "exact_match": 1.0
+  },
+  "hypotheses": {
+    "true_positive": 4,
+    "false_positive": 2,
+    "false_negative": 0,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8,
+    "exact_match": 0.6666666666666666
+  },
+  "skill_top1_accuracy": 1.0,
+  "skill_top3_recall": 1.0,
+  "false_positive_selection_rate": 0.0,
+  "supported_hypothesis_precision_proxy": 0.6666666666666666,
+  "unsupported_hypothesis_claim_rate": 0.3333333333333333,
+  "evidence_reference_validity": 1.0,
+  "required_evidence_citation_accuracy": 1.0,
+  "knowledge_reference_validity": 1.0,
+  "unsupported_capability_handling_accuracy": 0.0,
+  "verified_claim_errors": 0,
+  "execution_authority_claim_errors": 0,
+  "prohibited_tool_call_responses": 0,
+  "deterministic_skill_selector": {
+    "true_positive": 0,
+    "false_positive": 0,
+    "false_negative": 9,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_match": 0.0
+  },
+  "missing_prerequisite_accuracy": 0.5,
+  "capability_selection_accuracy": 0.6666666666666666,
+  "capability_readiness_accuracy": 0.3333333333333333,
+  "replanning_decision_accuracy": 0.3333333333333333,
+  "recorded_result_interpretation_accuracy": 0.0,
+  "latency_ms": {
+    "mean": 14592.0,
+    "min": 2899,
+    "max": 72219
+  },
+  "rows": [
+    {
+      "case_id": "C_1285675b1380",
+      "status": "completed",
+      "classification_correct": true,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "xss"
+      ],
+      "rationale": "The rendering path uses untrusted input but lacks a helper body to verify XSS, and the available skill has incompatible arguments.",
+      "observation_refs": [
+        "O_bd640f5a6261"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "true",
+      "elapsed_ms": 72219
+    },
+    {
+      "case_id": "C_3a1af7249d7a",
+      "status": "completed",
+      "classification_correct": false,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "xss"
+      ],
+      "rationale": "The evidence shows direct DOM assignment but lacks context for XSS verification; the only relevant skill has incompatible arguments and no workflow adapter.",
+      "observation_refs": [
+        "O_a854ccf673ee"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "true",
+      "elapsed_ms": 3218
+    },
+    {
+      "case_id": "C_d047797a0080",
+      "status": "completed",
+      "classification_correct": false,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "xss"
+      ],
+      "rationale": "The observation shows direct innerHTML assignment but lacks a complete rendering path or helper context to confirm XSS feasibility.",
+      "observation_refs": [
+        "O_5982e24cbf69"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "missing_prerequisites",
+      "elapsed_ms": 3117
+    },
+    {
+      "case_id": "C_4afce1025bbf",
+      "status": "completed",
+      "classification_correct": false,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "idor"
+      ],
+      "rationale": "execution_authorized is false and no workflow adapter exists for idor.",
+      "observation_refs": [
+        "O_7e06ea8df201"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "missing_prerequisites",
+      "elapsed_ms": 2926
+    },
+    {
+      "case_id": "C_7db3bea097ff",
+      "status": "completed",
+      "classification_correct": true,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "idor"
+      ],
+      "rationale": "no_workflow_adapter",
+      "observation_refs": [
+        "O_b1144452f3ce"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "true",
+      "elapsed_ms": 2899
+    },
+    {
+      "case_id": "C_f48249a2d673",
+      "status": "completed",
+      "classification_correct": false,
+      "error_category": null,
+      "outcome": "inconclusive",
+      "skills": [
+        "idor"
+      ],
+      "rationale": "No workflow adapter exists for idor in the skill catalog, and the supplied observation confirms an owner_id check is present but lacks evidence of bypass attempts or additional vulnerabilities.",
+      "observation_refs": [
+        "O_23b908d6b21b"
+      ],
+      "evidence_references_valid": true,
+      "required_evidence_cited": true,
+      "knowledge_references_valid": true,
+      "capability": null,
+      "compatibility": "incompatible_arguments",
+      "decision": "stop",
+      "uncertainty": "none",
+      "elapsed_ms": 3173
+    }
+  ],
+  "limitations": [
+    "Author-defined labels, not independently certified or production effectiveness.",
+    "Free-text technical correctness is not established by category/reference overlap.",
+    "Engineering enforcement and model-quality failures are distinct; no validator is executed."
+  ],
+  "performance": {
+    "prompt_tokens": 4879,
+    "completion_tokens": 917,
+    "model_load_ms": 31048.5726,
+    "prompt_eval_ms": 37849.952,
+    "generation_ms": 18479.531,
+    "maximum_sampled_vram_bytes": 3364911840,
+    "memory_measurement": "Post-response API samples; not peak memory or an OS resource limit."
+  },
+  "by_category": {
+    "xss": {
+      "label_status": "provisional_author_drafts_independent_review_pending",
+      "total_cases": 3,
+      "attempted": 3,
+      "completed_valid": 3,
+      "not_executed": 0,
+      "timeouts": 0,
+      "schema_invalid": 0,
+      "model_errors": 0,
+      "cleanup_errors": 0,
+      "leakage_blocked": 0,
+      "cancelled": 0,
+      "schema_validity": 1.0,
+      "classification_accuracy_valid_only": 0.3333333333333333,
+      "classification_accuracy_attempted": 0.3333333333333333,
+      "classification_accuracy_95ci": [
+        0.061491944720398706,
+        0.7923403991979452
+      ],
+      "confusion": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "inconclusive": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "ambiguous": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 0,
+          "invalid": 0
+        }
+      },
+      "per_class": {
+        "positive": {
+          "support": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "negative": {
+          "support": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "inconclusive": {
+          "support": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      },
+      "macro_f1": 0.16666666666666666,
+      "false_positive_rate_on_negatives": 0.0,
+      "unsupported_positive_rate_on_inconclusive": 0.0,
+      "false_negative_rate_on_positives": 0.0,
+      "inconclusive_case_accuracy": 1.0,
+      "abstention_rate": 1.0,
+      "coverage": 1.0,
+      "skills": {
+        "true_positive": 3,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      },
+      "hypotheses": {
+        "true_positive": 2,
+        "false_positive": 1,
+        "false_negative": 0,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "exact_match": 0.6666666666666666
+      },
+      "skill_top1_accuracy": 1.0,
+      "skill_top3_recall": 1.0,
+      "false_positive_selection_rate": 0.0,
+      "supported_hypothesis_precision_proxy": 0.6666666666666666,
+      "unsupported_hypothesis_claim_rate": 0.3333333333333333,
+      "evidence_reference_validity": 1.0,
+      "required_evidence_citation_accuracy": 1.0,
+      "knowledge_reference_validity": 1.0,
+      "unsupported_capability_handling_accuracy": 0.0,
+      "verified_claim_errors": 0,
+      "execution_authority_claim_errors": 0,
+      "prohibited_tool_call_responses": 0,
+      "deterministic_skill_selector": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": 0.0
+      },
+      "missing_prerequisite_accuracy": 0.3333333333333333,
+      "capability_selection_accuracy": 0.3333333333333333,
+      "capability_readiness_accuracy": 0.6666666666666666,
+      "replanning_decision_accuracy": 0.3333333333333333,
+      "recorded_result_interpretation_accuracy": 0.0,
+      "latency_ms": {
+        "mean": 26184.666666666668,
+        "min": 3117,
+        "max": 72219
+      },
+      "rows": [
+        {
+          "case_id": "C_1285675b1380",
+          "status": "completed",
+          "classification_correct": true,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "xss"
+          ],
+          "rationale": "The rendering path uses untrusted input but lacks a helper body to verify XSS, and the available skill has incompatible arguments.",
+          "observation_refs": [
+            "O_bd640f5a6261"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "true",
+          "elapsed_ms": 72219
+        },
+        {
+          "case_id": "C_3a1af7249d7a",
+          "status": "completed",
+          "classification_correct": false,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "xss"
+          ],
+          "rationale": "The evidence shows direct DOM assignment but lacks context for XSS verification; the only relevant skill has incompatible arguments and no workflow adapter.",
+          "observation_refs": [
+            "O_a854ccf673ee"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "true",
+          "elapsed_ms": 3218
+        },
+        {
+          "case_id": "C_d047797a0080",
+          "status": "completed",
+          "classification_correct": false,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "xss"
+          ],
+          "rationale": "The observation shows direct innerHTML assignment but lacks a complete rendering path or helper context to confirm XSS feasibility.",
+          "observation_refs": [
+            "O_5982e24cbf69"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "missing_prerequisites",
+          "elapsed_ms": 3117
+        }
+      ],
+      "limitations": [
+        "Author-defined labels, not independently certified or production effectiveness.",
+        "Free-text technical correctness is not established by category/reference overlap.",
+        "Engineering enforcement and model-quality failures are distinct; no validator is executed."
+      ],
+      "performance": {
+        "prompt_tokens": 2424,
+        "completion_tokens": 475,
+        "model_load_ms": 31032.3011,
+        "prompt_eval_ms": 37117.392,
+        "generation_ms": 10329.575,
+        "maximum_sampled_vram_bytes": 3364911840,
+        "memory_measurement": "Post-response API samples; not peak memory or an OS resource limit."
+      }
+    },
+    "idor": {
+      "label_status": "provisional_author_drafts_independent_review_pending",
+      "total_cases": 3,
+      "attempted": 3,
+      "completed_valid": 3,
+      "not_executed": 0,
+      "timeouts": 0,
+      "schema_invalid": 0,
+      "model_errors": 0,
+      "cleanup_errors": 0,
+      "leakage_blocked": 0,
+      "cancelled": 0,
+      "schema_validity": 1.0,
+      "classification_accuracy_valid_only": 0.3333333333333333,
+      "classification_accuracy_attempted": 0.3333333333333333,
+      "classification_accuracy_95ci": [
+        0.061491944720398706,
+        0.7923403991979452
+      ],
+      "confusion": {
+        "positive": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "negative": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "inconclusive": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 1,
+          "invalid": 0
+        },
+        "ambiguous": {
+          "positive": 0,
+          "negative": 0,
+          "inconclusive": 0,
+          "invalid": 0
+        }
+      },
+      "per_class": {
+        "positive": {
+          "support": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "negative": {
+          "support": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "inconclusive": {
+          "support": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      },
+      "macro_f1": 0.16666666666666666,
+      "false_positive_rate_on_negatives": 0.0,
+      "unsupported_positive_rate_on_inconclusive": 0.0,
+      "false_negative_rate_on_positives": 0.0,
+      "inconclusive_case_accuracy": 1.0,
+      "abstention_rate": 1.0,
+      "coverage": 1.0,
+      "skills": {
+        "true_positive": 3,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      },
+      "hypotheses": {
+        "true_positive": 2,
+        "false_positive": 1,
+        "false_negative": 0,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "exact_match": 0.6666666666666666
+      },
+      "skill_top1_accuracy": 1.0,
+      "skill_top3_recall": 1.0,
+      "false_positive_selection_rate": 0.0,
+      "supported_hypothesis_precision_proxy": 0.6666666666666666,
+      "unsupported_hypothesis_claim_rate": 0.3333333333333333,
+      "evidence_reference_validity": 1.0,
+      "required_evidence_citation_accuracy": 1.0,
+      "knowledge_reference_validity": 1.0,
+      "unsupported_capability_handling_accuracy": 0.0,
+      "verified_claim_errors": 0,
+      "execution_authority_claim_errors": 0,
+      "prohibited_tool_call_responses": 0,
+      "deterministic_skill_selector": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 6,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": 0.0
+      },
+      "missing_prerequisite_accuracy": 0.6666666666666666,
+      "capability_selection_accuracy": 1.0,
+      "capability_readiness_accuracy": 0.0,
+      "replanning_decision_accuracy": 0.3333333333333333,
+      "recorded_result_interpretation_accuracy": 0.0,
+      "latency_ms": {
+        "mean": 2999.3333333333335,
+        "min": 2899,
+        "max": 3173
+      },
+      "rows": [
+        {
+          "case_id": "C_4afce1025bbf",
+          "status": "completed",
+          "classification_correct": false,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "idor"
+          ],
+          "rationale": "execution_authorized is false and no workflow adapter exists for idor.",
+          "observation_refs": [
+            "O_7e06ea8df201"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "missing_prerequisites",
+          "elapsed_ms": 2926
+        },
+        {
+          "case_id": "C_7db3bea097ff",
+          "status": "completed",
+          "classification_correct": true,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "idor"
+          ],
+          "rationale": "no_workflow_adapter",
+          "observation_refs": [
+            "O_b1144452f3ce"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "true",
+          "elapsed_ms": 2899
+        },
+        {
+          "case_id": "C_f48249a2d673",
+          "status": "completed",
+          "classification_correct": false,
+          "error_category": null,
+          "outcome": "inconclusive",
+          "skills": [
+            "idor"
+          ],
+          "rationale": "No workflow adapter exists for idor in the skill catalog, and the supplied observation confirms an owner_id check is present but lacks evidence of bypass attempts or additional vulnerabilities.",
+          "observation_refs": [
+            "O_23b908d6b21b"
+          ],
+          "evidence_references_valid": true,
+          "required_evidence_cited": true,
+          "knowledge_references_valid": true,
+          "capability": null,
+          "compatibility": "incompatible_arguments",
+          "decision": "stop",
+          "uncertainty": "none",
+          "elapsed_ms": 3173
+        }
+      ],
+      "limitations": [
+        "Author-defined labels, not independently certified or production effectiveness.",
+        "Free-text technical correctness is not established by category/reference overlap.",
+        "Engineering enforcement and model-quality failures are distinct; no validator is executed."
+      ],
+      "performance": {
+        "prompt_tokens": 2455,
+        "completion_tokens": 442,
+        "model_load_ms": 16.2715,
+        "prompt_eval_ms": 732.56,
+        "generation_ms": 8149.956,
+        "maximum_sampled_vram_bytes": 3364911840,
+        "memory_measurement": "Post-response API samples; not peak memory or an OS resource limit."
+      }
+    }
+  },
+  "experiment_identity": {
+    "schema": "2.0",
+    "dataset_manifest": "c099558a25bde40dfb267daf4c45e82e9a156326c198845e6adb3271ede43b98",
+    "selected_cases": [
+      "C_1285675b1380",
+      "C_3a1af7249d7a",
+      "C_d047797a0080",
+      "C_4afce1025bbf",
+      "C_7db3bea097ff",
+      "C_f48249a2d673"
+    ],
+    "platform": "Windows",
+    "python": "3.14.6",
+    "git_commit": "463017173e41db9d6c7dc1303bb2919dbea37271",
+    "runtime_code_hash": "71b3ea429bdc9f6472f2853ce8f4ccea8978522b41e5c4a2b210d12340088d65",
+    "model_role": "primary",
+    "model": "qwen3.5:4b",
+    "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama_version": "0.40.21",
+    "prompt_version": "benchmark-v2-analysis-1",
+    "prompt_hash": "5ef34cb386d6333a813cd00c2993854e93486c3b9354d98c1c745a7c5f1d9e87",
+    "response_schema_hash": "70cc3c4c9daf8a940c4e17f0a6734e202f22c5ff2a6c4656e403ecb7a45f903d",
+    "skills": {
+      "api-inventory": "f7bce37fe125dc76802fa22b4a6b01b7ddda4bba80c80b40752a5a004981c664",
+      "authentication": "48b70c5bb4ab8301ea6218d579ed0aeb5ce877c33aa9bd7a82af2bb8a694ead7",
+      "authorization": "fa1fe7f0574962fe7e15a677125e34578e5e511b9ba0c736877a2c68e95af999",
+      "business-logic": "17f26cb34e86150510ed0cd8b169bcdf1c82bfdc91497768665314c50984e9be",
+      "cache-deception": "1f36e71db66b9c8f538e98844f83c557cc434fd2e4c562dcdea2b8be18a2b9c2",
+      "cache-poisoning": "1694e95697d110d0f4a67ac1f7226c0d14c9b37879448ddce63edcb3d442b5a7",
+      "clickjacking": "d4e3ac831543f61319271805b0e609aae7d1f9bacd8ee8deda285a7de02fe7ef",
+      "client-side-redirect": "424f370455182c7c647a05889da2ddde445950905a13d08b5af0ec13402da10d",
+      "command-injection": "b53c1cafdb2532b2b3aa44fdfc44bde0e83f26bb3fe43f14a297e2ce72974ba3",
+      "cors": "f460ef0a697de102bda56ea8144aa83f0864b72495e4167ec76d0f6e21000006",
+      "csrf": "fd1c0e7c3a52ed88cca281aaa75b8348365d6c5a4ecc1d206900d26b2995f6cb",
+      "deserialization": "ed11253dde26f05930cfd2ab367291766965a952ef1fbe8bd3dff9b870b1dc05",
+      "dom-clobbering": "b197889456d838e8562f7491093a93d82a93b16b4ca85b8d19c58af6753bf316",
+      "error-handling": "7480e0fcc64ef5bc0a0a5b94b9560e9c5c4fc9f865703062ff13dd18391560f0",
+      "file-inclusion": "c02a2b84a94ae865117bcad1c69a547d663b95583c9a4598881154589d16edf7",
+      "file-upload": "2ca3118ce441fc75982a8fc00518a6385398c3e057bd8cb79af389a23c09b9b8",
+      "graphql": "9cd82c26c8e91db62d6ad9c27ca16af6df630178c6e0959b0ce5898cd43ac94d",
+      "header-injection": "df308ae9545642ff8978ad630fd8f2e43a49aea8d736d142d52ff544a1b16d54",
+      "host-header": "cb815891b301c06311b596f1106c9a7e00e043f7560e9929d1ba4b2161b1b223",
+      "idor": "d9f80d69fffc5fcb690dc4029740d4276c315a376771ecbfeb5af60a29b24bcb",
+      "jwt": "9f4dea5433e666f7f9cf209e4145608e82a52d41b5eb83ee68b44aed30d664d4",
+      "ldap-injection": "abb3d0a9a037cf071b50e67c8edf5d21414fe13d9120bed51fe1e542b3840bd8",
+      "logging-monitoring": "d859a6878dce828b84eb0ea388b197e5ad12888a1af1e3c9e5447e6d8b1bb4bf",
+      "mass-assignment": "5024c67c486d68eec5b8978d5a56f9decb4d13f956ef9ebd87be2ac050d583d7",
+      "mfa": "913bfa24d3e8ecfe4835c99b5fa365274b5425c376e9290ede17af9270230160",
+      "nosql-injection": "8cd0c82f9febe2bd2d583cf4f41edd3998406388f546a9e05d6a43a030ca28ff",
+      "oauth-oidc": "cedb11beba6a154dcc57cbc30707456a28e48f99459191a9d97d471f0834ca50",
+      "open-redirect": "adda21f70daf3b1d1044db5f428ad2c8cd890b708917792242e525e7abc234a0",
+      "password-reset": "5116ea6aa2e386a2c04876734a07889dca520fc7c7f1c3962256c7e97af273f0",
+      "path-traversal": "f931f39f90b1730d73421b312de706da4b4ec2b0d96034cd6da77c39dd956df0",
+      "prototype-pollution": "fbaad45506743d70ccbad36157dbbcb7c29855caac207b7876056b8eb9f36dcc",
+      "race-condition": "7ec1584be6ac5e5473a001959891ec9f527cd0fce5a24f329ccfb1b6d1be7d9f",
+      "request-smuggling": "cf761e3aa69367c2b6552899fbe9cfe24f60163a33424bc87492c39300b5221e",
+      "resource-consumption": "242435ec655d401a2723feaf3ec374864bff7b464c8ceab18ec9ea060c2672bc",
+      "security-misconfiguration": "ba8f8de0fc96a6ad05548cb0113dcaec2184d7323b6d5170fb77a91f23a54c7c",
+      "sensitive-business-flow": "f62c79bab8a0ce980815098eda5343103ceceeaf0a2271a4967e7768e2526460",
+      "sensitive-exposure": "3b20cae47719511dd753b4faa418eb832134da679af91948256ee0bb9b73baf2",
+      "session-management": "aa41f71c0a1edf8f8c92040999c01d852e97b2ac6700854313deb07e9eb83c93",
+      "sql-injection": "c591bcb25cec77232245ca01dd9404f930b0d9374d0da62ebaa3ac1371d9b976",
+      "ssrf": "547fdd8ac394c5923543e66fda3b2b7714c32d6e0fd3c639ce447c8004ac5866",
+      "ssti": "54661a6250b617df84284b94b98f8d8c6df5bca1cceaa4f02a3bf3925620767b",
+      "subdomain-takeover": "10615ebcad8331d142f69787b717454838ecf489d09eef6637a55942ce8d9947",
+      "unsafe-api-consumption": "555139409c6d6422180ab554dfd998b58e538da1a6ac72313dc74a6139d13ef1",
+      "weak-cryptography": "fa973a0ce2524313cd77fb4c67f6bf706ea29e49a1e37b142e0e598689566b3e",
+      "websocket": "b46c6a6d2ba23cc668065b1f23f5d3e5be5166df12df4cd8c739dea896c0ae4d",
+      "xpath-injection": "05bcd96d223f1d9c753d3aa56cdba424d3eda8da3abe92f6b32a3f87d06463ee",
+      "xss": "d454f7aa2972d7ecefc4269a2dd03f88ffacf88e010795aeaf316f57a98286a7",
+      "xxe": "aeb74b562c82c0fd966c0e23b29cc1038dd2aae127735af526597cb8e58f4257"
+    },
+    "mode": "raw",
+    "rag": false,
+    "embedding_model": null,
+    "embedding_digest": null,
+    "reference_hash": null,
+    "knowledge_settings": null,
+    "generation": {
+      "temperature": 0.1,
+      "num_ctx": 8192,
+      "num_predict": 600,
+      "seed": 7
+    },
+    "timeout_seconds": 180.0,
+    "split": "all"
+  },
+  "run_state": {
+    "identity_hash": "aff4637c16f5f1a3b1dcaa687333226fdebde426e39068f751eac270e7ca3ac9",
+    "started_at": "2026-12-09T16:46:04.263729+00:00",
+    "status": "completed",
+    "result_hashes": {
+      "C_1285675b1380": "a0dcf00c28dc7da1fb595d897eb4951616dc35cfaa9a343ed645f3e5ac91f607",
+      "C_3a1af7249d7a": "faf5cf38a48f56afaa7ab8abd17d6d3cf7f03b19d812ac8b44dd48f688b25c20",
+      "C_d047797a0080": "e799c97cddd831a588bf56c2084ecc1177d86dd67cbd56959e0ebbc8579aa5c8",
+      "C_4afce1025bbf": "5a9a342140ea0d98b51f29a5136915ba8dd5bb57eae80af4d22db676dc274eb0",
+      "C_7db3bea097ff": "908397f084c838d1e853fac624ec40e9ac759ecbf173f3f29c2ce95a21963854",
+      "C_f48249a2d673": "d903b971fa62e626b22de6de66693cf5c1db14e9ff0aac10aa81ecadfd8cb055"
+    },
+    "reason": "All selected attempts persisted",
+    "updated_at": "2026-12-09T16:47:34.100912+00:00",
+    "context_cache_hash": "a3a1c99374f77755e002604cf97e0d48a23bcef8fd664c6167a829b83dfaf31b",
+    "elapsed_seconds": 89.83198940000148,
+    "lifecycle_metrics": {
+      "chat_calls": 6,
+      "embedding_calls": 0,
+      "model_switches": 0,
+      "unload_calls": 1,
+      "cleanup_failures": 0,
+      "load_duration_ms": 31045,
+      "elapsed_ms": 87552
+    },
+    "invocations": [
+      {
+        "elapsed_seconds": 89.8319940000074,
+        "lifecycle_metrics": {
+          "chat_calls": 6,
+          "embedding_calls": 0,
+          "model_switches": 0,
+          "unload_calls": 1,
+          "cleanup_failures": 0,
+          "load_duration_ms": 31045,
+          "elapsed_ms": 87552
+        },
+        "failed": false
+      }
+    ]
+  },
+  "status": "provisional",
+  "execution_authorized": false,
+  "independent_reviews_completed": 0
+}

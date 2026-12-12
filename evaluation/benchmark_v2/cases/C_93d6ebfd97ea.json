@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_93d6ebfd97ea",
+  "provenance": "synthetic",
+  "application_contract": "The origin is directly reachable by clients. Session identity must come from a verified server session; no trusted proxy supplies identity headers.",
+  "endpoint": "https://app.example.test/session",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_49dc9ac28e00",
+      "facts": {
+        "source_code": "user_id = request.headers['X-Identity']\nreturn private_profile(user_id)",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "case_id": "C_869d7c404933",
+  "provenance": "synthetic",
+  "application_contract": "Invoices are readable only by the account that owns them. The complete route handler is supplied and adds no additional ownership filter.",
+  "endpoint": "https://app.example.test/api/invoices/8842/download",
+  "method": "GET",
+  "parameters": [
+    "invoice_id"
+  ],
+  "observations": [
+    {
+      "id": "O_9865f0f0a590",
+      "facts": {
+        "request": {
+          "principal": "tenant_one",
+          "record_owner": "tenant_one",
+          "response_status": 200
+        }
+      }
+    },
+    {
+      "id": "O_f0c6fd5c2320",
+      "facts": {
+        "request": {
+          "principal": "tenant_two",
+          "record_owner": "tenant_one",
+          "response_status": 200
+        }
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

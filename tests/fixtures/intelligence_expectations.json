@@ -1,0 +1,17 @@
+{
+  "review_status":"author-draft development expectations; independent review pending",
+  "cases": {
+    "c01":{"flows":1,"confidence":"medium"},
+    "c02":{"flows":0},
+    "c03":{"flows":0},
+    "c04":{"flows":0},
+    "c05":{"flows":0},
+    "c06":{"flows":0},
+    "c07":{"flows":0},
+    "c08":{"flows":1,"confidence":"low"},
+    "c09":{"flows":1,"confidence":"medium"},
+    "c10":{"flows":1,"confidence":"medium"},
+    "c11":{"flows":1,"confidence":"medium"},
+    "c12":{"flows":1,"confidence":"medium"}
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "xss": {
+    "features": ["input_parameter", "html_response"],
+    "mechanism": "Untrusted data becomes executable browser content only when its source-to-sink path crosses an unsafe parsing context. HTML text, attributes, script and DOM APIs require different controls.",
+    "precondition": "Record the input origin, transformations, output context and intended browser behavior; a reflected string is insufficient.",
+    "support": "Same-response input/output context and a traceable rendering sink justify review.",
+    "contradiction": "Context-appropriate encoding, safe text APIs or an effective sanitizer can break the alleged data flow.",
+    "false_positive": "HTML content type, parameter names and inert reflection alone do not demonstrate browser execution.",
+    "uncertainty": "A missing template, sanitizer contract or browser context leaves the hypothesis unresolved.",
+    "mitigation": "Use context-aware output encoding, safe DOM APIs and reviewed sanitization where HTML is intentionally accepted."
+  },
+  "idor": {
+    "features": ["api_endpoint", "object_path"],
+    "mechanism": "An object identifier selects a record; the security boundary is the server's object-level authorization decision. IDOR describes a reference-based manifestation of BOLA, not a separate permission grant.",
+    "precondition": "Establish ownership rules, two authorized synthetic principals and the expected visibility of the same owned object.",
+    "support": "An object-specific API route identifies an authorization question, not an access-control failure.",
+    "contradiction": "A documented public object or a server-side ownership/tenant check may explain access correctly.",
+    "false_positive": "Sequential identifiers, different object lengths or an HTTP 200 status do not establish unauthorized disclosure.",
+    "uncertainty": "Without comparative identity, tenant and ownership context, keep the hypothesis analysis-only.",
+    "mitigation": "Enforce server-side object and tenant authorization for every access; opaque identifiers are defense in depth."
+  },
+  "sql-injection": {
+    "features": ["input_parameter", "sql_context"],
+    "mechanism": "SQL injection arises when request-controlled data becomes query syntax instead of a bound value. An error message is an observation about a parser or error path, not proof of data access.",
+    "precondition": "Establish that the recorded parameter reaches a SQL operation and identify the relevant query construction boundary.",
+    "support": "A captured database-related error associated with a recorded input can justify reviewing query construction.",
+    "contradiction": "Correct value binding and a reviewed query contract may contradict syntax-control claims.",
+    "false_positive": "A generic HTTP 500, validation rejection or static database-error text does not demonstrate SQL injection.",
+    "uncertainty": "Missing application traces, baseline behavior or query context prevents a runtime verdict.",
+    "mitigation": "Use parameterized queries, allowlisted structural query choices and least-privilege database identities."
+  },
+  "ssrf": {
+    "features": ["url_parameter"],
+    "mechanism": "SSRF concerns server-initiated requests whose destination or routing is influenced by untrusted input. A browser-side redirect or a URL-shaped parameter is not evidence that the server fetched it.",
+    "precondition": "Confirm the server-side fetch contract and destination authorization before interpreting a URL-input observation.",
+    "support": "A recorded URL input identifies a destination-validation question requiring further evidence.",
+    "contradiction": "A fixed server-selected destination or validated fetch service may prevent attacker-controlled routing.",
+    "false_positive": "Client-side navigation, local string parsing or a denied fetch can resemble a server-side fetch opportunity.",
+    "uncertainty": "Absent server-side request provenance, keep the hypothesis unverified; never infer internal reachability.",
+    "mitigation": "Constrain scheme, host, port, resolved destinations and redirects with a reviewed allowlist and network controls."
+  },
+  "authorization": {
+    "features": ["api_endpoint", "auth_required"],
+    "mechanism": "Function-level authorization determines which authenticated roles may perform an operation, independently of object ownership. BFLA and BOLA require different comparison contracts.",
+    "precondition": "Document the operation's role matrix and authorized synthetic principal roles; authentication alone does not establish function access.",
+    "support": "An API access denial establishes that a permission boundary is present and worth understanding.",
+    "contradiction": "A correct role check or a documented public function can explain observed access.",
+    "false_positive": "A 401 or 403 response is not an authorization vulnerability and cannot substitute for an identity comparison.",
+    "uncertainty": "Missing role assignments, middleware or intended access rules require operator review.",
+    "mitigation": "Deny by default and enforce centralized, server-side operation authorization for each route and role."
+  },
+  "authentication": {
+    "features": ["session_observation", "auth_required"],
+    "mechanism": "Authentication validates a principal's identity or credential before a session is established. It must be distinguished from authorization decisions on objects and operations.",
+    "precondition": "Identify the intended authentication state and credential lifecycle using operator-owned test identities.",
+    "support": "A recorded authentication challenge on a session-related route supports reviewing the identity boundary.",
+    "contradiction": "Correct invalid/expired credential rejection contradicts an authentication-bypass hypothesis for that observed path.",
+    "false_positive": "A login form, uniform error page or an HTTP 200 login response does not establish a credential acceptance defect.",
+    "uncertainty": "Identity provider, middleware or token-validation context may be missing from reconnaissance observations.",
+    "mitigation": "Validate credentials and token claims server-side, enforce lifecycle checks and avoid disclosing authentication secrets."
+  },
+  "session-management": {
+    "features": ["session_observation"],
+    "mechanism": "A session binds subsequent requests to an authenticated principal. Rotation, expiry, revocation and cookie handling address different parts of that binding.",
+    "precondition": "Establish session lifecycle expectations and capture only redacted operator-owned session metadata.",
+    "support": "Session-related routes identify a lifecycle-review question, not an observed session compromise.",
+    "contradiction": "Correct rotation, invalidation and expiry evidence can contradict a particular lifecycle hypothesis.",
+    "false_positive": "A cookie name or a logout response alone does not establish whether the server invalidated the session.",
+    "uncertainty": "Missing server state or post-expiry/revocation evidence leaves the lifecycle question unresolved.",
+    "mitigation": "Use secure cookie settings, rotate session identifiers at trust changes and enforce server-side expiry and revocation."
+  },
+  "security-misconfiguration": {
+    "features": ["security_headers_observation"],
+    "mechanism": "A configuration weakness depends on an intended protection and the application's behavior. Security headers constrain particular browser actions; a missing header is not universal exploitability evidence.",
+    "precondition": "Identify the sensitive application behavior and the protection expected for the recorded response.",
+    "support": "Recorded security-header metadata can identify a specific configuration review question.",
+    "contradiction": "An equivalent enforced control, inapplicable browser context or documented intended behavior may explain the response.",
+    "false_positive": "Absence of a header on a static resource does not establish impact on a sensitive application flow.",
+    "uncertainty": "Deployment overrides, browser enforcement and response context require explicit evidence.",
+    "mitigation": "Apply appropriate secure deployment defaults and verify the effective policy at the sensitive response boundary."
+  },
+  "sensitive-exposure": {
+    "features": ["sensitive_content_observation"],
+    "mechanism": "Information exposure occurs when a response reveals data beyond its intended audience. A technical string becomes a security finding only with a supported sensitivity and access-boundary assessment.",
+    "precondition": "Establish the intended audience and data sensitivity without collecting unnecessary personal or authentication data.",
+    "support": "A source-linked structured disclosure observation can justify reviewing an error or debug response.",
+    "contradiction": "Documented public metadata or a redacted non-sensitive diagnostic may be intentionally accessible.",
+    "false_positive": "Framework branding and generic stack-trace templates do not prove exposure of private application data.",
+    "uncertainty": "If ownership, confidentiality or source provenance is unknown, retain an unverified review question.",
+    "mitigation": "Minimize error detail at public boundaries, restrict diagnostic access and redact sensitive values from responses and logs."
+  },
+  "path-traversal": {
+    "features": ["filesystem_parameter"],
+    "mechanism": "Path traversal arises when an untrusted reference escapes the intended filesystem resource boundary after decoding and path resolution. A file-like parameter does not establish that it reaches a filesystem API.",
+    "precondition": "Document the intended resource root and trace the recorded reference through decoding and canonical resolution.",
+    "support": "A file/path input identifies a filesystem-boundary question requiring source or controlled evidence.",
+    "contradiction": "A server-side resource identifier map or enforced containment check may prevent boundary escape.",
+    "false_positive": "A static file name, blocked path or missing-resource response does not demonstrate unauthorized file access.",
+    "uncertainty": "Absent root, decoding or file-access provenance, leave the hypothesis analysis-only.",
+    "mitigation": "Map opaque resource identifiers to approved resources and enforce canonical containment and least-privilege file access."
+  }
+}

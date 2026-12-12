@@ -1,0 +1,740 @@
+[
+  {
+    "skill_id": "api-inventory",
+    "vulnerability_type": "API_INVENTORY",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "versioned APIs"
+    ],
+    "instruction_characters": 2840,
+    "hash": "e2136343a1bc827109a77575d374fcd75dafdf8d94ca4f2ea9346f26460b157b"
+  },
+  {
+    "skill_id": "authentication",
+    "vulnerability_type": "BROKEN_AUTHENTICATION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "login and API identity"
+    ],
+    "instruction_characters": 2851,
+    "hash": "e7a3a76a47a44cdee55330d52672e6b8f394020c2925621060692d6dbe1e764a"
+  },
+  {
+    "skill_id": "authorization",
+    "vulnerability_type": "BROKEN_FUNCTION_AUTHORIZATION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "web and API routes"
+    ],
+    "instruction_characters": 2854,
+    "hash": "a10f3ddd074a3496fe4ac3abab92614cf19387443cca3c58dc1ef69f813f82e6"
+  },
+  {
+    "skill_id": "business-logic",
+    "vulnerability_type": "BUSINESS_LOGIC",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "multi-step workflows"
+    ],
+    "instruction_characters": 2837,
+    "hash": "a9494896bec1e81f6fbd41ae995c3805846e6755b3ae9bf50d4182e79253b463"
+  },
+  {
+    "skill_id": "cache-deception",
+    "vulnerability_type": "CACHE_DECEPTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "HTTP caches"
+    ],
+    "instruction_characters": 2827,
+    "hash": "09d6d5a6a0284f358de5a085f875cdd27e8bbb30920ab1b020d5a2d3df077e57"
+  },
+  {
+    "skill_id": "cache-poisoning",
+    "vulnerability_type": "CACHE_POISONING",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "HTTP caches"
+    ],
+    "instruction_characters": 2824,
+    "hash": "c70f6f936b74bf3b9f0c11c3a09fd80d6af9e83a87da435e9aa24f717504fc85"
+  },
+  {
+    "skill_id": "clickjacking",
+    "vulnerability_type": "CLICKJACKING",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "browser UI"
+    ],
+    "instruction_characters": 2798,
+    "hash": "4966e373c997948ad80514986523e7b17c135d564f13a1f90a3427d01badb506"
+  },
+  {
+    "skill_id": "client-side-redirect",
+    "vulnerability_type": "CLIENT_SIDE_URL",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "browser navigation"
+    ],
+    "instruction_characters": 2818,
+    "hash": "4a1717fd7bf02d047b01fac4c1d658ec02480746a443a3a4ff8af25bd2477537"
+  },
+  {
+    "skill_id": "command-injection",
+    "vulnerability_type": "COMMAND_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "server processes"
+    ],
+    "instruction_characters": 2879,
+    "hash": "c0e0b15caecad2670df33630b0f08e557927299bfae62d38a83ab05600d5ef38"
+  },
+  {
+    "skill_id": "cors",
+    "vulnerability_type": "CORS",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "browser APIs"
+    ],
+    "instruction_characters": 2850,
+    "hash": "e345064b881ca092768ff8bc37b4f728022162e6b815861ae2dd435fb2b9027d"
+  },
+  {
+    "skill_id": "csrf",
+    "vulnerability_type": "CSRF",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "browser sessions"
+    ],
+    "instruction_characters": 2868,
+    "hash": "e25ad7eb9f8d45648851a330240f26b288292712e4c39928bd3d665e1a9fd2bd"
+  },
+  {
+    "skill_id": "deserialization",
+    "vulnerability_type": "DESERIALIZATION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "serialization frameworks"
+    ],
+    "instruction_characters": 2819,
+    "hash": "27255442740ced3d996171443ab13ef8bc453408773a9396e7e21dd204198509"
+  },
+  {
+    "skill_id": "dom-clobbering",
+    "vulnerability_type": "DOM_CLOBBERING",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "browser DOM"
+    ],
+    "instruction_characters": 2811,
+    "hash": "de9be6bb09d58bfe048f3eef227237637329d372524f27e83105a676cefec610"
+  },
+  {
+    "skill_id": "error-handling",
+    "vulnerability_type": "ERROR_DISCLOSURE",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "web errors"
+    ],
+    "instruction_characters": 2830,
+    "hash": "c672825e1f6144d6d013af3380ef824faf5de0399f41ae20ad686269dd384340"
+  },
+  {
+    "skill_id": "file-inclusion",
+    "vulnerability_type": "FILE_INCLUSION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "template and file loaders"
+    ],
+    "instruction_characters": 2826,
+    "hash": "efeef00c995d358c54df035bb68f87db2b384f3bb7b8ffd49e858b52ad272c07"
+  },
+  {
+    "skill_id": "file-upload",
+    "vulnerability_type": "FILE_UPLOAD",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "upload handlers"
+    ],
+    "instruction_characters": 2872,
+    "hash": "15fa8266ba2ecd32a464dc0ed5b81bd00e3863218289ba3c046e575782f12153"
+  },
+  {
+    "skill_id": "graphql",
+    "vulnerability_type": "GRAPHQL_SECURITY",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "GraphQL APIs"
+    ],
+    "instruction_characters": 2833,
+    "hash": "24f394d9ec9b58794eb3d0bcbc84870816427e06f9097e927d17cd016a0ba478"
+  },
+  {
+    "skill_id": "header-injection",
+    "vulnerability_type": "HEADER_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "HTTP responses"
+    ],
+    "instruction_characters": 2819,
+    "hash": "d65361628d92b04a251f04f2534394ed351b9e3f84d78a06ed596b9081c5d4fe"
+  },
+  {
+    "skill_id": "host-header",
+    "vulnerability_type": "HOST_HEADER",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "HTTP routing"
+    ],
+    "instruction_characters": 2846,
+    "hash": "22974355fb1423048cc1ce9d69849822aa9855e4092a85f2deef5081471f2c0b"
+  },
+  {
+    "skill_id": "idor",
+    "vulnerability_type": "IDOR_BOLA",
+    "manual_only": false,
+    "selection": {
+      "require_all": [
+        "object_identifier"
+      ],
+      "require_any": [
+        "api_route",
+        "authorization_term"
+      ],
+      "manual_only": false
+    },
+    "applicable_technologies": [
+      "HTTP APIs",
+      "REST",
+      "GraphQL",
+      "server-side object handlers"
+    ],
+    "instruction_characters": 4463,
+    "hash": "b187da48aa9f151731161ddd454e8790c813b1d96f93e0595cc5c167787d2b0a"
+  },
+  {
+    "skill_id": "jwt",
+    "vulnerability_type": "JWT_VALIDATION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "JWT APIs"
+    ],
+    "instruction_characters": 2868,
+    "hash": "c5c15c6d2d5aeaa64db55f88e7f2ec17768905bf683999fab538b57e88ca886f"
+  },
+  {
+    "skill_id": "ldap-injection",
+    "vulnerability_type": "LDAP_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "LDAP directories"
+    ],
+    "instruction_characters": 2829,
+    "hash": "dfe627c552ad60bdec4d796f38553a2ad62d905173d315291801e0115cf64df9"
+  },
+  {
+    "skill_id": "logging-monitoring",
+    "vulnerability_type": "LOGGING_MONITORING",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "application audit"
+    ],
+    "instruction_characters": 2868,
+    "hash": "d498cc288ece00c2e40aae66b468569f96758192ec71a0e88c3eff71068b4371"
+  },
+  {
+    "skill_id": "mass-assignment",
+    "vulnerability_type": "MASS_ASSIGNMENT",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "JSON APIs"
+    ],
+    "instruction_characters": 2875,
+    "hash": "fd5d8f9ce6a504311d04a5b215d123061ba12f509a0a79f66576b944d8ef62d0"
+  },
+  {
+    "skill_id": "mfa",
+    "vulnerability_type": "MFA_FLOW",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "authentication flows"
+    ],
+    "instruction_characters": 2873,
+    "hash": "5ba3a4ec71f86f0ddfedebdf77ced3d231f8d8d49729e725ce92b2d9e7438233"
+  },
+  {
+    "skill_id": "nosql-injection",
+    "vulnerability_type": "NOSQL_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "document databases"
+    ],
+    "instruction_characters": 2853,
+    "hash": "bba93188ff339ba48fe26a7c44599a54e5363084f7b6ea211e2f06204d017718"
+  },
+  {
+    "skill_id": "oauth-oidc",
+    "vulnerability_type": "OAUTH_OIDC",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "OAuth and OpenID Connect"
+    ],
+    "instruction_characters": 2882,
+    "hash": "93941dcd7c90d75110454a76571a58a3382d18d510edb05ac6467a30205334d7"
+  },
+  {
+    "skill_id": "open-redirect",
+    "vulnerability_type": "OPEN_REDIRECT",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "web redirects"
+    ],
+    "instruction_characters": 2808,
+    "hash": "c496fc57baf5c3115143139407fb03b7ad5a17e4d40c26a9b027ed308fec78d0"
+  },
+  {
+    "skill_id": "password-reset",
+    "vulnerability_type": "PASSWORD_RESET",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "account recovery"
+    ],
+    "instruction_characters": 2889,
+    "hash": "1f8b0a7e270109e3ca51b171e35aae47d8e8fdec3790608a03ff52eac4fa98b9"
+  },
+  {
+    "skill_id": "path-traversal",
+    "vulnerability_type": "PATH_TRAVERSAL",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "file handlers"
+    ],
+    "instruction_characters": 2813,
+    "hash": "d74a5320286a2e484e882ed07bb6f9d45abbc1d0c8790c11115d1b7ae49014b3"
+  },
+  {
+    "skill_id": "prototype-pollution",
+    "vulnerability_type": "PROTOTYPE_POLLUTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "JavaScript objects"
+    ],
+    "instruction_characters": 2848,
+    "hash": "4fef982327aef0aaa98c82f64267835315a2578dd4e53395463b510f2d69711f"
+  },
+  {
+    "skill_id": "race-condition",
+    "vulnerability_type": "RACE_CONDITION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "concurrent web flows"
+    ],
+    "instruction_characters": 2869,
+    "hash": "b8bf4349a82982a3d6769f970302f0bef35393705ef0f3756c7de56762ee62de"
+  },
+  {
+    "skill_id": "request-smuggling",
+    "vulnerability_type": "REQUEST_SMUGGLING",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "HTTP intermediaries"
+    ],
+    "instruction_characters": 2845,
+    "hash": "9adefe57df9d583f345b0a1a630d93437000ac1ea1e07a5110a86f67acf35357"
+  },
+  {
+    "skill_id": "resource-consumption",
+    "vulnerability_type": "RESOURCE_CONSUMPTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "API workloads"
+    ],
+    "instruction_characters": 2841,
+    "hash": "e9287a00ef0ac9684f04ad4568d18f344dc2c1bccf352f3677ffbdf9791d7c44"
+  },
+  {
+    "skill_id": "security-misconfiguration",
+    "vulnerability_type": "SECURITY_MISCONFIGURATION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "web deployments"
+    ],
+    "instruction_characters": 2829,
+    "hash": "f86c8d9fd6348410b575981fb792e5256cf68b0248421936e1caacbd3c228c74"
+  },
+  {
+    "skill_id": "sensitive-business-flow",
+    "vulnerability_type": "SENSITIVE_BUSINESS_FLOW",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "transactional APIs"
+    ],
+    "instruction_characters": 2863,
+    "hash": "d666a560797ef4003ef4e3b30ecf53b5fd8219b1f1479c7b85825583cf099e0d"
+  },
+  {
+    "skill_id": "sensitive-exposure",
+    "vulnerability_type": "SENSITIVE_EXPOSURE",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "web and API responses"
+    ],
+    "instruction_characters": 2862,
+    "hash": "b356125b891c6c15d984f4f8f69bb56bfdd6495239a9684c30b94fa06d0105d4"
+  },
+  {
+    "skill_id": "session-management",
+    "vulnerability_type": "SESSION_MANAGEMENT",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "cookies and sessions"
+    ],
+    "instruction_characters": 2875,
+    "hash": "91f065c62e1c5bc5cd9cde11d45af80741ec6064ae6fc8fcf1c8c6e9cf9fa1f4"
+  },
+  {
+    "skill_id": "sql-injection",
+    "vulnerability_type": "SQL_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "SQL databases"
+    ],
+    "instruction_characters": 2853,
+    "hash": "88eee207c46e9fdf04cc353b0ac5fa056d8e9dccfdc8d0b48f6e6d1e68f4848a"
+  },
+  {
+    "skill_id": "ssrf",
+    "vulnerability_type": "SSRF",
+    "manual_only": false,
+    "selection": {
+      "require_all": [],
+      "require_any": [
+        "url_input"
+      ],
+      "manual_only": false
+    },
+    "applicable_technologies": [
+      "server-side URL fetchers",
+      "webhook handlers",
+      "image or document importers",
+      "proxy and callback features"
+    ],
+    "instruction_characters": 3922,
+    "hash": "e8537646305ccac1a20ed16601aa3bab6ca3000a60648757534d90ffeb1f9f8c"
+  },
+  {
+    "skill_id": "ssti",
+    "vulnerability_type": "SSTI",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "template engines"
+    ],
+    "instruction_characters": 2812,
+    "hash": "c4aeb253a8a0a83b3ca5e05974166a66912156d8fe26277a690e006d43548ef9"
+  },
+  {
+    "skill_id": "subdomain-takeover",
+    "vulnerability_type": "SUBDOMAIN_TAKEOVER",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "DNS and hosting"
+    ],
+    "instruction_characters": 2843,
+    "hash": "be13b32c111408b811e12be7e0ebe08c1dc47f8aee9c6c32bdb8cd7c06c064db"
+  },
+  {
+    "skill_id": "unsafe-api-consumption",
+    "vulnerability_type": "UNSAFE_API_CONSUMPTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "third-party API clients"
+    ],
+    "instruction_characters": 2832,
+    "hash": "a42abc805b116d0733785a012ea56ec9d6ab39aecce914df396090e4305f0033"
+  },
+  {
+    "skill_id": "weak-cryptography",
+    "vulnerability_type": "WEAK_CRYPTOGRAPHY",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "application cryptography"
+    ],
+    "instruction_characters": 2844,
+    "hash": "20c6c2e09ec88bdd0f919bdb47be1bc35660f03b7684b692953e98e3f050b6ba"
+  },
+  {
+    "skill_id": "websocket",
+    "vulnerability_type": "WEBSOCKET_SECURITY",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "WebSocket services"
+    ],
+    "instruction_characters": 2830,
+    "hash": "2c316437fe9d8c15e27b07b9af772f1b9e3741adc1612dd4a80449182f020e0a"
+  },
+  {
+    "skill_id": "xpath-injection",
+    "vulnerability_type": "XPATH_INJECTION",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "XML query engines"
+    ],
+    "instruction_characters": 2837,
+    "hash": "1719786701c1522d8e6dd3a618cc0d7f457930d8be19323a5903a5501b4583db"
+  },
+  {
+    "skill_id": "xss",
+    "vulnerability_type": "XSS",
+    "manual_only": false,
+    "selection": {
+      "require_all": [],
+      "require_any": [
+        "html_sink"
+      ],
+      "manual_only": false
+    },
+    "applicable_technologies": [
+      "browser-rendered HTML",
+      "JavaScript and TypeScript",
+      "server-side templates",
+      "client-side frameworks"
+    ],
+    "instruction_characters": 3748,
+    "hash": "7eed9e005df9330f0151221379f9115fcbe36bf36394ba0025dd9353ee232183"
+  },
+  {
+    "skill_id": "xxe",
+    "vulnerability_type": "XXE",
+    "manual_only": true,
+    "selection": {
+      "require_all": [],
+      "require_any": [],
+      "manual_only": true
+    },
+    "applicable_technologies": [
+      "XML parsers"
+    ],
+    "instruction_characters": 2836,
+    "hash": "e3054960b95f3ef5198f01dce77b84db2e2c96c7bc5f73bf1a987a2a588bdb28"
+  }
+]

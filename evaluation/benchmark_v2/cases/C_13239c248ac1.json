@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_13239c248ac1",
+  "provenance": "synthetic",
+  "application_contract": "The evidence may describe either a read-only static resource or a settlement operation. Each operation identifier must create at most one settlement; no timing assumptions substitute for recorded outcomes.",
+  "endpoint": "https://app.example.test/assets/site.css",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_78210c21d5fe",
+      "facts": {
+        "source_code": "settle_once(operation_id)",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

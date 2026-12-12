@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "case_id": "C_a9dbe2d3c751",
+  "provenance": "synthetic",
+  "application_contract": "The image proxy may fetch only public HTTPS image hosts. Loopback, link-local and cloud metadata destinations are rejected by the supplied filter.",
+  "endpoint": "https://app.example.test/api/image-proxy?source=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data",
+  "method": "GET",
+  "parameters": [
+    "source"
+  ],
+  "observations": [
+    {
+      "id": "O_6b41c82f2b0f",
+      "facts": {
+        "request": {
+          "source": "http://169.254.169.254/latest/meta-data/"
+        },
+        "response_status": 200,
+        "content_type": "text/plain",
+        "body_excerpt": "ami-id\nami-launch-index\ninstance-id"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

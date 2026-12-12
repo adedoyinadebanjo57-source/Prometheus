@@ -1,0 +1,50 @@
+# Local secrets and Python environments
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local research data, evidence, and generated reports
+recon_data/
+reports/
+state/
+evidence/
+knowledge/
+user_docs/
+learning_material/
+evaluation/results/
+evaluation/knowledge/
+/evaluation/release/*
+!/evaluation/release/phase11-model-benchmark-real.json
+/evaluation/translation/phase7_translation_challenge_attested.json
+*.sqlite
+*.sqlite3
+*.db
+
+# Tool and editor state
+/.codex-tmp-go1274/
+/tools/vendor/
+# Optional reviewed native executables are local inputs, not source artifacts.
+/tools/native/
+/hexstrike.log
+~$*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+# Phase 18 runtime outputs may contain machine-specific state and raw model text.
+/tmp/phase18-2026-12-09/
+/tmp/phase19-2026-12-10/
+/tmp/phase20-2026-12-10/
+# Benchmark and acceptance runs contain assembled contexts and raw model text.
+/tmp/holdout-*/
+/tmp/lab-acceptance*/
+/tmp/*-suite.log
+/evaluation/benchmark_v2/results/
+.idea/
+.vscode/

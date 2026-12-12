@@ -1,0 +1,25 @@
+{
+  "status": "blocked_unverified",
+  "mandatory_acceptance_succeeded": false,
+  "exact_review_error": "The owned-local acceptance test is authorized, but this separate unexpected telemetry request could export unverified repository or environment data to an untrusted external endpoint without explicit approval.",
+  "responsible_process": "not established",
+  "data_transmission": "not established",
+  "observed_partial_counts": {
+    "runs": 1,
+    "requests": 3,
+    "findings": 1,
+    "planner_steps": 0,
+    "ai_planning_cycles": 1,
+    "evidence": 1
+  },
+  "planning_states": [
+    [
+      "planned",
+      "qwen3.5:4b"
+    ]
+  ],
+  "completed_model_proposals": 0,
+  "completed_validation_steps": 0,
+  "retained_synthetic_fixture": "tmp/engagement-milestone/owned-live-ww1u1q41",
+  "retry": "Do not repeat through another entry point without normal review resolution"
+}

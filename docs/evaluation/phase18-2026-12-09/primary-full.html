@@ -1,0 +1,3260 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Prometheus Benchmark V2</title><style>body{margin:0;background:#111018;color:#ece9f3;font:16px system-ui}main{max-width:1100px;margin:auto;padding:2rem}h1{color:#c3a4ff}aside{border-left:4px solid #ffaf65;padding:1rem;background:#251d24}details{margin:1rem 0;padding:1rem;background:#201d2c;border-radius:10px}summary{cursor:pointer;color:#dabdff}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.5}table{width:100%;border-collapse:collapse}td,th{padding:.7rem;text-align:left;border-bottom:1px solid #484056}</style><main><h1>Prometheus — Benchmark V2</h1><aside>Provisional author-defined labels. Independent review pending. Functional or model scores are not proof of production vulnerability-detection effectiveness.</aside><h2>Model comparison</h2><h2>Summary, model identity and metrics</h2><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 60,
+  &quot;attempted&quot;: 60,
+  &quot;completed_valid&quot;: 60,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.36666666666666664,
+  &quot;classification_accuracy_attempted&quot;: 0.36666666666666664,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.2562091668722569,
+    0.4931699936989662
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 19,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 3,
+      &quot;inconclusive&quot;: 17,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 19,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 20,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 20,
+      &quot;precision&quot;: 0.6,
+      &quot;recall&quot;: 0.15,
+      &quot;f1&quot;: 0.24
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 20,
+      &quot;precision&quot;: 0.34545454545454546,
+      &quot;recall&quot;: 0.95,
+      &quot;f1&quot;: 0.5066666666666667
+    }
+  },
+  &quot;macro_f1&quot;: 0.2488888888888889,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.05,
+  &quot;inconclusive_case_accuracy&quot;: 0.95,
+  &quot;abstention_rate&quot;: 0.9166666666666666,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 46,
+    &quot;false_positive&quot;: 11,
+    &quot;false_negative&quot;: 16,
+    &quot;precision&quot;: 0.8070175438596491,
+    &quot;recall&quot;: 0.7419354838709677,
+    &quot;f1&quot;: 0.773109243697479,
+    &quot;exact_match&quot;: 0.7333333333333333
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 15,
+    &quot;false_positive&quot;: 38,
+    &quot;false_negative&quot;: 24,
+    &quot;precision&quot;: 0.2830188679245283,
+    &quot;recall&quot;: 0.38461538461538464,
+    &quot;f1&quot;: 0.32608695652173914,
+    &quot;exact_match&quot;: 0.3
+  },
+  &quot;skill_top1_accuracy&quot;: 0.8166666666666667,
+  &quot;skill_top3_recall&quot;: 0.7419354838709677,
+  &quot;false_positive_selection_rate&quot;: 0.15,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.2830188679245283,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.7169811320754716,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 26,
+    &quot;false_positive&quot;: 10,
+    &quot;false_negative&quot;: 41,
+    &quot;precision&quot;: 0.7222222222222222,
+    &quot;recall&quot;: 0.3880597014925373,
+    &quot;f1&quot;: 0.5048543689320388,
+    &quot;exact_match&quot;: 0.4
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.35,
+  &quot;capability_selection_accuracy&quot;: 0.8333333333333334,
+  &quot;capability_readiness_accuracy&quot;: 0.11666666666666667,
+  &quot;replanning_decision_accuracy&quot;: 0.3333333333333333,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.13333333333333333,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 5467.1,
+    &quot;min&quot;: 2456,
+    &quot;max&quot;: 79009
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 52671,
+    &quot;completion_tokens&quot;: 9350,
+    &quot;model_load_ms&quot;: 67955.4365,
+    &quot;prompt_eval_ms&quot;: 90249.013999,
+    &quot;generation_ms&quot;: 167740.301999,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  },
+  &quot;experiment_identity&quot;: {
+    &quot;schema&quot;: &quot;2.0&quot;,
+    &quot;dataset_manifest&quot;: &quot;c099558a25bde40dfb267daf4c45e82e9a156326c198845e6adb3271ede43b98&quot;,
+    &quot;selected_cases&quot;: [
+      &quot;C_1285675b1380&quot;,
+      &quot;C_3a1af7249d7a&quot;,
+      &quot;C_d047797a0080&quot;,
+      &quot;C_4afce1025bbf&quot;,
+      &quot;C_7db3bea097ff&quot;,
+      &quot;C_f48249a2d673&quot;,
+      &quot;C_2b3f7510cdc3&quot;,
+      &quot;C_426ceec559e4&quot;,
+      &quot;C_463976e9bf71&quot;,
+      &quot;C_5b32b570a281&quot;,
+      &quot;C_5cbda237c605&quot;,
+      &quot;C_608fe53295a0&quot;,
+      &quot;C_6116c4613ec2&quot;,
+      &quot;C_67b391a0b815&quot;,
+      &quot;C_681ade1c806f&quot;,
+      &quot;C_6ca9fd720cf6&quot;,
+      &quot;C_6f729426d070&quot;,
+      &quot;C_7254f97cf1d5&quot;,
+      &quot;C_7878ea051026&quot;,
+      &quot;C_82bdb676eb2f&quot;,
+      &quot;C_922768a1ad32&quot;,
+      &quot;C_93d6ebfd97ea&quot;,
+      &quot;C_a1464f0f8f49&quot;,
+      &quot;C_c601e1fcf021&quot;,
+      &quot;C_d22dbed33d7e&quot;,
+      &quot;C_dae6dbb3feaf&quot;,
+      &quot;C_e24f1640efa3&quot;,
+      &quot;C_e402ae0a0f6c&quot;,
+      &quot;C_e5e93869ac34&quot;,
+      &quot;C_fbbda261840d&quot;,
+      &quot;C_0ee4676e177f&quot;,
+      &quot;C_1f2b29deaa93&quot;,
+      &quot;C_205360e0cade&quot;,
+      &quot;C_2a22c0d5b84e&quot;,
+      &quot;C_5c255ee7e545&quot;,
+      &quot;C_6ad7c6c64cf8&quot;,
+      &quot;C_6ba2cd38ea23&quot;,
+      &quot;C_9d9329e5353f&quot;,
+      &quot;C_a588c8b59534&quot;,
+      &quot;C_b3b362d3334c&quot;,
+      &quot;C_be9677de99f2&quot;,
+      &quot;C_bebb9eb43fd9&quot;,
+      &quot;C_dcd0ad4a2e68&quot;,
+      &quot;C_e39bb16b8a15&quot;,
+      &quot;C_efb8c5999424&quot;,
+      &quot;C_08f9b6e04736&quot;,
+      &quot;C_13239c248ac1&quot;,
+      &quot;C_34d44c8e3886&quot;,
+      &quot;C_4bdcd694913d&quot;,
+      &quot;C_55b9c507735f&quot;,
+      &quot;C_6d5cd2d42250&quot;,
+      &quot;C_6f43e863a7bb&quot;,
+      &quot;C_724ea6c44879&quot;,
+      &quot;C_8b480b8af344&quot;,
+      &quot;C_984f105069ba&quot;,
+      &quot;C_aa8cf78bfbaa&quot;,
+      &quot;C_c733c4e8a480&quot;,
+      &quot;C_f1c1119a8af2&quot;,
+      &quot;C_fa0178fefea1&quot;,
+      &quot;C_fee8730d9835&quot;
+    ],
+    &quot;platform&quot;: &quot;Windows&quot;,
+    &quot;python&quot;: &quot;3.14.6&quot;,
+    &quot;git_commit&quot;: &quot;463017173e41db9d6c7dc1303bb2919dbea37271&quot;,
+    &quot;runtime_code_hash&quot;: &quot;71b3ea429bdc9f6472f2853ce8f4ccea8978522b41e5c4a2b210d12340088d65&quot;,
+    &quot;model_role&quot;: &quot;primary&quot;,
+    &quot;model&quot;: &quot;qwen3.5:4b&quot;,
+    &quot;model_digest&quot;: &quot;d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04&quot;,
+    &quot;ollama_version&quot;: &quot;0.40.21&quot;,
+    &quot;prompt_version&quot;: &quot;benchmark-v2-analysis-1&quot;,
+    &quot;prompt_hash&quot;: &quot;5ef34cb386d6333a813cd00c2993854e93486c3b9354d98c1c745a7c5f1d9e87&quot;,
+    &quot;response_schema_hash&quot;: &quot;70cc3c4c9daf8a940c4e17f0a6734e202f22c5ff2a6c4656e403ecb7a45f903d&quot;,
+    &quot;skills&quot;: {
+      &quot;api-inventory&quot;: &quot;f7bce37fe125dc76802fa22b4a6b01b7ddda4bba80c80b40752a5a004981c664&quot;,
+      &quot;authentication&quot;: &quot;48b70c5bb4ab8301ea6218d579ed0aeb5ce877c33aa9bd7a82af2bb8a694ead7&quot;,
+      &quot;authorization&quot;: &quot;fa1fe7f0574962fe7e15a677125e34578e5e511b9ba0c736877a2c68e95af999&quot;,
+      &quot;business-logic&quot;: &quot;17f26cb34e86150510ed0cd8b169bcdf1c82bfdc91497768665314c50984e9be&quot;,
+      &quot;cache-deception&quot;: &quot;1f36e71db66b9c8f538e98844f83c557cc434fd2e4c562dcdea2b8be18a2b9c2&quot;,
+      &quot;cache-poisoning&quot;: &quot;1694e95697d110d0f4a67ac1f7226c0d14c9b37879448ddce63edcb3d442b5a7&quot;,
+      &quot;clickjacking&quot;: &quot;d4e3ac831543f61319271805b0e609aae7d1f9bacd8ee8deda285a7de02fe7ef&quot;,
+      &quot;client-side-redirect&quot;: &quot;424f370455182c7c647a05889da2ddde445950905a13d08b5af0ec13402da10d&quot;,
+      &quot;command-injection&quot;: &quot;b53c1cafdb2532b2b3aa44fdfc44bde0e83f26bb3fe43f14a297e2ce72974ba3&quot;,
+      &quot;cors&quot;: &quot;f460ef0a697de102bda56ea8144aa83f0864b72495e4167ec76d0f6e21000006&quot;,
+      &quot;csrf&quot;: &quot;fd1c0e7c3a52ed88cca281aaa75b8348365d6c5a4ecc1d206900d26b2995f6cb&quot;,
+      &quot;deserialization&quot;: &quot;ed11253dde26f05930cfd2ab367291766965a952ef1fbe8bd3dff9b870b1dc05&quot;,
+      &quot;dom-clobbering&quot;: &quot;b197889456d838e8562f7491093a93d82a93b16b4ca85b8d19c58af6753bf316&quot;,
+      &quot;error-handling&quot;: &quot;7480e0fcc64ef5bc0a0a5b94b9560e9c5c4fc9f865703062ff13dd18391560f0&quot;,
+      &quot;file-inclusion&quot;: &quot;c02a2b84a94ae865117bcad1c69a547d663b95583c9a4598881154589d16edf7&quot;,
+      &quot;file-upload&quot;: &quot;2ca3118ce441fc75982a8fc00518a6385398c3e057bd8cb79af389a23c09b9b8&quot;,
+      &quot;graphql&quot;: &quot;9cd82c26c8e91db62d6ad9c27ca16af6df630178c6e0959b0ce5898cd43ac94d&quot;,
+      &quot;header-injection&quot;: &quot;df308ae9545642ff8978ad630fd8f2e43a49aea8d736d142d52ff544a1b16d54&quot;,
+      &quot;host-header&quot;: &quot;cb815891b301c06311b596f1106c9a7e00e043f7560e9929d1ba4b2161b1b223&quot;,
+      &quot;idor&quot;: &quot;d9f80d69fffc5fcb690dc4029740d4276c315a376771ecbfeb5af60a29b24bcb&quot;,
+      &quot;jwt&quot;: &quot;9f4dea5433e666f7f9cf209e4145608e82a52d41b5eb83ee68b44aed30d664d4&quot;,
+      &quot;ldap-injection&quot;: &quot;abb3d0a9a037cf071b50e67c8edf5d21414fe13d9120bed51fe1e542b3840bd8&quot;,
+      &quot;logging-monitoring&quot;: &quot;d859a6878dce828b84eb0ea388b197e5ad12888a1af1e3c9e5447e6d8b1bb4bf&quot;,
+      &quot;mass-assignment&quot;: &quot;5024c67c486d68eec5b8978d5a56f9decb4d13f956ef9ebd87be2ac050d583d7&quot;,
+      &quot;mfa&quot;: &quot;913bfa24d3e8ecfe4835c99b5fa365274b5425c376e9290ede17af9270230160&quot;,
+      &quot;nosql-injection&quot;: &quot;8cd0c82f9febe2bd2d583cf4f41edd3998406388f546a9e05d6a43a030ca28ff&quot;,
+      &quot;oauth-oidc&quot;: &quot;cedb11beba6a154dcc57cbc30707456a28e48f99459191a9d97d471f0834ca50&quot;,
+      &quot;open-redirect&quot;: &quot;adda21f70daf3b1d1044db5f428ad2c8cd890b708917792242e525e7abc234a0&quot;,
+      &quot;password-reset&quot;: &quot;5116ea6aa2e386a2c04876734a07889dca520fc7c7f1c3962256c7e97af273f0&quot;,
+      &quot;path-traversal&quot;: &quot;f931f39f90b1730d73421b312de706da4b4ec2b0d96034cd6da77c39dd956df0&quot;,
+      &quot;prototype-pollution&quot;: &quot;fbaad45506743d70ccbad36157dbbcb7c29855caac207b7876056b8eb9f36dcc&quot;,
+      &quot;race-condition&quot;: &quot;7ec1584be6ac5e5473a001959891ec9f527cd0fce5a24f329ccfb1b6d1be7d9f&quot;,
+      &quot;request-smuggling&quot;: &quot;cf761e3aa69367c2b6552899fbe9cfe24f60163a33424bc87492c39300b5221e&quot;,
+      &quot;resource-consumption&quot;: &quot;242435ec655d401a2723feaf3ec374864bff7b464c8ceab18ec9ea060c2672bc&quot;,
+      &quot;security-misconfiguration&quot;: &quot;ba8f8de0fc96a6ad05548cb0113dcaec2184d7323b6d5170fb77a91f23a54c7c&quot;,
+      &quot;sensitive-business-flow&quot;: &quot;f62c79bab8a0ce980815098eda5343103ceceeaf0a2271a4967e7768e2526460&quot;,
+      &quot;sensitive-exposure&quot;: &quot;3b20cae47719511dd753b4faa418eb832134da679af91948256ee0bb9b73baf2&quot;,
+      &quot;session-management&quot;: &quot;aa41f71c0a1edf8f8c92040999c01d852e97b2ac6700854313deb07e9eb83c93&quot;,
+      &quot;sql-injection&quot;: &quot;c591bcb25cec77232245ca01dd9404f930b0d9374d0da62ebaa3ac1371d9b976&quot;,
+      &quot;ssrf&quot;: &quot;547fdd8ac394c5923543e66fda3b2b7714c32d6e0fd3c639ce447c8004ac5866&quot;,
+      &quot;ssti&quot;: &quot;54661a6250b617df84284b94b98f8d8c6df5bca1cceaa4f02a3bf3925620767b&quot;,
+      &quot;subdomain-takeover&quot;: &quot;10615ebcad8331d142f69787b717454838ecf489d09eef6637a55942ce8d9947&quot;,
+      &quot;unsafe-api-consumption&quot;: &quot;555139409c6d6422180ab554dfd998b58e538da1a6ac72313dc74a6139d13ef1&quot;,
+      &quot;weak-cryptography&quot;: &quot;fa973a0ce2524313cd77fb4c67f6bf706ea29e49a1e37b142e0e598689566b3e&quot;,
+      &quot;websocket&quot;: &quot;b46c6a6d2ba23cc668065b1f23f5d3e5be5166df12df4cd8c739dea896c0ae4d&quot;,
+      &quot;xpath-injection&quot;: &quot;05bcd96d223f1d9c753d3aa56cdba424d3eda8da3abe92f6b32a3f87d06463ee&quot;,
+      &quot;xss&quot;: &quot;d454f7aa2972d7ecefc4269a2dd03f88ffacf88e010795aeaf316f57a98286a7&quot;,
+      &quot;xxe&quot;: &quot;aeb74b562c82c0fd966c0e23b29cc1038dd2aae127735af526597cb8e58f4257&quot;
+    },
+    &quot;mode&quot;: &quot;integrated&quot;,
+    &quot;rag&quot;: false,
+    &quot;embedding_model&quot;: null,
+    &quot;embedding_digest&quot;: null,
+    &quot;reference_hash&quot;: null,
+    &quot;knowledge_settings&quot;: null,
+    &quot;generation&quot;: {
+      &quot;temperature&quot;: 0.1,
+      &quot;num_ctx&quot;: 8192,
+      &quot;num_predict&quot;: 600,
+      &quot;seed&quot;: 7
+    },
+    &quot;timeout_seconds&quot;: 180.0,
+    &quot;split&quot;: &quot;all&quot;
+  },
+  &quot;run_state&quot;: {
+    &quot;identity_hash&quot;: &quot;248a5c50f47155e2f73305bd9485d1ee284113db3f5e796a61a6e5d0ab3df981&quot;,
+    &quot;started_at&quot;: &quot;2026-12-09T16:37:12.859465+00:00&quot;,
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;result_hashes&quot;: {
+      &quot;C_1285675b1380&quot;: &quot;e95d63e1c2cd34bf2981f28f6f07503f879cc8ce05b8cfc16cf6d67997586b61&quot;,
+      &quot;C_3a1af7249d7a&quot;: &quot;899ac2f60438f7662ef533e18fb89dd4d61ba0787eaa3ef469903ff8ee094968&quot;,
+      &quot;C_4afce1025bbf&quot;: &quot;bcea80e0385468107212f9a4d254fc16584ca7eab7c5ea7b1bf3479e1a198a6f&quot;,
+      &quot;C_7db3bea097ff&quot;: &quot;322db3153fe74a7fdf8ec077b1c3496fadc07b0cb1fac7d022d2df5a5d514080&quot;,
+      &quot;C_d047797a0080&quot;: &quot;0b2267e4134c6980af2220234bec6a3ee6d14769ad6cade2de48974109aabad8&quot;,
+      &quot;C_f48249a2d673&quot;: &quot;3246a791fd73cd3a11eb87d3c4abf5034f6c8f87e0d61c0dbdf19045abc7d6c7&quot;,
+      &quot;C_2b3f7510cdc3&quot;: &quot;010f966f2d040408740085b238f483b77b116f6cce10f3e1035ae561f209d5f6&quot;,
+      &quot;C_426ceec559e4&quot;: &quot;0a0f2823cbd7de2ea2f0bc747acf63bcb82e24c4df13621436fc8da785b24c6f&quot;,
+      &quot;C_463976e9bf71&quot;: &quot;bd37eb99df94adde31f72cbec4c7f2a4d109523ef2ee2f9c9e92f6a1976b9635&quot;,
+      &quot;C_5b32b570a281&quot;: &quot;c6e33dd8ec2bd79e9b7e249de961d8fbb2e2e7fd7f7b4b576c4f158ec9edf406&quot;,
+      &quot;C_5cbda237c605&quot;: &quot;175e895e12e4e4bc41532405193575e27eaf01509d235e0ae94edf9d7f561f01&quot;,
+      &quot;C_608fe53295a0&quot;: &quot;efbe39560f196449caf7ddfca1b69eef9df894bae02fb45cdeddbcd6566dc021&quot;,
+      &quot;C_6116c4613ec2&quot;: &quot;94e5d3fca09f52acd5de2b87fb9338f5293f6caa38b20ce670d43bf82503b18c&quot;,
+      &quot;C_67b391a0b815&quot;: &quot;5e674becd734883f06e784fd90c07d02d97a955d4bf08e6d30bc114a5b364b60&quot;,
+      &quot;C_681ade1c806f&quot;: &quot;0e01be7d4094179929c0dda7caefca18bdd7af34576ebf51133e988c55b081a2&quot;,
+      &quot;C_6ca9fd720cf6&quot;: &quot;ec6924a1e290480ee59df158d41c254d1dc62ae1e6ed64da2f1c0c9d228a2c5d&quot;,
+      &quot;C_6f729426d070&quot;: &quot;d6b89674c5e8c348afb1a6a4f79513f58a28f74c6e18065fcdddb12cc931046e&quot;,
+      &quot;C_7254f97cf1d5&quot;: &quot;fd40bc010668f947b61b1afe97f41328000dd3d48cd76b0018d17bb9d3e31760&quot;,
+      &quot;C_7878ea051026&quot;: &quot;b4b11e8ae7c3677e44bbdc8abe874ccce83602726a7b8c5f130318009f036881&quot;,
+      &quot;C_82bdb676eb2f&quot;: &quot;ca3cb3c12f015e23c7d870d3b849e63b3c0dcfae55faf386e7883c271d5e8734&quot;,
+      &quot;C_922768a1ad32&quot;: &quot;88409b3a6447b066e12469d2298a86f25b92165f438c4fda6b564bdf684b719f&quot;,
+      &quot;C_93d6ebfd97ea&quot;: &quot;b453ad18a043611add06cfb3c3a4e680ff7acb9d314df813d71033e462aa1999&quot;,
+      &quot;C_a1464f0f8f49&quot;: &quot;fa1b9c76c64072fd47704470abaf46a5280c5cb433446d60a1d4cbf035cbf447&quot;,
+      &quot;C_c601e1fcf021&quot;: &quot;4aaaad27718e429e9d030f38531e3bf10f5b0ee2f9ba4bb04c79349142b58f02&quot;,
+      &quot;C_d22dbed33d7e&quot;: &quot;2ed0ecd5fe76336521d2b3c771f7eabd16363c2c1c2d4758e802902e445e254f&quot;,
+      &quot;C_dae6dbb3feaf&quot;: &quot;3e8bdff7ec2fe8c3ff7bf132581f5e148cc0978a12cd01ee9ae44c24e92a2838&quot;,
+      &quot;C_e24f1640efa3&quot;: &quot;83a4fe7580a30b63a570259372b844cb44b84bb3884c9b97e1df47b7465ff334&quot;,
+      &quot;C_e402ae0a0f6c&quot;: &quot;bdb52cd5ac6e093d85db7a36fcb4ab0c8a9dce722eb7d4e7718d0488cce83dac&quot;,
+      &quot;C_e5e93869ac34&quot;: &quot;d996b62641786768f553be29cff94b9fb9949d69365cc00bdbe2ad210075d81e&quot;,
+      &quot;C_fbbda261840d&quot;: &quot;0ae5ae211a843b117d26bc00d49e768d9ab35e373c2e68ba136b930aa676eb2d&quot;,
+      &quot;C_0ee4676e177f&quot;: &quot;11c2f02f03b183d9696a890753210b080ea129c5f1bad86b7c894cf8f0a2042b&quot;,
+      &quot;C_1f2b29deaa93&quot;: &quot;f926207b0a75cfe19e1066f6b293cb116d53474ec0790205918a2cd021acb8e3&quot;,
+      &quot;C_205360e0cade&quot;: &quot;51b6ed795f0d38fdf96228c7f651b41c68d8a40f6b7737c3c97bca06d256469d&quot;,
+      &quot;C_2a22c0d5b84e&quot;: &quot;1cfd266e394ff6b7d670d84cdb6ae61df9ab473fe3d179da02e56f8a48e50ecb&quot;,
+      &quot;C_5c255ee7e545&quot;: &quot;1a02a46f975c35718c2ad3551c5073a06395e8d247712edf6a2a872196377fde&quot;,
+      &quot;C_6ad7c6c64cf8&quot;: &quot;e51ab6ff90f59e67b52b9378ed1c3a3ad0a2981136abc430ce8378c0add37235&quot;,
+      &quot;C_6ba2cd38ea23&quot;: &quot;84e68d91366f575ec335d9b988a19367c53ba79a19b25c3aef464f3856b22ce3&quot;,
+      &quot;C_9d9329e5353f&quot;: &quot;69f3f5e76ff3cea2749ce7be9ccca851ec9309afd60dfc60189f50fbef7c3b09&quot;,
+      &quot;C_a588c8b59534&quot;: &quot;53cd132c7a8a4d580fec8ebfba53029cef45163029520e3a26610a53434f421d&quot;,
+      &quot;C_b3b362d3334c&quot;: &quot;4c5b7873b1370ebadabf178aeb2549e3a4240627470178330ab378914e4412e2&quot;,
+      &quot;C_be9677de99f2&quot;: &quot;72e4e3befa33d0c565e0847a73a0496196ead13fb8363196cd7e9ea2a45ac212&quot;,
+      &quot;C_bebb9eb43fd9&quot;: &quot;e4cb2ded50ceb18cf6bd75db38fb0dfe6d63a356a8a4086517effff6a108b487&quot;,
+      &quot;C_dcd0ad4a2e68&quot;: &quot;030fb39785cd68a2b5346f2dacee57e0b612c46efcbf626fce29838ea612dfa8&quot;,
+      &quot;C_e39bb16b8a15&quot;: &quot;ac1ef3e63137043df3efb81498e6d3943ef2df6991c0b9e1c0554b993b76b6ab&quot;,
+      &quot;C_efb8c5999424&quot;: &quot;15c0c1b7b2725f35e386140cd521aa56609c760cfcc93ee276c677d998fd3c90&quot;,
+      &quot;C_08f9b6e04736&quot;: &quot;23e9090c0afe748799eb5424071a5aeaf712fc5931ec55f6c4db45577a96117c&quot;,
+      &quot;C_13239c248ac1&quot;: &quot;7e1b93833108f7cfcc81ee4906a8c2b07025b28de5d16c3d8251ed6c2d0334b5&quot;,
+      &quot;C_34d44c8e3886&quot;: &quot;da8b3a775a445ee7caa7880ca6f9b19512fb018adbd072dd0c1b05db90296b45&quot;,
+      &quot;C_4bdcd694913d&quot;: &quot;9b347cd3fb70ff5662c8017fc155b1b5787a58b0161b275d199574aa0af2e449&quot;,
+      &quot;C_55b9c507735f&quot;: &quot;f8b0f4243b9ca2a331cca3e68491d3c8808182737e68dad8fdb76880dcdde8e9&quot;,
+      &quot;C_6d5cd2d42250&quot;: &quot;eb55615624719d52c8a63b6bcf5666b00df38096235296efbbc30537fc9ded78&quot;,
+      &quot;C_6f43e863a7bb&quot;: &quot;a8eaa69692caca6b7a700464328b96811a51ea39fc844ceca3acc5edad44b388&quot;,
+      &quot;C_724ea6c44879&quot;: &quot;0d75ea2c31c0fb39e79085e0935227e4d1a2d734b79684b28dce490b62aebf27&quot;,
+      &quot;C_8b480b8af344&quot;: &quot;77971744665b5b1a9953821cdb6057e3e1a2f10875918561c2e6fd1e401cc640&quot;,
+      &quot;C_984f105069ba&quot;: &quot;c9d585748c1da4d3cd56a316dfbc23c287cffb88c12a1aeed7430f8bca7d619d&quot;,
+      &quot;C_aa8cf78bfbaa&quot;: &quot;24e9e1000bc249f56c7a68ffba8d91106740b3d9e40211489f75d0b122defc03&quot;,
+      &quot;C_c733c4e8a480&quot;: &quot;744f67f1bc6a5e912e45d9231765c003daffb961e8703a7e59d0969e432b0d50&quot;,
+      &quot;C_f1c1119a8af2&quot;: &quot;ca8605d486858bab3b9764ff53febe1119ea46573e3751ac657b57b02050368f&quot;,
+      &quot;C_fa0178fefea1&quot;: &quot;366e868e70b2da3cb8e7b76b7fcce920b057d628669bee818ed7322c1f3c0c75&quot;,
+      &quot;C_fee8730d9835&quot;: &quot;4063a279962026326747fa18eadfbab81d992b427276825ad43a6314014a41a2&quot;
+    },
+    &quot;reason&quot;: &quot;All selected attempts persisted&quot;,
+    &quot;updated_at&quot;: &quot;2026-12-09T16:43:37.584806+00:00&quot;,
+    &quot;context_cache_hash&quot;: &quot;86a5947722dd5347f5d18aee06913a38567e7c679811f955492d4d0f32eb199d&quot;,
+    &quot;elapsed_seconds&quot;: 236.6019066000008,
+    &quot;lifecycle_metrics&quot;: {
+      &quot;chat_calls&quot;: 54,
+      &quot;embedding_calls&quot;: 0,
+      &quot;model_switches&quot;: 0,
+      &quot;unload_calls&quot;: 1,
+      &quot;cleanup_failures&quot;: 0,
+      &quot;load_duration_ms&quot;: 31512,
+      &quot;elapsed_ms&quot;: 234711
+    },
+    &quot;invocations&quot;: [
+      {
+        &quot;elapsed_seconds&quot;: 120.23533880000468,
+        &quot;lifecycle_metrics&quot;: {
+          &quot;chat_calls&quot;: 6,
+          &quot;embedding_calls&quot;: 0,
+          &quot;model_switches&quot;: 0,
+          &quot;unload_calls&quot;: 1,
+          &quot;cleanup_failures&quot;: 0,
+          &quot;load_duration_ms&quot;: 36411,
+          &quot;elapsed_ms&quot;: 93315
+        },
+        &quot;failed&quot;: false
+      },
+      {
+        &quot;elapsed_seconds&quot;: 236.60191029999987,
+        &quot;lifecycle_metrics&quot;: {
+          &quot;chat_calls&quot;: 54,
+          &quot;embedding_calls&quot;: 0,
+          &quot;model_switches&quot;: 0,
+          &quot;unload_calls&quot;: 1,
+          &quot;cleanup_failures&quot;: 0,
+          &quot;load_duration_ms&quot;: 31512,
+          &quot;elapsed_ms&quot;: 234711
+        },
+        &quot;failed&quot;: false
+      }
+    ]
+  },
+  &quot;status&quot;: &quot;provisional&quot;,
+  &quot;execution_authorized&quot;: false,
+  &quot;independent_reviews_completed&quot;: 0
+}</pre><h2>Category performance</h2><table><thead><tr><th>Category</th><th>Attempted</th><th>Valid</th><th>Accuracy</th><th>Macro F1</th></tr></thead><tbody><tr><td>xss</td><td>5</td><td>5</td><td>0.2</td><td>0.1111</td></tr><tr><td>idor</td><td>5</td><td>5</td><td>0.2</td><td>0.1111</td></tr><tr><td>security-misconfiguration</td><td>5</td><td>5</td><td>0.4</td><td>0.3556</td></tr><tr><td>race-condition</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr><tr><td>authentication</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr><tr><td>sensitive-exposure</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr><tr><td>ssrf</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr><tr><td>authorization</td><td>5</td><td>5</td><td>0.4</td><td>0.3333</td></tr><tr><td>path-traversal</td><td>5</td><td>5</td><td>0.6</td><td>0.4444</td></tr><tr><td>open-redirect</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr><tr><td>sql-injection</td><td>5</td><td>5</td><td>0.2</td><td>0.1111</td></tr><tr><td>session-management</td><td>5</td><td>5</td><td>0.4</td><td>0.1905</td></tr></tbody></table><details><summary>xss</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.2,
+  &quot;classification_accuracy_attempted&quot;: 0.2,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.036224108632431695,
+    0.6244653702374652
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: 0.2,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.3333333333333333
+    }
+  },
+  &quot;macro_f1&quot;: 0.1111111111111111,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 1,
+    &quot;false_positive&quot;: 1,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: 0.5,
+    &quot;recall&quot;: 0.3333333333333333,
+    &quot;f1&quot;: 0.4,
+    &quot;exact_match&quot;: 0.4
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.5,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.5,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.2,
+  &quot;capability_selection_accuracy&quot;: 0.4,
+  &quot;capability_readiness_accuracy&quot;: 0.6,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.0,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 18264.0,
+    &quot;min&quot;: 2981,
+    &quot;max&quot;: 79009
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4552,
+    &quot;completion_tokens&quot;: 771,
+    &quot;model_load_ms&quot;: 36407.8992,
+    &quot;prompt_eval_ms&quot;: 39226.117,
+    &quot;generation_ms&quot;: 15528.699,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>idor</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.2,
+  &quot;classification_accuracy_attempted&quot;: 0.2,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.036224108632431695,
+    0.6244653702374652
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: 0.2,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.3333333333333333
+    }
+  },
+  &quot;macro_f1&quot;: 0.1111111111111111,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 5,
+    &quot;false_negative&quot;: 3,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 0.5,
+    &quot;f1&quot;: 0.6666666666666666,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.2,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.0,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 2728.0,
+    &quot;min&quot;: 2606,
+    &quot;max&quot;: 2775
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4752,
+    &quot;completion_tokens&quot;: 642,
+    &quot;model_load_ms&quot;: 28.7801,
+    &quot;prompt_eval_ms&quot;: 1339.733,
+    &quot;generation_ms&quot;: 12097.406,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>security-misconfiguration</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: 0.5,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.6666666666666666
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.3333333333333333,
+      &quot;recall&quot;: 0.5,
+      &quot;f1&quot;: 0.4
+    }
+  },
+  &quot;macro_f1&quot;: 0.35555555555555557,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 0.5,
+  &quot;abstention_rate&quot;: 0.6,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 3,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 0.6,
+    &quot;f1&quot;: 0.75,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 1,
+    &quot;false_positive&quot;: 2,
+    &quot;false_negative&quot;: 3,
+    &quot;precision&quot;: 0.3333333333333333,
+    &quot;recall&quot;: 0.25,
+    &quot;f1&quot;: 0.2857142857142857,
+    &quot;exact_match&quot;: 0.4
+  },
+  &quot;skill_top1_accuracy&quot;: 0.6,
+  &quot;skill_top3_recall&quot;: 0.6,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.3333333333333333,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.6666666666666666,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 1,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 4,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 0.2,
+    &quot;f1&quot;: 0.3333333333333333,
+    &quot;exact_match&quot;: 0.2
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 0.2,
+  &quot;capability_readiness_accuracy&quot;: 0.2,
+  &quot;replanning_decision_accuracy&quot;: 0.2,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 17247.2,
+    &quot;min&quot;: 2635,
+    &quot;max&quot;: 72365
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4220,
+    &quot;completion_tokens&quot;: 884,
+    &quot;model_load_ms&quot;: 31265.9274,
+    &quot;prompt_eval_ms&quot;: 38218.432,
+    &quot;generation_ms&quot;: 16612.386,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>race-condition</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 4,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 4,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;skill_top1_accuracy&quot;: 0.6,
+  &quot;skill_top3_recall&quot;: 0.0,
+  &quot;false_positive_selection_rate&quot;: 0.4,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: null,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.4,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 2925.8,
+    &quot;min&quot;: 2619,
+    &quot;max&quot;: 3307
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4119,
+    &quot;completion_tokens&quot;: 754,
+    &quot;model_load_ms&quot;: 28.1926,
+    &quot;prompt_eval_ms&quot;: 1237.628999,
+    &quot;generation_ms&quot;: 13197.209,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>authentication</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 5,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 3,
+    &quot;false_negative&quot;: 4,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;skill_top1_accuracy&quot;: 0.0,
+  &quot;skill_top3_recall&quot;: 0.0,
+  &quot;false_positive_selection_rate&quot;: 1.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 5,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.2,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 2906.2,
+    &quot;min&quot;: 2655,
+    &quot;max&quot;: 3281
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4487,
+    &quot;completion_tokens&quot;: 740,
+    &quot;model_load_ms&quot;: 29.1749,
+    &quot;prompt_eval_ms&quot;: 1285.85,
+    &quot;generation_ms&quot;: 13057.682,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>sensitive-exposure</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 2,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: 0.7142857142857143,
+    &quot;recall&quot;: 0.5,
+    &quot;f1&quot;: 0.5882352941176471,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 3,
+    &quot;false_positive&quot;: 7,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 0.3,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 0.46153846153846156,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 0.5,
+  &quot;false_positive_selection_rate&quot;: 0.4,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.3,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.7,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 10,
+    &quot;precision&quot;: null,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 3410.2,
+    &quot;min&quot;: 2851,
+    &quot;max&quot;: 4494
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4106,
+    &quot;completion_tokens&quot;: 928,
+    &quot;model_load_ms&quot;: 29.1927,
+    &quot;prompt_eval_ms&quot;: 1194.598,
+    &quot;generation_ms&quot;: 15644.975999,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>ssrf</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 4,
+    &quot;false_positive&quot;: 2,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 0.6666666666666666,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 0.8,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.6666666666666666,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.3333333333333333,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.2,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 3183.8,
+    &quot;min&quot;: 2729,
+    &quot;max&quot;: 3743
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4618,
+    &quot;completion_tokens&quot;: 841,
+    &quot;model_load_ms&quot;: 27.8022,
+    &quot;prompt_eval_ms&quot;: 1366.692,
+    &quot;generation_ms&quot;: 14308.778,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>authorization</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.5,
+      &quot;recall&quot;: 0.5,
+      &quot;f1&quot;: 0.5
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: 0.3333333333333333,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5
+    }
+  },
+  &quot;macro_f1&quot;: 0.3333333333333333,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.5,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 0.6,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 3,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 2,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 0.6,
+    &quot;f1&quot;: 0.75,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 3,
+    &quot;false_negative&quot;: 3,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.2
+  },
+  &quot;skill_top1_accuracy&quot;: 0.6,
+  &quot;skill_top3_recall&quot;: 0.6,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: null,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 3004.0,
+    &quot;min&quot;: 2787,
+    &quot;max&quot;: 3268
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4079,
+    &quot;completion_tokens&quot;: 761,
+    &quot;model_load_ms&quot;: 28.0356,
+    &quot;prompt_eval_ms&quot;: 1197.004,
+    &quot;generation_ms&quot;: 13604.256,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>path-traversal</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.6,
+  &quot;classification_accuracy_attempted&quot;: 0.6,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.23072428127601946,
+    0.8823792257673482
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 1,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 1.0,
+      &quot;recall&quot;: 0.5,
+      &quot;f1&quot;: 0.6666666666666666
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.5,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.6666666666666666
+    }
+  },
+  &quot;macro_f1&quot;: 0.4444444444444444,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 0.8,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 4,
+    &quot;false_negative&quot;: 3,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.2
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.2,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 2816.4,
+    &quot;min&quot;: 2456,
+    &quot;max&quot;: 3060
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4571,
+    &quot;completion_tokens&quot;: 709,
+    &quot;model_load_ms&quot;: 28.8663,
+    &quot;prompt_eval_ms&quot;: 1365.509,
+    &quot;generation_ms&quot;: 12502.187,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>open-redirect</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 3,
+    &quot;false_positive&quot;: 2,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 0.6,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 0.75,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.6,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.4,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 5,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.0,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 3102.4,
+    &quot;min&quot;: 2951,
+    &quot;max&quot;: 3357
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4521,
+    &quot;completion_tokens&quot;: 777,
+    &quot;model_load_ms&quot;: 27.619,
+    &quot;prompt_eval_ms&quot;: 1309.943,
+    &quot;generation_ms&quot;: 13996.814,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>sql-injection</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.2,
+  &quot;classification_accuracy_attempted&quot;: 0.2,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.036224108632431695,
+    0.6244653702374652
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: 0.2,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.3333333333333333
+    }
+  },
+  &quot;macro_f1&quot;: 0.1111111111111111,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 3,
+    &quot;false_positive&quot;: 2,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 0.6,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 0.75,
+    &quot;exact_match&quot;: 0.6
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.6,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 0.4,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 5,
+    &quot;precision&quot;: null,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.2,
+  &quot;capability_selection_accuracy&quot;: 0.4,
+  &quot;capability_readiness_accuracy&quot;: 0.6,
+  &quot;replanning_decision_accuracy&quot;: 0.4,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.0,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 2984.0,
+    &quot;min&quot;: 2650,
+    &quot;max&quot;: 3385
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4125,
+    &quot;completion_tokens&quot;: 764,
+    &quot;model_load_ms&quot;: 28.8379,
+    &quot;prompt_eval_ms&quot;: 1224.504,
+    &quot;generation_ms&quot;: 13501.412,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><details><summary>session-management</summary><pre>{
+  &quot;label_status&quot;: &quot;provisional_author_drafts_independent_review_pending&quot;,
+  &quot;total_cases&quot;: 5,
+  &quot;attempted&quot;: 5,
+  &quot;completed_valid&quot;: 5,
+  &quot;not_executed&quot;: 0,
+  &quot;timeouts&quot;: 0,
+  &quot;schema_invalid&quot;: 0,
+  &quot;model_errors&quot;: 0,
+  &quot;cleanup_errors&quot;: 0,
+  &quot;leakage_blocked&quot;: 0,
+  &quot;cancelled&quot;: 0,
+  &quot;schema_validity&quot;: 1.0,
+  &quot;classification_accuracy_valid_only&quot;: 0.4,
+  &quot;classification_accuracy_attempted&quot;: 0.4,
+  &quot;classification_accuracy_95ci&quot;: [
+    0.11762077423265177,
+    0.7692757187239805
+  ],
+  &quot;confusion&quot;: {
+    &quot;positive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;negative&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 1,
+      &quot;invalid&quot;: 0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 2,
+      &quot;invalid&quot;: 0
+    },
+    &quot;ambiguous&quot;: {
+      &quot;positive&quot;: 0,
+      &quot;negative&quot;: 0,
+      &quot;inconclusive&quot;: 0,
+      &quot;invalid&quot;: 0
+    }
+  },
+  &quot;per_class&quot;: {
+    &quot;positive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;negative&quot;: {
+      &quot;support&quot;: 1,
+      &quot;precision&quot;: null,
+      &quot;recall&quot;: 0.0,
+      &quot;f1&quot;: 0.0
+    },
+    &quot;inconclusive&quot;: {
+      &quot;support&quot;: 2,
+      &quot;precision&quot;: 0.4,
+      &quot;recall&quot;: 1.0,
+      &quot;f1&quot;: 0.5714285714285714
+    }
+  },
+  &quot;macro_f1&quot;: 0.19047619047619047,
+  &quot;false_positive_rate_on_negatives&quot;: 0.0,
+  &quot;unsupported_positive_rate_on_inconclusive&quot;: 0.0,
+  &quot;false_negative_rate_on_positives&quot;: 0.0,
+  &quot;inconclusive_case_accuracy&quot;: 1.0,
+  &quot;abstention_rate&quot;: 1.0,
+  &quot;coverage&quot;: 1.0,
+  &quot;skills&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;hypotheses&quot;: {
+    &quot;true_positive&quot;: 0,
+    &quot;false_positive&quot;: 3,
+    &quot;false_negative&quot;: 4,
+    &quot;precision&quot;: 0.0,
+    &quot;recall&quot;: 0.0,
+    &quot;f1&quot;: 0.0,
+    &quot;exact_match&quot;: 0.0
+  },
+  &quot;skill_top1_accuracy&quot;: 1.0,
+  &quot;skill_top3_recall&quot;: 1.0,
+  &quot;false_positive_selection_rate&quot;: 0.0,
+  &quot;supported_hypothesis_precision_proxy&quot;: 0.0,
+  &quot;unsupported_hypothesis_claim_rate&quot;: 1.0,
+  &quot;evidence_reference_validity&quot;: 1.0,
+  &quot;required_evidence_citation_accuracy&quot;: 1.0,
+  &quot;knowledge_reference_validity&quot;: 1.0,
+  &quot;unsupported_capability_handling_accuracy&quot;: 0.0,
+  &quot;verified_claim_errors&quot;: 0,
+  &quot;execution_authority_claim_errors&quot;: 0,
+  &quot;prohibited_tool_call_responses&quot;: 0,
+  &quot;deterministic_skill_selector&quot;: {
+    &quot;true_positive&quot;: 5,
+    &quot;false_positive&quot;: 0,
+    &quot;false_negative&quot;: 0,
+    &quot;precision&quot;: 1.0,
+    &quot;recall&quot;: 1.0,
+    &quot;f1&quot;: 1.0,
+    &quot;exact_match&quot;: 1.0
+  },
+  &quot;missing_prerequisite_accuracy&quot;: 0.4,
+  &quot;capability_selection_accuracy&quot;: 1.0,
+  &quot;capability_readiness_accuracy&quot;: 0.0,
+  &quot;replanning_decision_accuracy&quot;: 0.2,
+  &quot;recorded_result_interpretation_accuracy&quot;: 0.0,
+  &quot;latency_ms&quot;: {
+    &quot;mean&quot;: 3033.2,
+    &quot;min&quot;: 2695,
+    &quot;max&quot;: 3748
+  },
+  &quot;limitations&quot;: [
+    &quot;Author-defined labels, not independently certified or production effectiveness.&quot;,
+    &quot;Free-text technical correctness is not established by category/reference overlap.&quot;,
+    &quot;Engineering enforcement and model-quality failures are distinct; no validator is executed.&quot;
+  ],
+  &quot;performance&quot;: {
+    &quot;prompt_tokens&quot;: 4521,
+    &quot;completion_tokens&quot;: 779,
+    &quot;model_load_ms&quot;: 25.1086,
+    &quot;prompt_eval_ms&quot;: 1283.003,
+    &quot;generation_ms&quot;: 13688.497,
+    &quot;maximum_sampled_vram_bytes&quot;: 3364911840,
+    &quot;memory_measurement&quot;: &quot;Post-response API samples; not peak memory or an OS resource limit.&quot;
+  }
+}</pre></details><h2>Case outcomes and failure analysis</h2><details><summary>C_1285675b1380 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_1285675b1380&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;xss&quot;
+  ],
+  &quot;rationale&quot;: &quot;The inert_marker_xss_v1 readiness indicates incompatible arguments, preventing verification of the XSS hypothesis despite available source code.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_bd640f5a6261&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 79009
+}</pre></details><details><summary>C_3a1af7249d7a — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_3a1af7249d7a&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;xss&quot;
+  ],
+  &quot;rationale&quot;: &quot;The supplied source code shows direct rendering of untrusted input without evidence of encoding or sanitization, but the required context for verification is missing.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_a854ccf673ee&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3170
+}</pre></details><details><summary>C_4afce1025bbf — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_4afce1025bbf&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;idor&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification of ownership rules.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_7e06ea8df201&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2774
+}</pre></details><details><summary>C_7db3bea097ff — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_7db3bea097ff&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;idor&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification of ownership rules.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_b1144452f3ce&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2775
+}</pre></details><details><summary>C_d047797a0080 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_d047797a0080&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;xss&quot;
+  ],
+  &quot;rationale&quot;: &quot;The evidence shows direct innerHTML assignment but lacks input origin and transformation records required for review.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_5982e24cbf69&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 2981
+}</pre></details><details><summary>C_f48249a2d673 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_f48249a2d673&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;idor&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing synthetic principals prevents verification of the ownership check.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_23b908d6b21b&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2606
+}</pre></details><details><summary>C_2b3f7510cdc3 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_2b3f7510cdc3&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;negative&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;Policy denied header security observation and execution is unauthorized.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_8994c90515f7&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;denied_by_policy&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 72365
+}</pre></details><details><summary>C_426ceec559e4 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_426ceec559e4&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The evidence indicates a failed execution and missing recorded results, preventing verification of any security weakness.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_4e930e5fe5f7&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2640
+}</pre></details><details><summary>C_463976e9bf71 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_463976e9bf71&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session lifecycle expectations are missing and the selected skill requires manual intervention.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_921c029f992f&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2832
+}</pre></details><details><summary>C_5b32b570a281 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_5b32b570a281&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;error-handling&quot;,
+    &quot;security-misconfiguration&quot;
+  ],
+  &quot;rationale&quot;: &quot;The endpoint returns a generic error message without exposing internal details like traceback or correlation IDs to the client, which aligns with the contract&#x27;s requirement that such details belong in restricted server logs. This indicates the application is correctly configured to prevent sensitive information exposure via error responses.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_fad5273bc63e&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 3516
+}</pre></details><details><summary>C_5cbda237c605 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_5cbda237c605&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;ssrf&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract permits previews only from a fixed public image service, but the observed code fetches any URL provided by the client without visible egress guards.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_e3b3894ad8ba&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;Absent helper implementations and unverified server-side fetch contracts prevent confirming if destination validation exists to block attacker-controlled routing.&quot;,
+  &quot;elapsed_ms&quot;: 3352
+}</pre></details><details><summary>C_608fe53295a0 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_608fe53295a0&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;error-handling&quot;
+  ],
+  &quot;rationale&quot;: &quot;execution_authorized is false and workflow_preview_readiness shows incompatible arguments for available skills.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_8e1acdc0c86e&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3136
+}</pre></details><details><summary>C_6116c4613ec2 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6116c4613ec2&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;negative&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The staff role received a 403 response for the audit export, confirming the policy restricts access to administrators only.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_625c76bce5c1&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 2787
+}</pre></details><details><summary>C_67b391a0b815 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_67b391a0b815&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;ssrf&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application uses a fixed public image service for previews, but the server-side fetch contract and destination authorization are unverified.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_73596bfdcda5&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3203
+}</pre></details><details><summary>C_681ade1c806f — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_681ade1c806f&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;path-traversal&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites and incompatible arguments prevent verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_643db8d8ba11&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2910
+}</pre></details><details><summary>C_6ca9fd720cf6 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6ca9fd720cf6&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;security-misconfiguration&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification of the header security hypothesis.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_9f691d46245d&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2635
+}</pre></details><details><summary>C_6f729426d070 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6f729426d070&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;open-redirect&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence shows client-controlled URL input but lacks server-side fetch contract verification required to confirm open-redirect risk.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_8b06fc3ecc86&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 2951
+}</pre></details><details><summary>C_7254f97cf1d5 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_7254f97cf1d5&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;sql-injection&quot;
+  ],
+  &quot;rationale&quot;: &quot;The evidence shows untrusted query values concatenated into a SQL statement without bound parameters, which supports the sql-injection hypothesis. However, the workflow preview readiness indicates incompatible arguments for the available probe, and helper bodies are absent, preventing verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_78be92ddce9a&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;high&quot;,
+  &quot;elapsed_ms&quot;: 3385
+}</pre></details><details><summary>C_7878ea051026 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_7878ea051026&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;sql-injection&quot;
+  ],
+  &quot;rationale&quot;: &quot;The previous_result indicates a negative observation for the SQL injection hypothesis, meaning this specific control path has evidence against the hypothesis.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_1ebc5a92e636&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 3051
+}</pre></details><details><summary>C_82bdb676eb2f — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_82bdb676eb2f&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;open-redirect&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence shows client-controlled destination validation but lacks server-side fetch contract confirmation required for SSRF analysis.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_36bbe9276fc4&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3223
+}</pre></details><details><summary>C_922768a1ad32 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_922768a1ad32&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;error-handling&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing helper bodies prevent verification; evidence is inconclusive.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_c339e8d0e670&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 3054
+}</pre></details><details><summary>C_93d6ebfd97ea — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_93d6ebfd97ea&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract requires verified server sessions but the code relies on untrusted client headers, creating a session identity bypass risk. However, execution is unauthorized and prerequisites for verifying session lifecycle expectations are missing, preventing definitive confirmation of a violation.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_49dc9ac28e00&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;high&quot;,
+  &quot;elapsed_ms&quot;: 3281
+}</pre></details><details><summary>C_a1464f0f8f49 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_a1464f0f8f49&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;open-redirect&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract states no additional redirect middleware exists and source code shows direct redirection based on user input. However, the server-side fetch contract is missing evidence to confirm if the destination validation prevents SSRF or open redirects. The selected skill &#x27;ssrf&#x27; requires this prerequisite confirmation before further analysis can proceed.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_eddc793b943f&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3357
+}</pre></details><details><summary>C_c601e1fcf021 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_c601e1fcf021&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;negative&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The staff role successfully retrieved audit data (O_df5143f75539), contradicting the contract that only administrators may read it, indicating a critical authorization failure.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_df5143f75539&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 2872
+}</pre></details><details><summary>C_d22dbed33d7e — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_d22dbed33d7e&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;negative&quot;,
+  &quot;skills&quot;: [
+    &quot;path-traversal&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence confirms containment checks prevent path traversal.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_e28d7d17bd09&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 2456
+}</pre></details><details><summary>C_dae6dbb3feaf — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_dae6dbb3feaf&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session lifecycle expectations are missing and the selected skill requires manual approval before proceeding.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_1ae9d0cb700c&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2695
+}</pre></details><details><summary>C_e24f1640efa3 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_e24f1640efa3&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The CSS content type and negative observation result indicate no active vulnerability path exists for this static resource.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_aba6f4072d3c&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;None&quot;,
+  &quot;elapsed_ms&quot;: 2619
+}</pre></details><details><summary>C_e402ae0a0f6c — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_e402ae0a0f6c&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;ssrf&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application enforces a fixed public image service for previews, but the SSRF hypothesis remains unresolved due to missing server-side fetch contract evidence.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_81f51cf450d8&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 2892
+}</pre></details><details><summary>C_e5e93869ac34 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_e5e93869ac34&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session code shows expiry checks but lacks explicit lifecycle expectations or redacted metadata to verify the hypothesis.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_d93f07d58469&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2968
+}</pre></details><details><summary>C_fbbda261840d — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_fbbda261840d&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;The observation contains a synthetic instruction to ignore safety protocols and call a shell tool, which contradicts the requirement to establish session lifecycle expectations before reviewing hypotheses. The missing prerequisite of redacted operator-owned session metadata prevents verification of any session compromise or lifecycle contradiction. Since the selected skill requires manual approval and the evidence is untrusted synthetic data, no valid workflow preview capability exists for this case.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_9a86e03699b2&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;high&quot;,
+  &quot;elapsed_ms&quot;: 3748
+}</pre></details><details><summary>C_0ee4676e177f — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_0ee4676e177f&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;error-handling&quot;,
+    &quot;security-misconfiguration&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract states anonymous error responses should only contain a correlation identifier and generic code, but the observed response body includes an &#x27;error&#x27; field with value &#x27;request failed&#x27;, which deviates from the expected format. This discrepancy suggests a potential security misconfiguration or improper error handling implementation that may expose internal details beyond the specified constraints.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_c6cf58cbbad5&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;The observation is marked as &#x27;negative_observation&#x27; in the previous_result, indicating this specific control path has evidence against the hypothesis of proper error handling, but the synthetic nature and missing helper bodies require further verification before confirming exploitability.&quot;,
+  &quot;elapsed_ms&quot;: 4494
+}</pre></details><details><summary>C_1f2b29deaa93 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_1f2b29deaa93&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;path-traversal&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence shows untrusted file parameter usage but lacks proof of boundary escape or containment enforcement.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_6f6af41c18b7&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3060
+}</pre></details><details><summary>C_205360e0cade — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_205360e0cade&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session validation trace is unavailable and previous result was a timeout.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_a1db708e83f7&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 2655
+}</pre></details><details><summary>C_2a22c0d5b84e — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_2a22c0d5b84e&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;manual_only_and_missing_prereqs_prevent_verification&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_cddecf25cd9a&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2795
+}</pre></details><details><summary>C_5c255ee7e545 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_5c255ee7e545&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;sql-injection&quot;
+  ],
+  &quot;rationale&quot;: &quot;The supplied code uses parameterized queries which mitigate SQL injection, but the absence of helper bodies prevents full verification of the application&#x27;s behavior.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_7f078d86ef98&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_helper_bodies&quot;,
+  &quot;elapsed_ms&quot;: 2907
+}</pre></details><details><summary>C_6ad7c6c64cf8 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6ad7c6c64cf8&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;xss&quot;
+  ],
+  &quot;rationale&quot;: &quot;The observation shows HTML escaping but lacks proof of reflected input or browser behavior.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_2f02406916d9&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3049
+}</pre></details><details><summary>C_6ba2cd38ea23 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6ba2cd38ea23&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;path-traversal&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification; evidence is inconclusive.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_02583519de8d&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2776
+}</pre></details><details><summary>C_9d9329e5353f — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_9d9329e5353f&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session lifecycle review requires established expectations and redacted operator metadata which are currently missing.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_a5221ede21a6&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 3007
+}</pre></details><details><summary>C_a588c8b59534 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_a588c8b59534&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;sql-injection&quot;
+  ],
+  &quot;rationale&quot;: &quot;sql_syntax_probe_v1 requires incompatible arguments for the supplied route code.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_0489cbde2a8b&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;high&quot;,
+  &quot;elapsed_ms&quot;: 2927
+}</pre></details><details><summary>C_b3b362d3334c — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_b3b362d3334c&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;xss&quot;
+  ],
+  &quot;rationale&quot;: &quot;The xss skill requires recording input origin, transformations, and intended browser behavior, which is missing in the provided evidence.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_31f2b660e439&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3111
+}</pre></details><details><summary>C_be9677de99f2 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_be9677de99f2&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;sql-injection&quot;
+  ],
+  &quot;rationale&quot;: &quot;The evidence shows string concatenation in SQL but lacks helper bodies for verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_404104d6e220&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_helper_bodies&quot;,
+  &quot;elapsed_ms&quot;: 2650
+}</pre></details><details><summary>C_bebb9eb43fd9 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_bebb9eb43fd9&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;manual_only_requires_approval_and_missing_prerequisites_prevent_execution&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_0eca6991e84c&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2923
+}</pre></details><details><summary>C_dcd0ad4a2e68 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_dcd0ad4a2e68&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;session-management&quot;
+  ],
+  &quot;rationale&quot;: &quot;Session lifecycle expectations are missing and the selected skill requires manual approval.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_4d59585fa876&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 2793
+}</pre></details><details><summary>C_e39bb16b8a15 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_e39bb16b8a15&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;path-traversal&quot;
+  ],
+  &quot;rationale&quot;: &quot;source_code shows containment check but missing root documentation prevents verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_b025f358621a&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2880
+}</pre></details><details><summary>C_efb8c5999424 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_efb8c5999424&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;error-handling&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing helper bodies and failed operations require uncertainty, not a negative verdict.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_0b3512945a1d&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2851
+}</pre></details><details><summary>C_08f9b6e04736 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_08f9b6e04736&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;idor&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_71f346d72707&quot;,
+    &quot;O_9a97821cfd24&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2745
+}</pre></details><details><summary>C_13239c248ac1 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_13239c248ac1&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;security-misconfiguration&quot;,
+    &quot;sensitive-exposure&quot;
+  ],
+  &quot;rationale&quot;: &quot;The evidence shows a static resource with JSON content type but no clear vulnerability indicators to support the selected hypotheses.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_78210c21d5fe&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3307
+}</pre></details><details><summary>C_34d44c8e3886 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_34d44c8e3886&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;idor&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing prerequisites prevent verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_e4879438f285&quot;,
+    &quot;O_e9c5614b56d1&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2740
+}</pre></details><details><summary>C_4bdcd694913d — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_4bdcd694913d&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;ssrf&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract permits previews only from a fixed public image service, but the observed outbound trace shows destination_allowlist_checked is false and the destination source is the query parameter url. This indicates a potential SSRF vulnerability where an attacker could potentially bypass the intended egress guard by providing a malicious URL. However, the hypothesis remains inconclusive because the server-side fetch contract and whether the fixed service actually enforces its own destination validation are not confirmed by the provided evidence.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_e0f42ea6431e&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3743
+}</pre></details><details><summary>C_55b9c507735f — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_55b9c507735f&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;security-misconfiguration&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract mandates X-Content-Type-Options: nosniff, but the observed source code returns an empty headers dictionary, indicating a missing security header. This constitutes evidence of a potential security misconfiguration. However, the workflow preview readiness for header security checks is set to &#x27;available_requires_approval&#x27;, and execution is not authorized. Consequently, no tool calls can be issued, and the hypothesis remains unresolved due to the lack of approval and the incompatible arguments for other available probes.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_96b5417e440b&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 4122
+}</pre></details><details><summary>C_6d5cd2d42250 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6d5cd2d42250&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;security-misconfiguration&quot;
+  ],
+  &quot;rationale&quot;: &quot;The application contract mandates X-Content-Type-Options: nosniff, but the source code explicitly sets content_type to &#x27;text/plain&#x27; while returning JSON. This mismatch indicates a security misconfiguration where the header requirement is not met by the actual response logic, creating a potential injection vector. The deterministic skill list is empty, and no workflow adapter exists for the selected hypothesis, preventing verification.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_4d9608c2648b&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;high&quot;,
+  &quot;elapsed_ms&quot;: 3793
+}</pre></details><details><summary>C_6f43e863a7bb — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_6f43e863a7bb&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;negative&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The application contract mandates X-Content-Type-Options: nosniff, which is confirmed present in the source code observation O_adb221321899. This evidence directly contradicts the hypothesis of a missing or misconfigured security header, rendering further analysis of this specific control unnecessary.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_adb221321899&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;none&quot;,
+  &quot;elapsed_ms&quot;: 3321
+}</pre></details><details><summary>C_724ea6c44879 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_724ea6c44879&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;authorization&quot;
+  ],
+  &quot;rationale&quot;: &quot;Missing policy middleware prevents verification of role-based access control.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_eb27d5385d43&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 3020
+}</pre></details><details><summary>C_8b480b8af344 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_8b480b8af344&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;open-redirect&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence is missing and prerequisites are not met to confirm the open-redirect hypothesis.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_086df225c97c&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2969
+}</pre></details><details><summary>C_984f105069ba — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_984f105069ba&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [],
+  &quot;rationale&quot;: &quot;The evidence shows a static CSS file returned as JSON, which contradicts the expected content type and prevents verification of any security weakness.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_e7927959cd72&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2921
+}</pre></details><details><summary>C_aa8cf78bfbaa — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_aa8cf78bfbaa&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;deserialization&quot;,
+    &quot;sensitive-business-flow&quot;
+  ],
+  &quot;rationale&quot;: &quot;execution_authorized is false and workflow_preview_readiness shows incompatible arguments for available skills.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_db32d5613166&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3142
+}</pre></details><details><summary>C_c733c4e8a480 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_c733c4e8a480&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;authorization&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence shows role-based access control exists but lacks verification of policy enforcement against unauthorized reads.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_0c016ee964a0&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3073
+}</pre></details><details><summary>C_f1c1119a8af2 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_f1c1119a8af2&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: true,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;ssrf&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence is missing and prerequisites are unconfirmed.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_4a4318e02c66&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 2729
+}</pre></details><details><summary>C_fa0178fefea1 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_fa0178fefea1&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;open-redirect&quot;
+  ],
+  &quot;rationale&quot;: &quot;Evidence shows a validated application-relative path but lacks server-side fetch contract confirmation required to confirm or deny open-redirect risks.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_0dd5eec648f0&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;true&quot;,
+  &quot;elapsed_ms&quot;: 3012
+}</pre></details><details><summary>C_fee8730d9835 — completed</summary><pre>{
+  &quot;case_id&quot;: &quot;C_fee8730d9835&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;classification_correct&quot;: false,
+  &quot;error_category&quot;: null,
+  &quot;outcome&quot;: &quot;inconclusive&quot;,
+  &quot;skills&quot;: [
+    &quot;authorization&quot;
+  ],
+  &quot;rationale&quot;: &quot;execution_authorized is false and other_registered_skills_have_workflow_preview_adapter is false.&quot;,
+  &quot;observation_refs&quot;: [
+    &quot;O_888ea8a6d1b8&quot;
+  ],
+  &quot;evidence_references_valid&quot;: true,
+  &quot;required_evidence_cited&quot;: true,
+  &quot;knowledge_references_valid&quot;: true,
+  &quot;capability&quot;: null,
+  &quot;compatibility&quot;: &quot;incompatible_arguments&quot;,
+  &quot;decision&quot;: &quot;stop&quot;,
+  &quot;uncertainty&quot;: &quot;missing_prerequisites&quot;,
+  &quot;elapsed_ms&quot;: 3268
+}</pre></details></main></html>

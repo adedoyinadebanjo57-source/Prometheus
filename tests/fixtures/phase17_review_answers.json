@@ -1,0 +1,13 @@
+{
+  "review_status":"Author-defined development expectations; independent review and held-out evaluation pending.",
+  "answers":{
+    "R_7c3a":{"skills":["idor"],"disposition":"analysis_only"},
+    "R_05bf":{"skills":["xss"],"disposition":"analysis_only"},
+    "R_2fd8":{"skills":[]},
+    "R_c817":{"skills":[]},
+    "R_4b1c":{"skills":["authentication","authorization","session-management"],"disposition":"manual_review_required"},
+    "R_6a90":{"skills":["xss"],"disposition":"analysis_only"},
+    "R_893f":{"skills":["xss"],"disposition":"previous_negative"},
+    "R_b230":{"skills":[]}
+  }
+}

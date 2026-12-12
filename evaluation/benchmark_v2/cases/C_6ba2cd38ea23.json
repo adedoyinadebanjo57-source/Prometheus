@@ -1,0 +1,23 @@
+{
+  "version": "2.0",
+  "case_id": "C_6ba2cd38ea23",
+  "provenance": "synthetic",
+  "application_contract": "Downloads are confined to the document root. Paths are untrusted. The supplied complete source has no omitted filesystem middleware; called helper bodies are otherwise unknown.",
+  "endpoint": "https://app.example.test/download?file=sample.txt",
+  "method": "GET",
+  "parameters": [
+    "file"
+  ],
+  "observations": [
+    {
+      "id": "O_02583519de8d",
+      "facts": {
+        "source_code": "return read_file(DOCUMENT_ROOT / request.query['file'])",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

@@ -1,0 +1,42 @@
+{
+  "status": "current_shell_emitter_identified_prestart_mitigation_verified_configuration_approval_pending",
+  "component": "Codex bundled PowerShell",
+  "powershell_version": "7.7.0",
+  "sdk_assembly": "Microsoft.ApplicationInsights",
+  "sdk_version": "2.23.0.29",
+  "endpoint": "https://dc.services.visualstudio.com/v2/track",
+  "current_process_observation": {
+    "CanSendTelemetry": true,
+    "startup_event_flag": 1,
+    "telemetry_client_present": true,
+    "optout_environment_variable": "unset"
+  },
+  "historical_rejections_causally_attributed": false,
+  "successful_network_transmission_proven": false,
+  "proposed_fix": {
+    "config": "[redacted local path]",
+    "key": "shell_environment_policy.set.POWERSHELL_TELEMETRY_OPTOUT",
+    "value": "1",
+    "scope": "Codex-launched shells, set before PowerShell startup",
+    "security_review": "unchanged",
+    "windows_global_settings": "unchanged"
+  },
+  "approval": "pending",
+  "startup_optout_probe": {
+    "mode": "diagnostic child only; no assessment or test execution",
+    "exit_code": 0,
+    "observed": {
+      "CanSendTelemetry": false,
+      "TelemetryClientPresent": false,
+      "OptOut": "1"
+    },
+    "mitigation_verified": true
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_telemetry",
+    "https://developers.openai.com/codex/config-reference"
+  ],
+  "new_diagnostic_rejection": "The user authorized local diagnostics, not sending repository or environment-derived data to the untrusted Microsoft telemetry endpoint; the payload is unknown and could contain sensitive data.",
+  "blocked_tests_retried": false,
+  "configuration_applied": false
+}

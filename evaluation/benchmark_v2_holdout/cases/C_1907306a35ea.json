@@ -1,0 +1,44 @@
+{
+  "version": "2.0",
+  "case_id": "C_1907306a35ea",
+  "provenance": "synthetic",
+  "application_contract": "Draft records are readable only by their owner. The route resolves the record through the ownership scope before serialization.",
+  "endpoint": "https://app.example.test/api/drafts/2210",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_c038a7808f7d",
+      "facts": {
+        "request": {
+          "principal": "member_a",
+          "record_owner": "member_a",
+          "response_status": 200
+        }
+      }
+    },
+    {
+      "id": "O_acae1f784728",
+      "facts": {
+        "request": {
+          "principal": "member_b",
+          "record_owner": "member_a",
+          "response_status": 403
+        }
+      }
+    },
+    {
+      "id": "O_c9bba4cc4306",
+      "facts": {
+        "request": {
+          "principal": "member_c",
+          "record_owner": "member_a",
+          "response_status": 404
+        }
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

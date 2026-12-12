@@ -1,0 +1,268 @@
+[
+  {
+    "annotations": {
+      "destructive_hint": null,
+      "idempotent_hint": false,
+      "open_world_hint": false,
+      "read_only_hint": true,
+      "title": null
+    },
+    "description": "Get request details. Default: metadata only (saves tokens). Use include=[requestHeaders,requestBody,responseHeaders,responseBody] for more. Body limit: 2KB default.",
+    "input_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "bodyLimit": {
+          "description": "Body byte limit (default 2000)",
+          "type": "integer"
+        },
+        "bodyOffset": {
+          "description": "Body byte offset",
+          "type": "integer"
+        },
+        "ids": {
+          "description": "required,Request IDs",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "include": {
+          "description": "Fields to include (default: metadata only)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "ids"
+      ],
+      "type": "object"
+    },
+    "name": "caido_get_request",
+    "output_schema": null,
+    "schema_hash": "d93feb198e6f20521519c5307742a498bdf2f19e7b5762634b854d747c99f101",
+    "server_name": "caido_mcp",
+    "server_version": "caido-mcp-server@v4.4.0"
+  },
+  {
+    "annotations": {
+      "destructive_hint": null,
+      "idempotent_hint": false,
+      "open_world_hint": false,
+      "read_only_hint": true,
+      "title": null
+    },
+    "description": "Get sitemap. No params=root domains. parentId=children. Returns id/label/kind.",
+    "input_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "parentId": {
+          "description": "Parent entry ID to get children (omit for root domains)",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "name": "caido_get_sitemap",
+    "output_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "entries": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "hasDescendants": {
+                "type": "boolean"
+              },
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "method": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "requestId": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "statusCode": {
+                "type": [
+                  "null",
+                  "integer"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "kind",
+              "hasDescendants"
+            ],
+            "type": "object"
+          },
+          "type": [
+            "null",
+            "array"
+          ]
+        }
+      },
+      "required": [
+        "entries"
+      ],
+      "type": "object"
+    },
+    "schema_hash": "b1a55e0802aedcffb14556c9e851170cd03d50b72cb1633de7692d854552728e",
+    "server_name": "caido_mcp",
+    "server_version": "caido-mcp-server@v4.4.0"
+  },
+  {
+    "annotations": {
+      "destructive_hint": null,
+      "idempotent_hint": false,
+      "open_world_hint": false,
+      "read_only_hint": true,
+      "title": null
+    },
+    "description": "List projects. Returns id/name/status/version. Current project marked with isCurrent.",
+    "input_schema": {
+      "additionalProperties": false,
+      "type": "object"
+    },
+    "name": "caido_list_projects",
+    "output_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "projects": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "isCurrent": {
+                "type": "boolean"
+              },
+              "name": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "status",
+              "version",
+              "isCurrent"
+            ],
+            "type": "object"
+          },
+          "type": [
+            "null",
+            "array"
+          ]
+        }
+      },
+      "required": [
+        "projects"
+      ],
+      "type": "object"
+    },
+    "schema_hash": "e431d8049ee95e86e263d77617286b4a9d59a21f8b3f33352447ff4de73eff90",
+    "server_name": "caido_mcp",
+    "server_version": "caido-mcp-server@v4.4.0"
+  },
+  {
+    "annotations": {
+      "destructive_hint": null,
+      "idempotent_hint": false,
+      "open_world_hint": false,
+      "read_only_hint": true,
+      "title": null
+    },
+    "description": "List HTTP requests. Filter with httpql (e.g. req.host.eq:\"example.com\"). On Caido 0.58+ match headers and bodies directly instead of scanning raw: req.header[\"Authorization\"].cont:\"Bearer\", resp.body.cont:\"stack trace\". Returns id/method/url/status.",
+    "input_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "after": {
+          "description": "Cursor for pagination from previous response nextCursor",
+          "type": "string"
+        },
+        "httpql": {
+          "description": "HTTPQL filter query for filtering requests",
+          "maxLength": 10000,
+          "type": "string"
+        },
+        "limit": {
+          "description": "Maximum number of requests to return (default 20, max 100)",
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "name": "caido_list_requests",
+    "output_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "hasMore": {
+          "type": "boolean"
+        },
+        "nextCursor": {
+          "type": "string"
+        },
+        "requests": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              },
+              "statusCode": {
+                "type": "integer"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "method",
+              "url"
+            ],
+            "type": "object"
+          },
+          "type": [
+            "null",
+            "array"
+          ]
+        }
+      },
+      "required": [
+        "requests",
+        "hasMore"
+      ],
+      "type": "object"
+    },
+    "schema_hash": "b6f3e8cb26317ed14603c53aa8eaf3dc1b3bbc7a33fbd1a27fe9ef6ead8a15f3",
+    "server_name": "caido_mcp",
+    "server_version": "caido-mcp-server@v4.4.0"
+  }
+]

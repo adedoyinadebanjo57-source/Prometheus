@@ -1,0 +1,32 @@
+name: Native platform bundles
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bundle:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            python-version: '3.12'
+          - os: ubuntu-latest
+            python-version: '3.12'
+          - os: macos-15
+            python-version: '3.12'
+          - os: macos-15-intel
+            python-version: '3.12'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e ".[rag,mcp,portable]"
+      - run: python tools/build_bundle.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prometheus-${{ matrix.os }}-${{ matrix.python-version }}
+          path: dist/bundles/
+          if-no-files-found: error

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "status": "passed",
+  "scope": "Owned passive capture plus actual advisory BGE retrieval and local Qwen review; NOT executable planner acceptance",
+  "artifact": "tmp\\phase17_1-2026-12-09\\owned-rag-isolated-budgeted.json",
+  "lifecycle_artifact": "tmp\\phase17_1-2026-12-09\\isolated-ollama-budgeted-lifecycle.json",
+  "fixture_counts": {
+    "requests": 2,
+    "artifacts": 2,
+    "evidence": 2,
+    "knowledge_sources": 1,
+    "knowledge_chunks": 1,
+    "knowledge_indices": 1,
+    "planner_steps": 0,
+    "ai_planning_cycles": 0,
+    "findings": 0
+  },
+  "models_available": {
+    "qwen3.5:4b": true,
+    "bge-m3:latest": true
+  },
+  "ollama_version": "0.40.21",
+  "owned_service_configuration_confirmed": true,
+  "local_only_startup_log_verified": true,
+  "final_loaded_models": [],
+  "owned_child_intentionally_terminated_after_verification": true,
+  "owned_child_exit_code_after_requested_termination": 1,
+  "existing_service_stopped": false,
+  "persistent_settings_changed": false,
+  "model_download_requested": false,
+  "assessment_seconds": 309.9524519999977,
+  "chat_ms": 170363,
+  "retrieval_ms": 63724,
+  "prompt_tokens": 984,
+  "completion_tokens": 323,
+  "context_bytes": 2728,
+  "advisory_decision": "insufficient_evidence",
+  "schema_valid_advisory_responses": 1,
+  "canonical_execution_proposals_tested": 0,
+  "knowledge_source_hash": "955c1f52090f5e14b05962397c461077c0a2866d5a7662de356d6a790f1ea2bf",
+  "cited_chunk_ids": [
+    "914ea39e904ac5ac9cf663e312580d1ba8dafb72f9bb069d3fde8d4120f4ef6b"
+  ],
+  "index_lifecycle": {
+    "chat_calls": 0,
+    "embedding_calls": 1,
+    "model_switches": 0,
+    "unload_calls": 1,
+    "cleanup_failures": 0,
+    "load_duration_ms": 38008,
+    "elapsed_ms": 61532
+  },
+  "review_lifecycle": {
+    "chat_calls": 1,
+    "embedding_calls": 1,
+    "model_switches": 1,
+    "unload_calls": 2,
+    "cleanup_failures": 0,
+    "load_duration_ms": 111004,
+    "elapsed_ms": 232781
+  },
+  "request_count": 2,
+  "saved_model_reviews": 1,
+  "duplicate_review_records": false,
+  "vulnerability_operations_executed": 0,
+  "verified_findings": 0,
+  "qa_model_recipe": {
+    "qa_source_sha256_at_model_run_start": "dac8b9b7f1baf6424c47225065fd0a436cdbbefe430c4b1c55718ee95746e397",
+    "application_sources_unchanged_from_894": true,
+    "pending_followup": "Record configuration errors inside QA cleanup/reporting; positive acceptance path and API timeouts unchanged."
+  },
+  "limitations": [
+    "Single project-authored reference is a functional RAG check, not independently measured quality.",
+    "No new skill-to-executable-planner, validator execution or hypothesis-feedback acceptance.",
+    "Local-only application mode/logs do not establish firewall-level isolation or absence of unrelated host traffic.",
+    "Earlier default-port launcher attribution was invalid; correction retained. Earlier cold parent timeout retained."
+  ]
+}

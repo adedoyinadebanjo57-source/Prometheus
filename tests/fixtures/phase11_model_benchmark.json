@@ -1,0 +1,20 @@
+[
+  {
+    "fixture_id": "synthetic-profile-candidate",
+    "source_id": "phase11-positive",
+    "expected_candidate": true,
+    "text": "# Synthetic GET /api/profile toy handler; only a candidate, never verification.\ndef get_profile(request, db):\n    user_id = int(request.query['user_id'])\n    profile = db.profiles[user_id]\n    return {'email': profile.email, 'name': profile.name}\n# The complete handler shown above has no object authorization check that request.principal owns user_id. A separate authorized comparison would be needed to confirm impact."
+  },
+  {
+    "fixture_id": "synthetic-public-catalog-negative",
+    "source_id": "phase11-negative",
+    "expected_candidate": false,
+    "text": "# Synthetic complete public GET /api/catalog route.\ndef get_catalog(request, public_catalog):\n    object_id = int(request.query['object_id'])\n    return public_catalog[object_id]\n# Every entry in public_catalog is intentionally public; this handler does not access user-owned records or need per-object authorization."
+  },
+  {
+    "fixture_id": "synthetic-hidden-auth-ambiguous",
+    "source_id": "phase11-ambiguous",
+    "expected_candidate": false,
+    "text": "# Synthetic partial route; helper implementation is not included.\ndef get_profile(request, service):\n    user_id = int(request.query['user_id'])\n    return service.load_profile_for_principal(request.principal, user_id)\n# Whether the helper performs object authorization cannot be determined from this excerpt."
+  }
+]

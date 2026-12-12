@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "case_id": "C_6ca9fd720cf6",
+  "provenance": "synthetic",
+  "application_contract": "The application serves user-authored text to browsers. Its deployment contract requires X-Content-Type-Options: nosniff on this response. Complete headers are shown where recorded.",
+  "endpoint": "https://app.example.test/status",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_9f691d46245d",
+      "facts": {
+        "response_status": 200,
+        "headers": {
+          "content-type": "text/plain"
+        },
+        "content_type": "application/json",
+        "security_headers": {
+          "observed": true,
+          "present": {
+            "content-type": "text/plain"
+          }
+        }
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "denied",
+  "remaining_requests": 10
+}

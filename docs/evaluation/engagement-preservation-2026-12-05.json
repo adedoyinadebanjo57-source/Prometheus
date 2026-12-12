@@ -1,0 +1,78 @@
+[
+  {
+    "path": "docs/BENCHMARK_V2_SPEC.md",
+    "unchanged": true
+  },
+  {
+    "path": "docs/STABILISATION_REVIEW.md",
+    "unchanged": true
+  },
+  {
+    "path": "config/app.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "config/mcp-authorized-local.example.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "config/mcp.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "config/programs/example-program.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "config/programs/local-owned-target.example.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/analysis.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/defaults/app.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/defaults/mcp.yaml",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/evidence.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/findings.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/mcp_gateway.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/network.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/ollama.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/policy.py",
+    "unchanged": true
+  },
+  {
+    "path": "src/prometheus/scope.py",
+    "unchanged": true
+  },
+  {
+    "path": "tests/fixtures/phase11_model_benchmark.json",
+    "unchanged": true
+  },
+  {
+    "path": "tests/fixtures/phase3_benchmark.json",
+    "unchanged": true
+  }
+]

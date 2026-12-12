@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  "case_id": "C_b3b362d3334c",
+  "provenance": "synthetic",
+  "application_contract": "The route renders an untrusted query term. The supplied source is the complete rendering path unless it calls an omitted helper.",
+  "endpoint": "https://app.example.test/search?term=sample",
+  "method": "GET",
+  "parameters": [
+    "term"
+  ],
+  "observations": [
+    {
+      "id": "O_31f2b660e439",
+      "facts": {
+        "data_flow": {
+          "origin": "query.term",
+          "transformations": [],
+          "sink": "document.write",
+          "context": "HTML"
+        },
+        "render_path_complete": true,
+        "content_type": "text/html"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

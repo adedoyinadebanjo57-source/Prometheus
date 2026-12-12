@@ -1,0 +1,145 @@
+{
+  "case_count": 2,
+  "models": {
+    "reasoning": "qwen3.5:4b",
+    "embedding": "bge-m3:latest"
+  },
+  "context_size": 8192,
+  "maximum_output_tokens": 32,
+  "modes": {
+    "alternating_release": {
+      "wall_seconds": 13.667545599979348,
+      "calls": [
+        {
+          "kind": "embedding",
+          "index": 0,
+          "elapsed_ms": 3036,
+          "load_duration_ms": 2984
+        },
+        {
+          "kind": "chat",
+          "index": 0,
+          "elapsed_ms": 4929,
+          "load_duration_ms": 4767.0732
+        },
+        {
+          "kind": "embedding",
+          "index": 1,
+          "elapsed_ms": 2224,
+          "load_duration_ms": 2181
+        },
+        {
+          "kind": "chat",
+          "index": 1,
+          "elapsed_ms": 3102,
+          "load_duration_ms": 2939.4551
+        }
+      ],
+      "lifecycle_metrics": {
+        "chat_calls": 2,
+        "embedding_calls": 2,
+        "model_switches": 0,
+        "unload_calls": 0,
+        "cleanup_failures": 0,
+        "load_duration_ms": 12871,
+        "elapsed_ms": 13291
+      },
+      "residency_samples": [
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        },
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        },
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        },
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        },
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        }
+      ]
+    },
+    "batched_single_residency": {
+      "wall_seconds": 5.8922291999915615,
+      "calls": [
+        {
+          "kind": "embedding",
+          "index": 0,
+          "elapsed_ms": 2214,
+          "load_duration_ms": 2181
+        },
+        {
+          "kind": "embedding",
+          "index": 1,
+          "elapsed_ms": 25,
+          "load_duration_ms": 6
+        },
+        {
+          "kind": "chat",
+          "index": 0,
+          "elapsed_ms": 3361,
+          "load_duration_ms": 3212.5549
+        },
+        {
+          "kind": "chat",
+          "index": 1,
+          "elapsed_ms": 89,
+          "load_duration_ms": 6.8775
+        }
+      ],
+      "lifecycle_metrics": {
+        "chat_calls": 2,
+        "embedding_calls": 2,
+        "model_switches": 1,
+        "unload_calls": 2,
+        "cleanup_failures": 0,
+        "load_duration_ms": 5405,
+        "elapsed_ms": 5689
+      },
+      "residency_samples": [
+        {
+          "count": 1,
+          "size_vram_bytes": 689187061
+        },
+        {
+          "count": 1,
+          "size_vram_bytes": 689187061
+        },
+        {
+          "count": 1,
+          "size_vram_bytes": 3364911840
+        },
+        {
+          "count": 1,
+          "size_vram_bytes": 3364911840
+        },
+        {
+          "count": 0,
+          "size_vram_bytes": 0
+        }
+      ]
+    }
+  },
+  "ollama_version": "0.40.19",
+  "embedding_comparisons": [
+    {
+      "dimensions": 1024,
+      "cosine_similarity": 1.0,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "dimensions": 1024,
+      "cosine_similarity": 1.0,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "limitations": "Single small sequential sample; OS caches/order affect timing. No general throughput or accuracy claim."
+}

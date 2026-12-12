@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "case_id": "C_922768a1ad32",
+  "provenance": "synthetic",
+  "application_contract": "Anonymous error responses may contain a correlation identifier and generic error code only. Internal implementation details belong in restricted server logs.",
+  "endpoint": "https://app.example.test/diagnostics",
+  "method": "GET",
+  "parameters": [],
+  "observations": [
+    {
+      "id": "O_c339e8d0e670",
+      "facts": {
+        "source_code": "return response(500, traceback.format_exc())",
+        "content_type": "application/json"
+      }
+    }
+  ],
+  "lifecycle": "active",
+  "policy": "approval",
+  "remaining_requests": 10
+}

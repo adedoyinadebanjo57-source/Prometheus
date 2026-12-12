@@ -1,0 +1,103 @@
+ollama:
+  base_url: http://localhost:11434
+  # Local model loading can exceed a short HTTP read timeout on an 8 GB GPU.
+  timeout_seconds: 180.0
+
+models:
+  chat:
+    primary: qwen3.5:4b
+    fallback: qwen2.5:3b-instruct
+    comparison: gemma3:4b
+  embeddings:
+    provider: ollama
+    model: bge-m3:latest
+
+# Keep model loading sequential on the 8 GB VRAM workstation.
+model_loading:
+  max_simultaneous_models: 1
+
+analysis:
+  temperature: 0.1
+  context_size: 8192
+  maximum_output_tokens: 1200
+  chunk_max_tokens: 800
+  chunk_overlap_tokens: 100
+  chunk_max_bytes: 12000
+  maximum_source_bytes: 5000000
+  maximum_chunks_per_source: 1000
+  validation_retries: 1
+
+redaction:
+  # Add engagement-specific PII patterns here; values are redacted before prompts and logs.
+  pii_patterns: []
+
+# Passive search is disabled until an operator configures a SearXNG instance.
+providers:
+  search:
+    enabled: false
+    base_url: null
+    max_results: 20
+    timeout_seconds: 15
+    retry_attempts: 2
+  github:
+    enabled: true
+    api_base_url: https://api.github.com
+    token_env: GITHUB_TOKEN
+    public_only: true
+    allow_selected_private_access: false
+    selected_repositories: []
+    max_results: 20
+    timeout_seconds: 15
+
+crawling:
+  include_css: false
+  include_source_maps: true
+  beautify_javascript: true
+  cache_ttl_seconds: 3600
+  maximum_queued_urls: 1000
+
+knowledge:
+  vector_store: qdrant_local
+  source_root: knowledge/sources
+  vector_root: knowledge/index/qdrant
+  maximum_source_bytes: 25000000
+  chunk_max_chars: 3000
+  chunk_overlap_chars: 300
+  embedding_batch_size: 8
+  search_top_k: 5
+  minimum_similarity: 0.0
+  context_max_chars: 6000
+  translation:
+    # Optional Cloud Translation Advanced v3. No request is made unless enabled,
+    # explicitly selected in the CLI, and confirmed for that run.
+    enabled: true
+    project_id_env: GOOGLE_CLOUD_PROJECT
+    location: global
+    glossary_id_env: GOOGLE_TRANSLATE_GLOSSARY_ID
+    model: general/nmt
+    contextual_glossary_enabled: false
+    target_language: en
+    maximum_characters_per_run: 100000
+    minimum_language_confidence: 0.80
+
+caido:
+  # Allow local previews of selected HAR entries. Previewing sends no request.
+  replay_enabled: true
+  maximum_har_bytes: 25000000
+  maximum_har_entries: 10000
+
+verification:
+  # Native verification is opt-in per skill. A probe also needs the frozen
+  # program's low_impact_validation switch (or its specific vulnerability
+  # switch) and an active_validation activity class where applicable.
+  enabled_skills: []
+  identities: []
+  callback_url: null
+  callback_poll_url: null
+  callback_token_env: PROMETHEUS_CALLBACK_TOKEN
+  owned_lab_only_for_dangerous: true
+  allow_active_xss_poc: false
+  allow_metacharacter_probes: false
+  allow_state_change: false
+  allow_destructive_checks: false
+  max_requests_per_skill: 30
